@@ -1991,3 +1991,39 @@ for en, pt, es in [("@Clinic diagnostic animation: a receptionist, the clinic sc
     PT[en] = pt; ES[en] = es
 
 IGUAIS |= {'Blog'}
+
+# rodada 17: revisão de recrutador (evidências nos cases, subtítulo, logos)
+IGUAIS |= {'Growth and UX/UI'}
+for en, pt, es in [
+ ("My role", "Meu papel", "Mi rol"), ("What I delivered", "O que entreguei", "Qué entregué"), ("What changed", "O que mudou", "Qué cambió"),
+ ("I'm a Senior Product Designer focused on", "Sou Senior Product Designer com foco em", "Soy Senior Product Designer con foco en"),
+ ("Growth and UX/UI", "Growth e UX/UI", "Growth y UX/UI"),
+ (". I design SaaS interfaces, build design systems and use", ". Desenho interfaces para SaaS, construo design systems e uso", ". Diseño interfaces para SaaS, construyo design systems y uso"),
+ ("conversion data", "dados de conversão", "datos de conversión"),
+ ("to improve digital journeys.", "para melhorar jornadas digitais.", "para mejorar recorridos digitales."),
+ ("10+ years in digital design", "Mais de 10 anos em design digital", "Más de 10 años en diseño digital"),
+ ("Companies and projects I've worked&nbsp;with", "Empresas e projetos com os quais&nbsp;trabalhei", "Empresas y proyectos con los que&nbsp;trabajé"),
+ ("@Senior Product Designer focused on Growth and UX/UI, with 10+ years in digital design. SaaS interfaces, design systems and conversion data to improve digital journeys.",
+  "Senior Product Designer com foco em Growth e UX/UI e mais de 10 anos em design digital. Interfaces para SaaS, design systems e dados de conversão para melhorar jornadas digitais.",
+  "Senior Product Designer con foco en Growth y UX/UI y más de 10 años en diseño digital. Interfaces para SaaS, design systems y datos de conversión para mejorar recorridos digitales."),
+ ("Product designer leading discovery and design, from product vision to features.", "Product designer à frente do discovery e do design, da visão de produto às features.", "Product designer al frente del discovery y del diseño, de la visión de producto a las features."),
+ ("Product vision, 14-module architecture, persona and journey, research board, 4 feature canvases and the roadmap.", "Visão de produto, arquitetura com 14 módulos, persona e jornada, quadro de pesquisa, 4 feature canvases e o roadmap.", "Visión de producto, arquitectura con 14 módulos, persona y recorrido, tablero de investigación, 4 feature canvases y el roadmap."),
+ ("Problems found in Hotjar session recordings and the journey map. The 4 features (coupon, agent profile, single purchase and translation) went live.", "Problemas encontrados nas gravações de sessão do Hotjar e no mapa de jornada. As 4 features (cupom, perfil do agente, compra avulsa e tradução) foram ao ar.", "Problemas encontrados en las grabaciones de sesión de Hotjar y en el mapa de recorrido. Las 4 features (cupón, perfil del agente, compra individual y traducción) salieron al aire."),
+ ("Led the design system end to end: audit, tokens, components, documentation and governance.", "Liderei o design system de ponta a ponta: auditoria, tokens, componentes, documentação e governança.", "Lideré el design system de punta a punta: auditoría, tokens, componentes, documentación y gobernanza."),
+ ("41 React components in 19 families in Storybook, tokens in 4 layers and usage notes that AI tools read.", "41 componentes React em 19 famílias no Storybook, tokens em 4 camadas e notas de uso que as ferramentas de IA leem.", "41 componentes React en 19 familias en Storybook, tokens en 4 capas y notas de uso que leen las herramientas de IA."),
+ ("Four landing pages unified into one library. New pages, like the AI agents launch, are built on it.", "Quatro landing pages unificadas em uma biblioteca. Páginas novas, como a do lançamento dos agentes de IA, nascem dela.", "Cuatro landing pages unificadas en una biblioteca. Las páginas nuevas, como la del lanzamiento de los agentes de IA, nacen de ella."),
+ ("Visual direction and design of the launch, from the concept to the event.", "Direção visual e design do lançamento, do conceito ao evento.", "Dirección visual y diseño del lanzamiento, del concepto al evento."),
+ ("Photo shoot direction, 7 short videos, the landing page, a 3-panel folder and the stand pieces and team merch.", "Direção do ensaio de fotos, 7 vídeos curtos, a landing page, um folder de 3 dobras e as peças do stand e do time.", "Dirección de la sesión de fotos, 7 videos cortos, la landing page, un folleto de 3 cuerpos y las piezas del stand y del equipo."),
+ ("One visual world across 6 touchpoints, from Instagram to the Hotmart FIRE stage.", "Um mundo visual só em 6 pontos de contato, do Instagram ao palco da Hotmart FIRE.", "Un solo mundo visual en 6 puntos de contacto, de Instagram al escenario de Hotmart FIRE."),
+ ("Concept, scripts and visual direction of both video families, plus the monthly reading of results.", "Conceito, roteiros e direção visual das duas famílias de vídeo, mais a leitura mensal dos resultados.", "Concepto, guiones y dirección visual de las dos familias de video, más la lectura mensual de los resultados."),
+ ("Frankenstein (live since Jul/2025) and Talking Objects (since Jan/2026): main pieces and their variations.", "Frankenstein (no ar desde jul/2025) e Objetos Falantes (desde jan/2026): peças principais e variações.", "Frankenstein (al aire desde jul/2025) y Objetos que Hablan (desde ene/2026): piezas principales y variaciones."),
+ ("R$ 687k in contracts linked to Frankenstein from Jul/2025 to Nov/2026, 1.4x the Meta account average. Source: Meta Ads and Clint CRM.", "R$ 687 mil em contratos ligados ao Frankenstein de jul/2025 a nov/2026, 1,4 vez a média da conta do Meta. Fonte: Meta Ads e CRM da Clint.", "R$ 687 mil en contratos ligados a Frankenstein de jul/2025 a nov/2026, 1,4 veces el promedio de la cuenta de Meta. Fuente: Meta Ads y CRM de Clint."),
+ ("in contracts linked to the creative, Jul/2025 to Nov/2026 · Meta Ads and Clint CRM", "em contratos ligados ao criativo, de jul/2025 a nov/2026 · Meta Ads e CRM da Clint", "en contratos ligados al creativo, de jul/2025 a nov/2026 · Meta Ads y CRM de Clint"),
+ ("Product thinking, interface, AI-assisted build and CRM integration.", "Visão de produto, interface, construção com IA e integração com o CRM.", "Visión de producto, interfaz, construcción con IA e integración con el CRM."),
+ ("3 tools: the lost enrollments calculator, the clinic diagnostic and the AI sales diagnostic.", "3 ferramentas: a calculadora de matrículas perdidas, o diagnóstico para clínicas e o diagnóstico de vendas com IA.", "3 herramientas: la calculadora de matrículas perdidas, el diagnóstico para clínicas y el diagnóstico de ventas con IA."),
+ ("Every answer reaches the CRM as lead data. The clinic diagnostic page reports more than 1,600 clinics diagnosed.", "Cada resposta chega ao CRM como dado do lead. A página do diagnóstico para clínicas informa mais de 1.600 clínicas diagnosticadas.", "Cada respuesta llega al CRM como dato del lead. La página del diagnóstico para clínicas informa más de 1.600 clínicas diagnosticadas."),
+ ("Concept, AI workflow and the design of the Clint Editor.", "Conceito, fluxo com IA e o design do Clint Editor.", "Concepto, flujo con IA y el diseño del Clint Editor."),
+ ("A video production process run with Claude, 16 approved templates, the guided brief and a timeline editor.", "Um processo de produção de vídeo com o Claude, 16 modelos aprovados, o briefing guiado e um editor com linha do tempo.", "Un proceso de producción de video con Claude, 16 plantillas aprobadas, el brief guiado y un editor con línea de tiempo."),
+ ("88 video projects produced, approval in parts and every fix turned into a rule.", "88 projetos de vídeo produzidos, aprovação por partes e cada correção virando regra.", "88 proyectos de video producidos, aprobación por partes y cada corrección convertida en regla."),
+]:
+    PT[en] = pt; ES[en] = es
