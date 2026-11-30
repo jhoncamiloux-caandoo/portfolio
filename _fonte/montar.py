@@ -420,7 +420,7 @@ def versao(fonte, idioma, pagina):
     import traducoes as T
     arquivos = PAGINAS[pagina][1]
     html = fonte.replace('{{idiomas}}', seletor(idioma, pagina))
-    html = re.sub(r'\{\{link:(\w+)\}\}', lambda m: PAGINAS[m.group(1)][1][idioma], html)
+    html = re.sub(r'\{\{link:(\w+)\}\}', lambda m: ({'en': 'blog/', 'pt': 'blog/pt/', 'es': 'blog/es/'}[idioma] if m.group(1) == 'blog' else PAGINAS[m.group(1)][1][idioma]), html)
     html = html.replace('{{alternates}}', ''.join(
         f'<link rel="alternate" hreflang="{IDIOMAS[k]["lang"]}" href="{arquivos[k]}">' for k in IDIOMAS)
         + f'<link rel="alternate" hreflang="x-default" href="{arquivos["en"]}">'
@@ -458,3 +458,5 @@ def versao(fonte, idioma, pagina):
 if __name__ == '__main__':
     montar_css()
     montar_pagina()
+    import blog
+    blog.montar()

@@ -1989,3 +1989,5 @@ for en, pt, es in [
 # rodada 16
 for en, pt, es in [("@Clinic diagnostic animation: a receptionist, the clinic score and a patient message", "Animação do diagnóstico para clínicas: uma recepcionista, o score da clínica e a mensagem de um paciente", "Animación del diagnóstico para clínicas: una recepcionista, el score de la clínica y el mensaje de un paciente")]:
     PT[en] = pt; ES[en] = es
+
+IGUAIS |= {'Blog'}
