@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI video studio · Clint case · Camilo Rios</title>
+<meta name="description" content="A video studio run through a conversation with Claude: guided briefs, approval in parts, motion built from real product pieces and the Clint Editor timeline.">
+<meta property="og:title" content="AI video studio · Clint case · Camilo Rios">
+<meta property="og:type" content="article">
+{{alternates}}
+<meta name="theme-color" content="#f4f5fb">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<script src="js/idioma.js"></script>
+<script src="js/config.js"></script>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/black.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/case.css">
+</head>
+<body class="campanha-black-2026 cx-pagina">
+
+<header class="cr-topo cr-topo--pagina cx-topo">
+  <a class="cr-marca" href="{{link:home}}" aria-label="Jhon Camilo Rios, home">{{logo:cr-marca-logo}}Jhon</a>
+  <nav class="cr-menu" aria-label="Main">
+    <a href="{{link:home}}">Home</a><a href="{{link:work}}" aria-current="page">Cases</a><a href="{{link:home}}#services">Services</a><a href="{{link:home}}#about">About</a>
+  </nav>
+  {{idiomas}}
+  <a class="cr-topo-cta" href="#cx-contato">Get in touch</a>
+</header>
+
+<main class="cx-miolo">
+
+<!-- ============================================================ ABERTURA -->
+<section class="cx-heroi" aria-labelledby="cx-titulo">
+  <div class="cx-heroi-topo">
+    <div class="cx-heroi-texto">
+      <a class="cx-voltar" href="{{link:work}}">{{i:direita:cx-voltar-seta}}All cases</a>
+      <p class="cx-eyebrow"><span class="cx-ponto"></span>Case study · Clint · AI video studio</p>
+      <h1 id="cx-titulo">A video studio<br><span>inside a conversation.</span></h1>
+      <p class="cx-lead">I built a way to produce Clint's videos by talking to Claude: ads, reels, stories, YouTube videos and shorts. Claude writes, voices, animates, mixes and delivers. People approve each step and fine-tune the result in an editor I designed for it.</p>
+      <div class="cx-acoes">
+        <a class="cx-btn cx-btn--lima" href="#etapas">See the step by step {{i:direita:cx-btn-seta}}</a>
+        <a class="cx-btn cx-btn--linha" href="#editor">See the editor {{i:olho:cx-btn-seta}}</a>
+      </div>
+      <ul class="cx-provas"><li>88 projects</li><li>16 video templates</li><li>49 caption styles</li></ul>
+    </div>
+    <figure class="cx-heroi-imagem">
+      <div class="cl-tela cl-tela--escura"><img src="assets/cases/clint/estudio-editor-live.jpg" width="1600" height="1000" alt="Clint Editor: sound library, preview, inspector and a timeline with scenes, captions, voices and effects"></div>
+      <div class="cx-flutua"><small>Templates</small><b>16</b><span>approved formats, ready to repeat</span></div>
+    </figure>
+  </div>
+</section>
+
+<nav class="cl-trilha cl-trilha--5" aria-label="Clint cases">
+  <p>Clint cases</p>
+  <ol>
+    <li><a href="{{link:scale}}">Design system</a></li>
+    <li><a href="{{link:lancamento}}">AI agents launch</a></li>
+    <li><a href="{{link:criativos}}">Performance creatives</a></li>
+    <li><a href="{{link:ferramentas}}">Interactive tools</a></li>
+    <li><span aria-current="page">AI video studio</span></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ SOBRE -->
+<section class="cx-sobre" aria-labelledby="cx-sobre-titulo">
+  <p class="cx-eyebrow"><span class="cx-ponto"></span>The problem</p>
+  <div class="cx-sobre-grade">
+    <h2 id="cx-sobre-titulo">Video was slow, and every fix <em>went back to the chat.</em></h2>
+    <div class="cx-sobre-texto">
+      <p>Videos grew to many layers: characters with their own voices, sound effects on every action, captions, product motion, pauses to cut. Asking “lower that whoosh at second 12” by message was slow and imprecise.</p>
+      <p class="cx-sobre-visao"><b>Goal</b> “AI does the heavy lifting. People make the calls.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="cx-numeros" aria-label="Project in numbers">
+  <article class="cx-num"><span class="cx-num-icone">{{i:filme}}</span><small>Projects</small><b>88</b><p>video projects produced in the studio</p></article>
+  <article class="cx-num cx-num--lima"><span class="cx-num-icone">{{i:blocos}}</span><small>Templates</small><b>16</b><p>approved video formats, ready to repeat with a new topic</p></article>
+  <article class="cx-num"><span class="cx-num-icone">{{i:pena}}</span><small>Captions</small><b>49</b><p>caption styles, previewed with the same engine as the final video</p></article>
+  <article class="cx-num"><span class="cx-num-icone">{{i:camadas}}</span><small>Versions</small><b>0</b><p>versions deleted: every v1, v2, v3 is kept</p></article>
+</section>
+
+<ul class="cx-ferramentas" aria-label="Methods and tools"><li>{{i:codigo}}Claude Code</li><li>{{i:filme}}Remotion</li><li>{{i:formas}}ffmpeg</li><li>{{i:conversa}}HeyGen</li><li>{{i:conversa}}Gemini TTS</li><li>{{i:pena}}Whisper</li></ul>
+
+<!-- ============================================================ PASSO A PASSO -->
+<section id="etapas" class="cl-etapas" aria-labelledby="cl-etapas-titulo">
+  <header class="cl-etapas-topo"><p class="cx-eyebrow"><span class="cx-ponto"></span>Step by step</p><h2 id="cl-etapas-titulo">From a brief<br><span>to the final cut.</span></h2><p>Nothing expensive is rendered without an OK.</p></header>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>1</b>Brief</p>
+      <h3>Start with a guided brief</h3>
+      <p>The “New video” screen organizes the request: files, template, format, captions, voice and music. It creates the project folder, with a log of every decision.</p>
+      <ul class="cl-pontos"><li>Four steps: input, template, format, review</li><li>“Not sure? Suggest one” lets Claude pick the template</li><li>Every card shows a real clip in that style</li></ul>
+    </div>
+    <figure class="cl-etapa-visual"><div class="cl-tela cl-tela--escura"><img src="assets/cases/clint/estudio-06-novo-2-modelos.jpg" width="1600" height="1066" alt="New video screen, template step: talking characters, Clint Impact Motion, Flow motion and narration with Clint screens" loading="lazy"><figcaption>Pick the template: every card shows a real clip made in that style.</figcaption></div></figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>2</b>Approval</p>
+      <h3>Approve in parts, audio first</h3>
+      <p>Scene by scene: what is said, what appears, which Clint screen and which lettering. The audio comes before the video, so a bad line is redone alone.</p>
+      <ul class="cl-pontos"><li>The cost is shown before anything paid is generated</li><li>Fixed pronunciations for product words</li><li>Small fix? Render only that part and splice it</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ol class="cl-fluxo" style="--n:3" aria-label="Approval steps">
+        <li><b>Script</b><span>What is said</span></li>
+        <li><b>Storyboard</b><span>What appears</span></li>
+        <li><b>Audio</b><span>Voices approved</span></li>
+        <li><b>Preview</b><span>Frames and clips</span></li>
+        <li class="cl-fluxo-ok"><b>Full video</b><span>Every format</span></li>
+      </ol>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>3</b>Motion</p>
+      <h3>Animate with real product pieces</h3>
+      <p>Every Clint screen comes from a library of pieces faithful to the real app: the CRM card, the kanban, the chat, the WhatsApp phone. If the app changes, it changes once in the library.</p>
+      <ul class="cl-pontos"><li>Motion in React with Remotion, synced word by word</li><li>A sound effect for each action, final volume around −15 LUFS</li><li>9:16, 4:5 and 16:9 from the same project</li></ul>
+    </div>
+    <figure class="cl-etapa-visual"><div class="cl-tela cl-tela--escura"><img src="assets/cases/clint/estudio-07-novo-3-formato.jpg" width="1600" height="1495" alt="New video screen, format and editing step" loading="lazy"><figcaption>Format and editing: the choices that shape the motion.</figcaption></div></figure>
+  </article>
+
+  <article id="editor" class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>4</b>Editor</p>
+      <h3>Fine-tune it by hand</h3>
+      <p>The Clint Editor is a timeline, like CapCut, that runs on the Mac. It splits the video into tracks: scenes, cuts, captions, voices, effects and music. You see, listen, remove, adjust and press Render.</p>
+      <ul class="cl-pontos"><li>Every render is a new version, nothing is deleted</li><li>49 caption styles with a live preview</li><li>Nothing leaves the computer</li></ul>
+    </div>
+    <figure class="cl-etapa-visual"><div class="cl-tela cl-tela--escura"><img src="assets/cases/clint/estudio-04-galeria-49-legendas.jpg" width="1600" height="1000" alt="Gallery of 49 caption styles in the Clint Editor" loading="lazy"><figcaption>49 caption styles, previewed with the same engine as the final video.</figcaption></div></figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>5</b>Memory</p>
+      <h3>Every correction becomes a rule</h3>
+      <p>Fixes are written down in the project rules, the skills and Claude's memory. The same mistake doesn't come back.</p>
+      <ul class="cl-pontos"><li>Skills: methods Claude loads for each kind of video</li><li>Style guides for captions and lettering</li><li>The studio's taste, written as rules</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ul class="cl-familias" aria-label="Rules learned from corrections">
+        <li><b>Sound</b><span>Never two voices at the same time</span></li>
+        <li><b>Image</b><span>Zoom never cuts the screen</span></li>
+        <li><b>Story</b><span>The problem scene shows nothing of Clint</span></li>
+        <li><b>Ads</b><span>Price always blurred</span></li>
+        <li><b>Icons</b><span>Lucide icons, never emoji</span></li>
+        <li class="cl-familias-ia"><b>Process</b><span>Audio approved before video</span></li>
+      </ul>
+    </figure>
+  </article>
+</section>
+
+<!-- ============================================================ RESULTADO -->
+<section class="cx-bloco cx-caso" aria-labelledby="cx-caso-titulo">
+  <figure class="cx-caso-imagem cl-mosaico">
+    <div class="cl-tela cl-tela--escura"><img src="assets/cases/clint/estudio-02-editor-inspetor.jpg" width="1600" height="1000" alt="Clint Editor inspector adjusting a block of the timeline" loading="lazy"></div>
+    <div class="cl-tela cl-tela--escura"><img src="assets/cases/clint/estudio-05-novo-1-entrada.jpg" width="1600" height="1066" alt="New video screen, input step" loading="lazy"></div>
+  </figure>
+  <div class="cx-caso-texto">
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>The result</p>
+    <h2 id="cx-caso-titulo">AI does the work.<br><span>People keep the direction.</span></h2>
+    <p>The studio closed the loop: the brief starts the project, Claude does the heavy work, and the editor lets anyone finish the video without describing every change in text.</p>
+    <a class="cx-link" href="{{link:scale}}">Back to the design system case {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <ul class="cx-caso-lista" aria-label="What changed">
+    <li><span style="--c:#622ffd">{{i:raio}}</span><div><b>Speed</b><small>Approval in parts, nothing rendered twice</small></div></li>
+    <li><span style="--c:#22c55e">{{i:blocos}}</span><div><b>Consistency</b><small>16 templates and one library of product screens</small></div></li>
+    <li><span style="--c:#f97316">{{i:ponteiro}}</span><div><b>Control</b><small>A timeline to adjust by hand</small></div></li>
+    <li><span style="--c:#06b6d4">{{i:camadas}}</span><div><b>Memory</b><small>Rules learned from every fix</small></div></li>
+  </ul>
+</section>
+
+<!-- ============================================================ CHAMADA FINAL -->
+<section id="cx-contato" class="cx-cta" aria-labelledby="cx-cta-titulo">
+  <div>
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>Next step</p>
+    <h2 id="cx-cta-titulo">Need content at the<br><span>speed of growth?</span></h2>
+    <p>Let's design an AI workflow where your team keeps the creative direction.</p>
+  </div>
+  <div class="cx-cta-acoes">
+    <a class="cx-btn cx-btn--lima" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3" data-contato="agenda" target="_blank" rel="noopener">{{i:calendario:cx-btn-seta}}Book a call</a>
+    <a class="cx-btn cx-btn--linha" href="mailto:jhoncamiloux@gmail.com" data-contato="email">{{i:email:cx-btn-seta}}Email me</a>
+    <a class="cx-link" href="{{link:work}}">See all cases {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <span class="cx-cta-logo" aria-hidden="true">{{logo:cx-cta-marca}}</span>
+</section>
+
+</main>
+<footer class="cx-rodape"><span>Jhon Camilo Rios</span>{{idiomas}}<span>Senior Product Designer · 2026</span></footer>
+
+<script type="module" src="js/case.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

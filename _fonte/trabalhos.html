@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case studies · Camilo Rios</title>
+<meta name="description" content="Case studies by Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.">
+<meta property="og:title" content="Case studies · Camilo Rios">
+<meta property="og:type" content="website">
+{{alternates}}
+<meta name="theme-color" content="#131313">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<script src="js/idioma.js"></script>
+<script src="js/config.js"></script>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/black.css">
+<link rel="stylesheet" href="css/soul.css">
+<link rel="stylesheet" href="css/monograma.css">
+<link rel="stylesheet" href="css/inscricoes.css">
+<link rel="stylesheet" href="css/inline.css">
+<link rel="stylesheet" href="css/portfolio.css">
+</head>
+<body class="campanha-black-2026 tema-escuro inscricoes-plus cr-pagina-cases" style="--cor-evento:#b4bafa;--cor-evento-texto:#131313;--cor-evento-suave:rgb(180 186 250 / 10%);--cor-evento-rotulo:#b4bafa" data-tem-cor="sim">
+<main data-astro-cid-exu5467o>
+
+<!-- ============================================================ TOPO -->
+<header class="cr-topo cr-topo--pagina">
+  <a class="cr-marca" href="{{link:home}}" aria-label="Jhon Camilo Rios, home">{{logo:cr-marca-logo}}Jhon</a>
+  <nav class="cr-menu" aria-label="Main">
+    <a href="{{link:home}}">Home</a><a href="{{link:work}}" aria-current="page">Case studies</a><a href="{{link:home}}#services">Services</a><a href="{{link:home}}#about">About</a>
+  </nav>
+  {{idiomas}}
+  <a class="cr-topo-cta" href="#contato-cases">Get in touch</a>
+</header>
+
+<!-- ============================================================ ABERTURA + FILTROS -->
+<section class="cr-cases-abertura" aria-labelledby="cr-cases-titulo">
+  <a class="cr-voltar" href="{{link:home}}#work">{{i:direita:cr-voltar-seta}}Back to home</a>
+  <p class="text-label font-medium uppercase text-ink-soft">Case studies</p>
+  <h1 id="cr-cases-titulo" class="font-display font-normal black-display-title cr-cases-h1">Selected cases<br><span class="black-silver-type">in full detail</span></h1>
+  <p class="cr-cases-intro">Projects where design, technology and growth come together. Each case shows the context, the problem, what I did and what changed. Filter by what you want to&nbsp;see.</p>
+  <div class="cr-filtros" role="group" aria-label="Filter case studies" data-cr-filtros>
+    <button type="button" data-filtro="todos" aria-pressed="true">All <span data-cr-conta>6</span></button>
+    <button type="button" data-filtro="growth" aria-pressed="false">Growth &amp; CRO</button>
+    <button type="button" data-filtro="ia" aria-pressed="false">AI products</button>
+    <button type="button" data-filtro="ds" aria-pressed="false">Design systems</button>
+    <button type="button" data-filtro="criativo" aria-pressed="false">Creative strategy</button>
+    <button type="button" data-filtro="produto" aria-pressed="false">Product design</button>
+  </div>
+  <nav class="cr-indice" aria-label="Case studies">
+    <a href="#case-ds" data-tags="ds ia growth"><span>01</span>Design systems for growth</a>
+    <a href="#case-perf" data-tags="criativo growth"><span>02</span>Creative strategy meets performance</a>
+    <a href="#case-tools" data-tags="ia growth"><span>03</span>Interactive growth tools</a>
+    <a href="#case-saas" data-tags="produto ds"><span>04</span>Digital experiences for tourism</a>
+    <a href="#case-ia" data-tags="ia criativo"><span>05</span>AI-powered audiovisual studio</a>
+    <a href="#case-lanc" data-tags="criativo growth"><span>06</span>AI agents launch campaign</a>
+  </nav>
+</section>
+
+<div class="cr-cases" data-cr-cases>
+
+<!-- ============================================================ 01 DESIGN SYSTEM -->
+<article id="case-ds" class="cr-caso" data-tags="ds ia growth" aria-labelledby="case-ds-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">01</span>
+      <ul class="cr-caso-tags"><li>Design systems</li><li>AI products</li><li>Growth &amp; CRO</li></ul>
+      <h2 id="case-ds-titulo">Building a scalable design system for&nbsp;growth</h2>
+      <p class="cr-caso-lead">How I turned four disconnected landing pages into one library that designers, developers and AI tools build&nbsp;with.</p>
+      <a class="cr-caso-completo" href="{{link:scale}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Growth Designer</dd></div><div><dt>Scope</dt><dd>Design system, AI-assisted development</dd></div><div><dt>Output</dt><dd>41+ components in Storybook</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:ds}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Clint is a CRM and sales platform. Its acquisition runs on landing pages that marketing launches, changes and tests all the&nbsp;time.</p></section>
+    <section><h3>The challenge</h3><p>Four landing page projects had grown apart. Each one had its own patterns and duplicated components, there was no single source of truth, and every new page or test meant rebuilding pieces that already&nbsp;existed.</p></section>
+    <section><h3>My role</h3><p>I led the design system end to end: audit, structure, components, documentation and the bridge to AI-assisted&nbsp;development.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Audit</b><span>Mapped the patterns and components repeated across the four&nbsp;projects.</span></li>
+      <li><b>Foundations</b><span>Defined design tokens for colour, type, spacing and responsive&nbsp;behaviour.</span></li>
+      <li><b>Components</b><span>Turned the patterns into 41+ reusable components, documented in&nbsp;Storybook.</span></li>
+      <li><b>Docs for AI</b><span>Wrote documentation that AI tools like Claude and Codex read, so new pages are built on the system instead of from&nbsp;scratch.</span></li>
+      <li><b>Adoption</b><span>Worked with marketing, technology and development to put the library to&nbsp;use.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Results</h3><div class="cr-caso-numeros"><div><b>41+</b><span>documented, reusable components</span></div><div><b>4</b><span>landing page projects unified into one library</span></div><div><b>1</b><span>source of truth for design, code and AI tools</span></div></div></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Storybook}}{{ferr:Claude Code}}{{ferr:Codex}}{{ferr:Cursor}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 02 PERFORMANCE -->
+<article id="case-perf" class="cr-caso" data-tags="criativo growth" aria-labelledby="case-perf-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">02</span>
+      <ul class="cr-caso-tags"><li>Creative strategy</li><li>Growth &amp; CRO</li></ul>
+      <h2 id="case-perf-titulo">Creative strategy meets&nbsp;performance</h2>
+      <p class="cr-caso-lead">Creative concepts judged by the bookings and the quality of the leads they bring, not only by&nbsp;clicks.</p>
+      <a class="cr-caso-completo" href="{{link:criativos}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Concept, scripts, visual direction</dd></div><div><dt>Channel</dt><dd>Meta Ads</dd></div><div><dt>Period</dt><dd>October and November 2026</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:perf}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Clint brings in customers through paid campaigns that lead people to book a demo with sales. The account needed creatives that brought qualified bookings, not just&nbsp;traffic.</p></section>
+    <section><h3>The challenge</h3><p>Make creative a growth lever: concepts that stop the scroll, explain the product and bring the leads sales actually wants, at a lower cost per&nbsp;booking.</p></section>
+    <section><h3>My role</h3><p>Creative concepts, scripts and storyboards, visual direction and execution, and the analysis of every creative after&nbsp;launch.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Concepts</b><span>Created the creative concepts, including Frankenstein and Talking&nbsp;Objects.</span></li>
+      <li><b>Scripts</b><span>Wrote the scripts and storyboards for each&nbsp;piece.</span></li>
+      <li><b>Production</b><span>Directed and produced the visuals of the&nbsp;campaign.</span></li>
+      <li><b>Analysis</b><span>Read every creative by CTR, cost per booking and lead&nbsp;quality.</span></li>
+      <li><b>Next round</b><span>Fed what worked back into the next&nbsp;concepts.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Results</h3><div class="cr-caso-numeros"><div><b>R$ 687k</b><span>in contracts linked to Frankenstein since July 2025</span></div><div><b>1.4x</b><span>the return of the Meta account average, on the same ruler</span></div><div><b>83/147</b><span>Meta Ads bookings in November 2026 came from the two concepts</span></div></div></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Photoshop}}{{ferr:After Effects}}{{ferr:Premiere Pro}}{{ferr:Meta Ads}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 03 FERRAMENTAS INTERATIVAS -->
+<article id="case-tools" class="cr-caso" data-tags="ia growth" aria-labelledby="case-tools-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">03</span>
+      <ul class="cr-caso-tags"><li>AI products</li><li>Growth &amp; CRO</li></ul>
+      <h2 id="case-tools-titulo">Interactive tools as growth&nbsp;experiences</h2>
+      <p class="cr-caso-lead">Calculators and diagnostics that give people something useful first, and qualify the lead along the&nbsp;way.</p>
+      <a class="cr-caso-completo" href="{{link:ferramentas}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>AI product design, build and integration</dd></div><div><dt>Goal</dt><dd>Lead generation and qualification</dd></div><div><dt>Stack</dt><dd>Lovable, Claude, Codex, webhooks</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:tools}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Most forms ask for something before giving anything back. For a sales platform, that means fewer leads, and colder&nbsp;ones.</p></section>
+    <section><h3>The challenge</h3><p>Turn the questions prospects already have about their business into tools they want to use, and use those answers to qualify the&nbsp;lead.</p></section>
+    <section><h3>My role</h3><p>Product thinking, user journey, interface, the build itself and the integration with the&nbsp;CRM.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Questions</b><span>Started from the questions prospects ask before they talk to&nbsp;sales.</span></li>
+      <li><b>Experience</b><span>Designed calculators and diagnostics around them, with the journey, forms and&nbsp;micro-interactions.</span></li>
+      <li><b>Build</b><span>Built them with AI-assisted development in Lovable, Claude and&nbsp;Codex.</span></li>
+      <li><b>CRM</b><span>Connected each tool to the CRM through webhooks and automations, so every answer arrives as qualified&nbsp;data.</span></li>
+      <li><b>After capture</b><span>Designed what happens before and after the lead is&nbsp;captured.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Outcome</h3><div class="cr-caso-numeros"><div><b>Useful first</b><span>people get an answer about their business before any sales talk</span></div><div><b>Qualified</b><span>answers reach the CRM as data the sales team can act on</span></div><div><b>Fast to ship</b><span>AI-assisted development takes each tool from idea to live page</span></div></div></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Lovable}}{{ferr:Claude Code}}{{ferr:Codex}}{{ferr:Make}}{{ferr:Webhooks}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 04 SAAS TURISMO -->
+<article id="case-saas" class="cr-caso" data-tags="produto ds" aria-labelledby="case-saas-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">04</span>
+      <ul class="cr-caso-tags"><li>Product design</li><li>Design systems</li></ul>
+      <h2 id="case-saas-titulo">Designing digital experiences for&nbsp;tourism</h2>
+      <p class="cr-caso-lead">Consistent interfaces and an Atomic Design system for a SaaS platform used by tourism&nbsp;operators.</p>
+      <a class="cr-caso-completo" href="{{link:xpert}}">Read the full Xpert case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Binamik</dd></div><div><dt>Role</dt><dd>UX/UI Designer</dd></div><div><dt>Period</dt><dd>January to September 2023</dd></div><div><dt>Product</dt><dd>SaaS for tourism</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:saas}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Binamik is a platform for the tourism industry, bringing bookings, payments, sales and distribution into one&nbsp;product.</p></section>
+    <section><h3>The challenge</h3><p>Keep a growing product consistent: many screens, many flows and a team shipping in&nbsp;parallel.</p></section>
+    <section><h3>My role</h3><p>Interface design and the evolution of the design system, side by side with the&nbsp;developers.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Interfaces</b><span>Designed interfaces for the platform's&nbsp;flows.</span></li>
+      <li><b>System</b><span>Structured and evolved the design system in Figma with Atomic&nbsp;Design.</span></li>
+      <li><b>Libraries</b><span>Built reusable component libraries and visual&nbsp;patterns.</span></li>
+      <li><b>Hand-off</b><span>Worked with developers on implementation and&nbsp;consistency.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Outcome</h3><div class="cr-caso-numeros"><div><b>Atomic</b><span>a design system in Figma, from tokens to full screens</span></div><div><b>Shared</b><span>components used by design and development alike</span></div><div><b>Consistent</b><span>new flows follow the same patterns as the rest of the product</span></div></div></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Atomic Design}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 05 ESTÚDIO DE IA -->
+<article id="case-ia" class="cr-caso" data-tags="ia criativo" aria-labelledby="case-ia-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">05</span>
+      <ul class="cr-caso-tags"><li>AI products</li><li>Creative strategy</li></ul>
+      <h2 id="case-ia-titulo">An AI-powered audiovisual&nbsp;studio</h2>
+      <p class="cr-caso-lead">A video studio run through a conversation with Claude, with an editor to fine-tune every&nbsp;cut.</p>
+      <a class="cr-caso-completo" href="{{link:estudio}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Concept, AI workflow and editor</dd></div><div><dt>Focus</dt><dd>AI in audiovisual production</dd></div><div><dt>Format</dt><dd>Video and animation</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:ia}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Audiovisual work is slow: ideas, scripts, boards, production and editing each take their own&nbsp;time.</p></section>
+    <section><h3>The challenge</h3><p>Use AI at every step, from ideation to the final cut, and keep the creative direction&nbsp;human.</p></section>
+    <section><h3>My role</h3><p>Concept, creative direction and production of the&nbsp;pieces.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Ideation</b><span>Ideas and scripts developed with&nbsp;AI.</span></li>
+      <li><b>Boards</b><span>Visual prototypes and storyboards before&nbsp;production.</span></li>
+      <li><b>Production</b><span>Video, animation and editing of the final&nbsp;pieces.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Results</h3><div class="cr-caso-numeros"><div><b>88</b><span>video projects produced in the studio</span></div><div><b>16</b><span>approved video templates, ready to repeat</span></div><div><b>49</b><span>caption styles in the Clint Editor</span></div></div></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Claude Code}}{{ferr:After Effects}}{{ferr:Premiere Pro}}{{ferr:Photoshop}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 06 LANÇAMENTO DOS AGENTES -->
+<article id="case-lanc" class="cr-caso" data-tags="criativo growth" aria-labelledby="case-lanc-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">06</span>
+      <ul class="cr-caso-tags"><li>Creative strategy</li><li>Growth &amp; CRO</li></ul>
+      <h2 id="case-lanc-titulo">One idea, every touchpoint</h2>
+      <p class="cr-caso-lead">The launch of Clint's AI agents as one visual world: photo shoot, short videos, landing page, folder, event stand and merch.</p>
+      <a class="cr-caso-completo" href="{{link:lancamento}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Visual direction and design</dd></div><div><dt>Event</dt><dd>Hotmart FIRE</dd></div><div><dt>Touchpoints</dt><dd>6</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa"><img src="assets/cases/clint/lanc-feed.jpg" width="1000" height="1250" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%"></div>
+  </div>
+</article>
+
+<p class="cr-cases-vazio" data-cr-vazio hidden>No case studies in this filter yet.</p>
+</div>
+
+<!-- ============================================================ FECHAMENTO -->
+<section id="contato-cases" class="section-rhythm relative overflow-hidden bg-surface text-ink black-horizon-footer"><div class="black-footer-universe" aria-hidden="true"><div class="black-footer-atmosphere"></div><div class="black-footer-horizon-glow"></div><div class="black-footer-planet"><div class="black-footer-lights"></div></div></div><div class="black-footer-invitation">{{marca:black-footer-mark}}<h2 style="max-width:23ch" class="font-display font-normal text-pretty text-display-lg black-footer-title">Let's turn attention<br><span class="black-silver-type black-encontro-prata">into growth</span></h2><p class="black-footer-date text-label uppercase">Florianópolis, Brazil · Open to new challenges</p><span class="cr-fechamento-acoes"><a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3" data-contato="agenda" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 rounded-full text-label font-medium uppercase no-underline transition-[background-color,color,transform] duration-(--duration-quick) ease-(--ease-out-strong) active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 bg-lime text-lime-ink hover:bg-lime-strong h-11 px-6">{{i:calendario:size-4}}Book a call</a><a href="mailto:jhoncamiloux@gmail.com" data-contato="email" class="inline-flex items-center justify-center gap-2 rounded-full text-label font-medium uppercase no-underline transition-[background-color,color,transform] duration-(--duration-quick) ease-(--ease-out-strong) active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50 glass text-white/75 hover:text-white h-11 px-6">Email me</a></span><nav class="cr-redes" aria-label="Social"><a href="#" data-contato="linkedin" aria-label="LinkedIn" title="LinkedIn">{{rede:linkedin}}</a><a href="#" data-contato="behance" aria-label="Behance" title="Behance">{{rede:behance}}</a><a href="#" data-contato="medium" aria-label="Medium" title="Medium">{{rede:medium}}</a><a href="mailto:jhoncamiloux@gmail.com" data-contato="email" aria-label="E-mail" title="E-mail">{{i:email}}</a><a href="#" data-contato="cv" aria-label="CV" title="CV">{{i:baixar}}</a></nav></div>
+<nav class="black-footer-navigation" aria-label="Explore the portfolio"><a href="{{link:home}}" class="anel-foco"><span class="text-label">01</span><span>Home</span>{{i:seta:size-5 shrink-0 size-4}}</a><a href="{{link:home}}#services" class="anel-foco"><span class="text-label">02</span><span>What I do</span>{{i:seta:size-5 shrink-0 size-4}}</a><a href="{{link:home}}#about" class="anel-foco"><span class="text-label">03</span><span>About me</span>{{i:seta:size-5 shrink-0 size-4}}</a><a href="{{link:home}}#proximo" class="anel-foco"><span class="text-label">04</span><span>Contact</span>{{i:seta:size-5 shrink-0 size-4}}</a></nav></section>
+<footer class="ins-creditos text-label uppercase" data-astro-cid-exu5467o><span>Camilo Rios</span>{{idiomas}}<span>Senior Product Designer · 2026</span></footer>
+</main>
+
+<script type="module" src="js/trabalhos.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

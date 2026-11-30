@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scale · Clint design system · Camilo Rios</title>
+<meta name="description" content="How four Clint landing pages became one design system: an audit, tokens in four layers, 41 components in Storybook, rules for AI tools and governance.">
+<meta property="og:title" content="Scale · Clint design system · Camilo Rios">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="case-scale.html"><link rel="alternate" hreflang="pt-BR" href="case-scale-pt.html"><link rel="alternate" hreflang="es" href="case-scale-es.html"><link rel="alternate" hreflang="x-default" href="case-scale.html"><meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#f4f5fb">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<script src="js/idioma.js?v=97680a56"></script>
+<script src="js/config.js?v=3749ecc0"></script>
+<link rel="stylesheet" href="css/base.css?v=25f525ef">
+<link rel="stylesheet" href="css/black.css?v=47276530">
+<link rel="stylesheet" href="css/portfolio.css?v=22c29202">
+<link rel="stylesheet" href="css/case.css?v=f6c14d02">
+</head>
+<body class="campanha-black-2026 cx-pagina">
+
+<header class="cr-topo cr-topo--pagina cx-topo">
+  <a class="cr-marca" href="index.html" aria-label="Jhon Camilo Rios, home"><svg viewBox="0 0 451 450" fill="#6670FF" aria-hidden="true" class="cr-marca-logo"><path d="M195.467 380.109C195.467 361.153 195.439 342.199 195.485 323.244C195.499 317.738 195.362 312.199 189.35 309.691C183.163 307.109 179.465 311.464 175.636 315.312C159.176 331.845 142.446 348.115 126.258 364.91C119.42 372.003 113.978 372.97 107.015 365.177C99.58 356.856 91.4972 349.077 83.3279 341.458C77.1416 335.689 76.2404 330.772 82.7671 324.429C99.8429 307.832 116.303 290.598 133.473 274.101C145.989 262.075 162.847 261.689 175.397 273.784C199.191 296.713 222.329 320.329 245.589 343.806C251.637 349.91 254.327 357.456 254.237 366.262C253.999 389.588 253.8 412.928 254.324 436.244C254.558 446.678 250.148 449.456 240.418 449.685C195.462 450.744 195.467 450.96 195.467 406.354C195.467 397.606 195.467 388.857 195.467 380.109Z" /><path d="M379.77 253.732C360.778 253.732 341.787 253.761 322.795 253.715C317.277 253.701 311.789 253.752 309.503 260.113C307.479 265.749 311.239 269.198 314.725 272.683C330.907 288.865 346.758 305.397 363.382 321.111C371.855 329.121 372.875 334.806 363.97 343.717C333.095 374.613 333.396 374.919 302.399 344.002C293.091 334.717 283.553 325.648 274.563 316.064C262.069 302.745 261.9 285.975 274.537 273.064C297.355 249.75 320.643 226.896 343.67 203.786C349.487 197.946 356.371 194.998 364.583 194.999C388.931 195.005 413.28 195.168 437.625 194.89C445.486 194.8 448.758 197.529 449.425 205.715C453.344 253.742 453.508 253.729 406.066 253.729C397.301 253.729 388.536 253.729 379.771 253.729L379.77 253.732Z" /><path d="M254.157 68.9416C254.161 87.4124 254.151 105.883 254.165 124.354C254.17 130.134 253.152 136.529 259.85 139.574C266.729 142.703 270.583 137.459 274.678 133.364C290.832 117.21 307.274 101.329 322.982 84.7531C330.446 76.877 335.658 77.2113 343.346 84.7257C375.54 116.194 375.744 115.99 344.311 147.382C335.368 156.313 326.574 165.401 317.417 174.106C303.321 187.504 287.016 188.036 273.396 174.771C250.067 152.052 227.262 128.793 204.246 105.751C198.491 99.9901 195.458 93.1155 195.477 84.8701C195.528 60.5656 195.712 36.2596 195.355 11.9596C195.226 3.16568 198.491 -0.332439 207.331 0.0246676C218.979 0.494224 230.671 0.436482 242.323 0.036827C251.1 -0.264054 254.469 3.24926 254.279 12.069C253.869 31.0169 254.153 49.98 254.156 68.9371L254.157 68.9416Z" /><path d="M69.8935 195.908C88.884 195.897 107.873 195.908 126.863 195.891C132.41 195.887 137.882 195.339 140.055 189.114C141.989 183.57 138.323 180.008 134.812 176.502C118.276 159.989 102.019 143.185 85.1321 127.039C77.5249 119.767 77.0326 114.582 84.7248 106.63C116.054 74.247 115.823 74.0175 147.338 105.368C156.313 114.296 165.549 122.984 174.149 132.261C187.827 147.018 187.846 163.303 173.828 177.648C151.71 200.281 129.115 222.449 106.745 244.834C100.214 251.37 92.528 254.484 83.1475 254.382C59.7775 254.13 36.4 254.026 13.0346 254.44C3.83491 254.602 -0.477722 251.82 0.0556579 241.968C0.660459 230.802 0.677177 219.553 0.0480617 208.39C-0.505073 198.587 3.71182 195.596 12.9282 195.794C31.9095 196.201 50.9046 195.917 69.895 195.906L69.8935 195.908Z" /><path d="M225.5 267.444C248.951 267.444 267.962 248.433 267.962 224.982C267.962 201.531 248.951 182.52 225.5 182.52C202.048 182.52 183.037 201.531 183.037 224.982C183.037 248.433 202.048 267.444 225.5 267.444Z" /></svg>Jhon</a>
+  <nav class="cr-menu" aria-label="Main">
+    <a href="index.html">Home</a><a href="work.html" aria-current="page">Cases</a><a href="index.html#services">Services</a><a href="index.html#about">About</a>
+  </nav>
+  <nav class="cr-idiomas" aria-label="Language"><a href="case-scale.html" data-idioma="en" hreflang="en" lang="en" title="English" aria-label="English" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><g fill="#B22234"><rect y="0" width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.8"/></g><rect width="11" height="12.95" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.2" cy="2.2" r=".7"/><circle cx="5.5" cy="2.2" r=".7"/><circle cx="8.8" cy="2.2" r=".7"/><circle cx="3.85" cy="4.8" r=".7"/><circle cx="7.15" cy="4.8" r=".7"/><circle cx="2.2" cy="7.4" r=".7"/><circle cx="5.5" cy="7.4" r=".7"/><circle cx="8.8" cy="7.4" r=".7"/><circle cx="3.85" cy="10" r=".7"/><circle cx="7.15" cy="10" r=".7"/></g></svg></a><a href="case-scale-pt.html" data-idioma="pt" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#009B3A"/><path d="M12 4.2 22 12l-10 7.8L2 12Z" fill="#FEDF00"/><circle cx="12" cy="12" r="4.4" fill="#002776"/><path d="M7.8 11.1c2.8-.6 5.8-.2 8.3 1.2" stroke="#fff" stroke-width=".9" fill="none"/></svg></a><a href="case-scale-es.html" data-idioma="es" hreflang="es" lang="es" title="Español" aria-label="Español"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="12" fill="#FCD116"/><rect y="12" width="24" height="6" fill="#003893"/><rect y="18" width="24" height="6" fill="#CE1126"/></svg></a></nav>
+  <a class="cr-topo-cta" href="#cx-contato">Get in touch</a>
+</header>
+
+<main class="cx-miolo">
+
+<!-- ============================================================ ABERTURA -->
+<section class="cx-heroi" aria-labelledby="cx-titulo">
+  <div class="cx-heroi-topo">
+    <div class="cx-heroi-texto">
+      <a class="cx-voltar" href="work.html"><svg viewBox="0 0 24 24" class="cx-voltar-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>All cases</a>
+      <p class="cx-eyebrow"><span class="cx-ponto"></span>Case study · Clint · Design system</p>
+      <h1 id="cx-titulo">One system,<br><span>every page.</span></h1>
+      <p class="cx-lead">Clint sells through landing pages that marketing launches and tests every week. I turned four pages that had grown apart into one system that design, code and AI tools build with.</p>
+      <div class="cx-acoes">
+        <a class="cx-btn cx-btn--lima" href="#etapas">See the step by step <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="cx-btn cx-btn--linha" href="#resultado">See the result <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></svg></a>
+      </div>
+      <ul class="cx-provas"><li>41 components</li><li>4 token layers</li><li>Storybook</li></ul>
+    </div>
+    <figure class="cx-heroi-imagem">
+      <div class="cl-tela cl-ao-vivo cl-ao-vivo--mexe" data-cl-ao-vivo><img src="assets/cases/clint/site-clint-home.jpg" width="1440" height="852" alt="Clint website built with the design system: AI prompt bar, suggestion chips and the WhatsApp phone mockup"><iframe src="https://www.useclint.com/" sandbox="allow-scripts allow-same-origin allow-popups" title="Clint website, live and scrollable"></iframe><span class="cl-dica">Scroll inside</span></div>
+      <div class="cx-flutua"><small>Components</small><b>41</b><span>reusable, documented in Storybook</span></div>
+    </figure>
+  </div>
+</section>
+
+<nav class="cl-trilha cl-trilha--5" aria-label="Clint cases">
+  <p>Clint cases</p>
+  <ol>
+    <li><span aria-current="page">Design system</span></li>
+    <li><a href="case-launch.html">AI agents launch</a></li>
+    <li><a href="case-creatives.html">Performance creatives</a></li>
+    <li><a href="case-tools.html">Interactive tools</a></li>
+    <li><a href="case-studio.html">AI video studio</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ SOBRE -->
+<section class="cx-sobre" aria-labelledby="cx-sobre-titulo">
+  <p class="cx-eyebrow"><span class="cx-ponto"></span>The problem</p>
+  <div class="cx-sobre-grade">
+    <h2 id="cx-sobre-titulo">Every new page used to start <em>from zero.</em></h2>
+    <div class="cx-sobre-texto">
+      <p>Each landing page brought its own button, card and input, with small differences in color, radius, spacing and type. Added up, that meant rework on every launch and every test.</p>
+      <p class="cx-sobre-visao"><b>Goal</b> “Every page is born from the same decisions.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="cx-numeros" aria-label="Project in numbers">
+  <article class="cx-num"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span><small>Components</small><b>41</b><p>reusable components in 19 families, each with a live demo</p></article>
+  <article class="cx-num"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg></span><small>Tokens</small><b>4</b><p>layers: primitive, semantic, component and product</p></article>
+  <article class="cx-num cx-num--lima"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span><small>Landing pages</small><b>4</b><p>landing pages unified into one library</p></article>
+  <article class="cx-num"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></svg></span><small>Themes</small><b>2</b><p>light and dark, from the same tokens</p></article>
+</section>
+
+<ul class="cx-ferramentas" aria-label="Methods and tools"><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.7 4.3a2.4 2.4 0 0 1 3.4 0l.6.6a2.4 2.4 0 0 1 0 3.4L9 19l-5 1 1-5Z"/><path d="m14 6 4 4"/></svg>Figma</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>Design tokens</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg>Storybook</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Claude Code</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Codex</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></svg>WCAG contrast</li></ul>
+
+<!-- ============================================================ PASSO A PASSO -->
+<section id="etapas" class="cl-etapas" aria-labelledby="cl-etapas-titulo">
+  <header class="cl-etapas-topo"><p class="cx-eyebrow"><span class="cx-ponto"></span>Step by step</p><h2 id="cl-etapas-titulo">From four pages<br><span>to one language.</span></h2><p>Five steps, each one shown with the real material.</p></header>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>1</b>Audit</p>
+      <h3>Map what repeats</h3>
+      <p>I laid the four landing pages side by side and listed every button, card, input and section. The same piece existed in three or four versions.</p>
+      <ul class="cl-pontos"><li>The same lead card, built three different ways</li><li>A different radius, padding and font on each page</li><li>No single place to change a color</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel" role="img" aria-label="Before: the same card in three different versions. After: three identical cards from the same components">
+      <div class="cl-antes">
+        <div class="cl-antes-col"><p><b>Before</b> · 3 versions</p><div class="cl-peca cl-peca--a">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--b">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--c">New lead<i>Create agent</i></div></div>
+        <div class="cl-antes-col cl-antes-col--depois"><p><b>After</b> · 1 component</p><div class="cl-peca cl-peca--ok">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--ok">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--ok">New lead<i>Create agent</i></div></div>
+      </div>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>2</b>Tokens</p>
+      <h3>Decide once, in layers</h3>
+      <p>Every value became a token, organized in four layers. Changing the theme means changing one layer, not hunting hex codes in the code.</p>
+      <ul class="cl-pontos"><li>Color, type, spacing, radius and motion</li><li>Light and dark themes from the same tokens</li><li>Contrast checked on the token pairs, not at the end</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ol class="cl-token" aria-label="The path of one decision, from primitive to product">
+        <li><small>1 · Primitive</small><i></i><code>violet.500</code><code>#622FFD</code></li>
+        <li><small>2 · Semantic</small><i></i><code>accent.solid</code></li>
+        <li><small>3 · Component</small><i></i><code>button.primary.bg</code></li>
+        <li><small>4 · Product</small><span class="cl-token-botao">Create agent</span></li>
+      </ol>
+      <p class="cl-token-nota">Brand color isn't automatically text color. Purple text on the dark background uses its own token, with 7.27:1 contrast (AAA).</p>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>3</b>Components</p>
+      <h3>Turn patterns into components</h3>
+      <p>The patterns became 41 React components in 19 families, each with its states, variants and sizes, and a live demo in Storybook.</p>
+      <ul class="cl-pontos"><li>Every component maps to a documented CSS block</li><li>Real product screenshots, never stock images</li><li>A component registry lists all of them</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cl-duas"><img src="assets/cases/clint/produto-funil.jpg" width="1600" height="800" alt="Clint CRM funnel with deal cards in columns" loading="lazy"><img src="assets/cases/clint/componente-card.jpg" width="1000" height="601" alt="Deal card component: tag, name, value, owner and quick actions" loading="lazy"></div>
+      <ul class="cl-familias">
+        <li><b>Actions</b><span>Button: primary, gradient, WhatsApp, outline, ghost</span></li>
+        <li><b>Forms</b><span>Field, Input, Checkbox</span></li>
+        <li><b>Feedback</b><span>Alert, Skeleton, Spinner, Tooltip</span></li>
+        <li><b>WhatsApp</b><span>Phone mockup and chat bubbles</span></li>
+        <li><b>Pricing and FAQ</b><span>Price card, FAQ</span></li>
+        <li class="cl-familias-ia"><b>AI</b><span>AI seal, AI prompt, AI signature</span></li>
+      </ul>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>4</b>Rules for AI</p>
+      <h3>Write the rules AI follows</h3>
+      <p>Each component got a usage note that AI tools read. Claude and Codex build new pages inside the same decisions instead of inventing new ones.</p>
+      <ul class="cl-pontos"><li>A usage note next to every component</li><li>Tone of voice written as rules, with examples</li><li>A portable version of the system for Claude Code</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cl-compara">
+        <div class="cl-nao"><h4>Without the system</h4><code>“Create a landing page.”</code><ul><li>Different colors</li><li>New spacing on every section</li><li>Invented components</li></ul></div>
+        <div class="cl-sim"><h4>With the system</h4><code>“Use the product's tokens and components.”</code><ul><li>The same colors</li><li>The same spacing</li><li>The same components</li></ul></div>
+      </div>
+      <ul class="cl-regras" aria-label="Some of the written rules"><li>No emoji</li><li>Every number has a source</li><li>The button says what happens</li><li>One gradient per page</li><li>Real screenshots only</li></ul>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>5</b>Governance</p>
+      <h3>Keep it alive</h3>
+      <p>A system only scales if it has rules for change. Every component has a life cycle, and every change passes a definition of done.</p>
+      <ul class="cl-pontos"><li>One source of truth between design and engineering</li><li>A changelog for every change that affects others</li><li>Hardcoded colors can only go down, never up</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ol class="cl-ciclo" aria-label="Component life cycle">
+        <li><b>Experimental</b><span>Tested on one page</span></li>
+        <li><b>Stable</b><span>A public contract</span></li>
+        <li><b>Deprecated</b><span>Has a replacement</span></li>
+        <li><b>Removed</b><span>Out of the library</span></li>
+      </ol>
+      <div class="cl-dod">
+        <p>Definition of done</p>
+        <ol>
+          <li>Uses existing tokens and components</li>
+          <li>Updates the real component, not only the demo</li>
+          <li>Updates the component registry</li>
+          <li>Updates the showcase</li>
+          <li>Writes the changelog</li>
+          <li>Passes the sync audit</li>
+        </ol>
+      </div>
+    </figure>
+  </article>
+</section>
+
+<!-- ============================================================ RESULTADO -->
+<section id="resultado" class="cx-bloco cx-caso" aria-labelledby="cx-caso-titulo">
+  <figure class="cx-caso-imagem">
+    <div class="cl-tela cl-ao-vivo" data-cl-ao-vivo><img src="assets/cases/clint/lanc-lp.jpg" width="1440" height="900" alt="AI agents landing page built with the design system" loading="lazy"><iframe src="https://agente-de-ia-clint.vercel.app/" sandbox="allow-scripts allow-same-origin allow-popups" title="AI agents landing page, live" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+    <figcaption class="cl-legenda">The AI agents landing page, live: built with the system.</figcaption>
+  </figure>
+  <div class="cx-caso-texto">
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>The result</p>
+    <h2 id="cx-caso-titulo">A shared language for<br><span>design, code and growth.</span></h2>
+    <p>New pages now start from the system. The AI agents launch page was built on the same tokens and components.</p>
+    <a class="cx-link" href="https://agente-de-ia-clint.vercel.app/" target="_blank" rel="noopener">Open the landing page <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+    <a class="cx-link" href="case-launch.html">See the AI agents launch case <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </div>
+  <ul class="cx-caso-lista" aria-label="What changed for each team">
+    <li><span style="--c:#622ffd"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.7 4.3a2.4 2.4 0 0 1 3.4 0l.6.6a2.4 2.4 0 0 1 0 3.4L9 19l-5 1 1-5Z"/><path d="m14 6 4 4"/></svg></span><div><b>Design</b><small>Fewer repeated decisions</small></div></li>
+    <li><span style="--c:#22c55e"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg></span><div><b>Engineering</b><small>One shared reference</small></div></li>
+    <li><span style="--c:#f97316"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span><div><b>Growth</b><small>Faster campaigns and tests</small></div></li>
+    <li><span style="--c:#06b6d4"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/></svg></span><div><b>AI</b><small>Context to build consistent pages</small></div></li>
+  </ul>
+</section>
+
+<!-- ============================================================ CHAMADA FINAL -->
+<section id="cx-contato" class="cx-cta" aria-labelledby="cx-cta-titulo">
+  <div>
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>Next step</p>
+    <h2 id="cx-cta-titulo">Pages taking too long<br><span>to ship?</span></h2>
+    <p>Let's build the system that lets your team, and your AI tools, ship faster without losing consistency.</p>
+  </div>
+  <div class="cx-cta-acoes">
+    <a class="cx-btn cx-btn--lima" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3" data-contato="agenda" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>Book a call</a>
+    <a class="cx-btn cx-btn--linha" href="mailto:jhoncamiloux@gmail.com" data-contato="email"><svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email me</a>
+    <a class="cx-link" href="work.html">See all cases <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </div>
+  <span class="cx-cta-logo" aria-hidden="true"><svg viewBox="0 0 451 450" fill="#6670FF" aria-hidden="true" class="cx-cta-marca"><path d="M195.467 380.109C195.467 361.153 195.439 342.199 195.485 323.244C195.499 317.738 195.362 312.199 189.35 309.691C183.163 307.109 179.465 311.464 175.636 315.312C159.176 331.845 142.446 348.115 126.258 364.91C119.42 372.003 113.978 372.97 107.015 365.177C99.58 356.856 91.4972 349.077 83.3279 341.458C77.1416 335.689 76.2404 330.772 82.7671 324.429C99.8429 307.832 116.303 290.598 133.473 274.101C145.989 262.075 162.847 261.689 175.397 273.784C199.191 296.713 222.329 320.329 245.589 343.806C251.637 349.91 254.327 357.456 254.237 366.262C253.999 389.588 253.8 412.928 254.324 436.244C254.558 446.678 250.148 449.456 240.418 449.685C195.462 450.744 195.467 450.96 195.467 406.354C195.467 397.606 195.467 388.857 195.467 380.109Z" /><path d="M379.77 253.732C360.778 253.732 341.787 253.761 322.795 253.715C317.277 253.701 311.789 253.752 309.503 260.113C307.479 265.749 311.239 269.198 314.725 272.683C330.907 288.865 346.758 305.397 363.382 321.111C371.855 329.121 372.875 334.806 363.97 343.717C333.095 374.613 333.396 374.919 302.399 344.002C293.091 334.717 283.553 325.648 274.563 316.064C262.069 302.745 261.9 285.975 274.537 273.064C297.355 249.75 320.643 226.896 343.67 203.786C349.487 197.946 356.371 194.998 364.583 194.999C388.931 195.005 413.28 195.168 437.625 194.89C445.486 194.8 448.758 197.529 449.425 205.715C453.344 253.742 453.508 253.729 406.066 253.729C397.301 253.729 388.536 253.729 379.771 253.729L379.77 253.732Z" /><path d="M254.157 68.9416C254.161 87.4124 254.151 105.883 254.165 124.354C254.17 130.134 253.152 136.529 259.85 139.574C266.729 142.703 270.583 137.459 274.678 133.364C290.832 117.21 307.274 101.329 322.982 84.7531C330.446 76.877 335.658 77.2113 343.346 84.7257C375.54 116.194 375.744 115.99 344.311 147.382C335.368 156.313 326.574 165.401 317.417 174.106C303.321 187.504 287.016 188.036 273.396 174.771C250.067 152.052 227.262 128.793 204.246 105.751C198.491 99.9901 195.458 93.1155 195.477 84.8701C195.528 60.5656 195.712 36.2596 195.355 11.9596C195.226 3.16568 198.491 -0.332439 207.331 0.0246676C218.979 0.494224 230.671 0.436482 242.323 0.036827C251.1 -0.264054 254.469 3.24926 254.279 12.069C253.869 31.0169 254.153 49.98 254.156 68.9371L254.157 68.9416Z" /><path d="M69.8935 195.908C88.884 195.897 107.873 195.908 126.863 195.891C132.41 195.887 137.882 195.339 140.055 189.114C141.989 183.57 138.323 180.008 134.812 176.502C118.276 159.989 102.019 143.185 85.1321 127.039C77.5249 119.767 77.0326 114.582 84.7248 106.63C116.054 74.247 115.823 74.0175 147.338 105.368C156.313 114.296 165.549 122.984 174.149 132.261C187.827 147.018 187.846 163.303 173.828 177.648C151.71 200.281 129.115 222.449 106.745 244.834C100.214 251.37 92.528 254.484 83.1475 254.382C59.7775 254.13 36.4 254.026 13.0346 254.44C3.83491 254.602 -0.477722 251.82 0.0556579 241.968C0.660459 230.802 0.677177 219.553 0.0480617 208.39C-0.505073 198.587 3.71182 195.596 12.9282 195.794C31.9095 196.201 50.9046 195.917 69.895 195.906L69.8935 195.908Z" /><path d="M225.5 267.444C248.951 267.444 267.962 248.433 267.962 224.982C267.962 201.531 248.951 182.52 225.5 182.52C202.048 182.52 183.037 201.531 183.037 224.982C183.037 248.433 202.048 267.444 225.5 267.444Z" /></svg></span>
+</section>
+
+</main>
+<footer class="cx-rodape"><span>Jhon Camilo Rios</span><nav class="cr-idiomas" aria-label="Language"><a href="case-scale.html" data-idioma="en" hreflang="en" lang="en" title="English" aria-label="English" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><g fill="#B22234"><rect y="0" width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.8"/></g><rect width="11" height="12.95" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.2" cy="2.2" r=".7"/><circle cx="5.5" cy="2.2" r=".7"/><circle cx="8.8" cy="2.2" r=".7"/><circle cx="3.85" cy="4.8" r=".7"/><circle cx="7.15" cy="4.8" r=".7"/><circle cx="2.2" cy="7.4" r=".7"/><circle cx="5.5" cy="7.4" r=".7"/><circle cx="8.8" cy="7.4" r=".7"/><circle cx="3.85" cy="10" r=".7"/><circle cx="7.15" cy="10" r=".7"/></g></svg></a><a href="case-scale-pt.html" data-idioma="pt" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#009B3A"/><path d="M12 4.2 22 12l-10 7.8L2 12Z" fill="#FEDF00"/><circle cx="12" cy="12" r="4.4" fill="#002776"/><path d="M7.8 11.1c2.8-.6 5.8-.2 8.3 1.2" stroke="#fff" stroke-width=".9" fill="none"/></svg></a><a href="case-scale-es.html" data-idioma="es" hreflang="es" lang="es" title="Español" aria-label="Español"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="12" fill="#FCD116"/><rect y="12" width="24" height="6" fill="#003893"/><rect y="18" width="24" height="6" fill="#CE1126"/></svg></a></nav><span>Senior Product Designer · 2026</span></footer>
+
+<script type="module" src="js/case.js?v=b690d5dc"></script>
+<script type="module" src="js/main.js?v=9a8a71a2"></script>
+</body>
+</html>

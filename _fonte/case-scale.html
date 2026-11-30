@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scale · Clint design system · Camilo Rios</title>
+<meta name="description" content="How four Clint landing pages became one design system: an audit, tokens in four layers, 41 components in Storybook, rules for AI tools and governance.">
+<meta property="og:title" content="Scale · Clint design system · Camilo Rios">
+<meta property="og:type" content="article">
+{{alternates}}
+<meta name="theme-color" content="#f4f5fb">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<script src="js/idioma.js"></script>
+<script src="js/config.js"></script>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/black.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/case.css">
+</head>
+<body class="campanha-black-2026 cx-pagina">
+
+<header class="cr-topo cr-topo--pagina cx-topo">
+  <a class="cr-marca" href="{{link:home}}" aria-label="Jhon Camilo Rios, home">{{logo:cr-marca-logo}}Jhon</a>
+  <nav class="cr-menu" aria-label="Main">
+    <a href="{{link:home}}">Home</a><a href="{{link:work}}" aria-current="page">Cases</a><a href="{{link:home}}#services">Services</a><a href="{{link:home}}#about">About</a>
+  </nav>
+  {{idiomas}}
+  <a class="cr-topo-cta" href="#cx-contato">Get in touch</a>
+</header>
+
+<main class="cx-miolo">
+
+<!-- ============================================================ ABERTURA -->
+<section class="cx-heroi" aria-labelledby="cx-titulo">
+  <div class="cx-heroi-topo">
+    <div class="cx-heroi-texto">
+      <a class="cx-voltar" href="{{link:work}}">{{i:direita:cx-voltar-seta}}All cases</a>
+      <p class="cx-eyebrow"><span class="cx-ponto"></span>Case study · Clint · Design system</p>
+      <h1 id="cx-titulo">One system,<br><span>every page.</span></h1>
+      <p class="cx-lead">Clint sells through landing pages that marketing launches and tests every week. I turned four pages that had grown apart into one system that design, code and AI tools build with.</p>
+      <div class="cx-acoes">
+        <a class="cx-btn cx-btn--lima" href="#etapas">See the step by step {{i:direita:cx-btn-seta}}</a>
+        <a class="cx-btn cx-btn--linha" href="#resultado">See the result {{i:olho:cx-btn-seta}}</a>
+      </div>
+      <ul class="cx-provas"><li>41 components</li><li>4 token layers</li><li>Storybook</li></ul>
+    </div>
+    <figure class="cx-heroi-imagem">
+      <div class="cl-tela cl-ao-vivo cl-ao-vivo--mexe" data-cl-ao-vivo><img src="assets/cases/clint/site-clint-home.jpg" width="1440" height="852" alt="Clint website built with the design system: AI prompt bar, suggestion chips and the WhatsApp phone mockup"><iframe src="https://www.useclint.com/" sandbox="allow-scripts allow-same-origin allow-popups" title="Clint website, live and scrollable"></iframe><span class="cl-dica">Scroll inside</span></div>
+      <div class="cx-flutua"><small>Components</small><b>41</b><span>reusable, documented in Storybook</span></div>
+    </figure>
+  </div>
+</section>
+
+<nav class="cl-trilha cl-trilha--5" aria-label="Clint cases">
+  <p>Clint cases</p>
+  <ol>
+    <li><span aria-current="page">Design system</span></li>
+    <li><a href="{{link:lancamento}}">AI agents launch</a></li>
+    <li><a href="{{link:criativos}}">Performance creatives</a></li>
+    <li><a href="{{link:ferramentas}}">Interactive tools</a></li>
+    <li><a href="{{link:estudio}}">AI video studio</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ SOBRE -->
+<section class="cx-sobre" aria-labelledby="cx-sobre-titulo">
+  <p class="cx-eyebrow"><span class="cx-ponto"></span>The problem</p>
+  <div class="cx-sobre-grade">
+    <h2 id="cx-sobre-titulo">Every new page used to start <em>from zero.</em></h2>
+    <div class="cx-sobre-texto">
+      <p>Each landing page brought its own button, card and input, with small differences in color, radius, spacing and type. Added up, that meant rework on every launch and every test.</p>
+      <p class="cx-sobre-visao"><b>Goal</b> “Every page is born from the same decisions.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="cx-numeros" aria-label="Project in numbers">
+  <article class="cx-num"><span class="cx-num-icone">{{i:blocos}}</span><small>Components</small><b>41</b><p>reusable components in 19 families, each with a live demo</p></article>
+  <article class="cx-num"><span class="cx-num-icone">{{i:camadas}}</span><small>Tokens</small><b>4</b><p>layers: primitive, semantic, component and product</p></article>
+  <article class="cx-num cx-num--lima"><span class="cx-num-icone">{{i:pagina}}</span><small>Landing pages</small><b>4</b><p>landing pages unified into one library</p></article>
+  <article class="cx-num"><span class="cx-num-icone">{{i:olho}}</span><small>Themes</small><b>2</b><p>light and dark, from the same tokens</p></article>
+</section>
+
+<ul class="cx-ferramentas" aria-label="Methods and tools"><li>{{i:pena}}Figma</li><li>{{i:camadas}}Design tokens</li><li>{{i:blocos}}Storybook</li><li>{{i:codigo}}Claude Code</li><li>{{i:codigo}}Codex</li><li>{{i:olho}}WCAG contrast</li></ul>
+
+<!-- ============================================================ PASSO A PASSO -->
+<section id="etapas" class="cl-etapas" aria-labelledby="cl-etapas-titulo">
+  <header class="cl-etapas-topo"><p class="cx-eyebrow"><span class="cx-ponto"></span>Step by step</p><h2 id="cl-etapas-titulo">From four pages<br><span>to one language.</span></h2><p>Five steps, each one shown with the real material.</p></header>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>1</b>Audit</p>
+      <h3>Map what repeats</h3>
+      <p>I laid the four landing pages side by side and listed every button, card, input and section. The same piece existed in three or four versions.</p>
+      <ul class="cl-pontos"><li>The same lead card, built three different ways</li><li>A different radius, padding and font on each page</li><li>No single place to change a color</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel" role="img" aria-label="Before: the same card in three different versions. After: three identical cards from the same components">
+      <div class="cl-antes">
+        <div class="cl-antes-col"><p><b>Before</b> · 3 versions</p><div class="cl-peca cl-peca--a">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--b">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--c">New lead<i>Create agent</i></div></div>
+        <div class="cl-antes-col cl-antes-col--depois"><p><b>After</b> · 1 component</p><div class="cl-peca cl-peca--ok">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--ok">New lead<i>Create agent</i></div><div class="cl-peca cl-peca--ok">New lead<i>Create agent</i></div></div>
+      </div>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>2</b>Tokens</p>
+      <h3>Decide once, in layers</h3>
+      <p>Every value became a token, organized in four layers. Changing the theme means changing one layer, not hunting hex codes in the code.</p>
+      <ul class="cl-pontos"><li>Color, type, spacing, radius and motion</li><li>Light and dark themes from the same tokens</li><li>Contrast checked on the token pairs, not at the end</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ol class="cl-token" aria-label="The path of one decision, from primitive to product">
+        <li><small>1 · Primitive</small><i></i><code>violet.500</code><code>#622FFD</code></li>
+        <li><small>2 · Semantic</small><i></i><code>accent.solid</code></li>
+        <li><small>3 · Component</small><i></i><code>button.primary.bg</code></li>
+        <li><small>4 · Product</small><span class="cl-token-botao">Create agent</span></li>
+      </ol>
+      <p class="cl-token-nota">Brand color isn't automatically text color. Purple text on the dark background uses its own token, with 7.27:1 contrast (AAA).</p>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>3</b>Components</p>
+      <h3>Turn patterns into components</h3>
+      <p>The patterns became 41 React components in 19 families, each with its states, variants and sizes, and a live demo in Storybook.</p>
+      <ul class="cl-pontos"><li>Every component maps to a documented CSS block</li><li>Real product screenshots, never stock images</li><li>A component registry lists all of them</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cl-duas"><img src="assets/cases/clint/produto-funil.jpg" width="1600" height="800" alt="Clint CRM funnel with deal cards in columns" loading="lazy"><img src="assets/cases/clint/componente-card.jpg" width="1000" height="601" alt="Deal card component: tag, name, value, owner and quick actions" loading="lazy"></div>
+      <ul class="cl-familias">
+        <li><b>Actions</b><span>Button: primary, gradient, WhatsApp, outline, ghost</span></li>
+        <li><b>Forms</b><span>Field, Input, Checkbox</span></li>
+        <li><b>Feedback</b><span>Alert, Skeleton, Spinner, Tooltip</span></li>
+        <li><b>WhatsApp</b><span>Phone mockup and chat bubbles</span></li>
+        <li><b>Pricing and FAQ</b><span>Price card, FAQ</span></li>
+        <li class="cl-familias-ia"><b>AI</b><span>AI seal, AI prompt, AI signature</span></li>
+      </ul>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>4</b>Rules for AI</p>
+      <h3>Write the rules AI follows</h3>
+      <p>Each component got a usage note that AI tools read. Claude and Codex build new pages inside the same decisions instead of inventing new ones.</p>
+      <ul class="cl-pontos"><li>A usage note next to every component</li><li>Tone of voice written as rules, with examples</li><li>A portable version of the system for Claude Code</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cl-compara">
+        <div class="cl-nao"><h4>Without the system</h4><code>“Create a landing page.”</code><ul><li>Different colors</li><li>New spacing on every section</li><li>Invented components</li></ul></div>
+        <div class="cl-sim"><h4>With the system</h4><code>“Use the product's tokens and components.”</code><ul><li>The same colors</li><li>The same spacing</li><li>The same components</li></ul></div>
+      </div>
+      <ul class="cl-regras" aria-label="Some of the written rules"><li>No emoji</li><li>Every number has a source</li><li>The button says what happens</li><li>One gradient per page</li><li>Real screenshots only</li></ul>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>5</b>Governance</p>
+      <h3>Keep it alive</h3>
+      <p>A system only scales if it has rules for change. Every component has a life cycle, and every change passes a definition of done.</p>
+      <ul class="cl-pontos"><li>One source of truth between design and engineering</li><li>A changelog for every change that affects others</li><li>Hardcoded colors can only go down, never up</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ol class="cl-ciclo" aria-label="Component life cycle">
+        <li><b>Experimental</b><span>Tested on one page</span></li>
+        <li><b>Stable</b><span>A public contract</span></li>
+        <li><b>Deprecated</b><span>Has a replacement</span></li>
+        <li><b>Removed</b><span>Out of the library</span></li>
+      </ol>
+      <div class="cl-dod">
+        <p>Definition of done</p>
+        <ol>
+          <li>Uses existing tokens and components</li>
+          <li>Updates the real component, not only the demo</li>
+          <li>Updates the component registry</li>
+          <li>Updates the showcase</li>
+          <li>Writes the changelog</li>
+          <li>Passes the sync audit</li>
+        </ol>
+      </div>
+    </figure>
+  </article>
+</section>
+
+<!-- ============================================================ RESULTADO -->
+<section id="resultado" class="cx-bloco cx-caso" aria-labelledby="cx-caso-titulo">
+  <figure class="cx-caso-imagem">
+    <div class="cl-tela cl-ao-vivo" data-cl-ao-vivo><img src="assets/cases/clint/lanc-lp.jpg" width="1440" height="900" alt="AI agents landing page built with the design system" loading="lazy"><iframe src="https://agente-de-ia-clint.vercel.app/" sandbox="allow-scripts allow-same-origin allow-popups" title="AI agents landing page, live" loading="lazy" tabindex="-1" aria-hidden="true"></iframe></div>
+    <figcaption class="cl-legenda">The AI agents landing page, live: built with the system.</figcaption>
+  </figure>
+  <div class="cx-caso-texto">
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>The result</p>
+    <h2 id="cx-caso-titulo">A shared language for<br><span>design, code and growth.</span></h2>
+    <p>New pages now start from the system. The AI agents launch page was built on the same tokens and components.</p>
+    <a class="cx-link" href="https://agente-de-ia-clint.vercel.app/" target="_blank" rel="noopener">Open the landing page {{i:seta:cx-btn-seta}}</a>
+    <a class="cx-link" href="{{link:lancamento}}">See the AI agents launch case {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <ul class="cx-caso-lista" aria-label="What changed for each team">
+    <li><span style="--c:#622ffd">{{i:pena}}</span><div><b>Design</b><small>Fewer repeated decisions</small></div></li>
+    <li><span style="--c:#22c55e">{{i:codigo}}</span><div><b>Engineering</b><small>One shared reference</small></div></li>
+    <li><span style="--c:#f97316">{{i:cresce}}</span><div><b>Growth</b><small>Faster campaigns and tests</small></div></li>
+    <li><span style="--c:#06b6d4">{{i:brilho}}</span><div><b>AI</b><small>Context to build consistent pages</small></div></li>
+  </ul>
+</section>
+
+<!-- ============================================================ CHAMADA FINAL -->
+<section id="cx-contato" class="cx-cta" aria-labelledby="cx-cta-titulo">
+  <div>
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>Next step</p>
+    <h2 id="cx-cta-titulo">Pages taking too long<br><span>to ship?</span></h2>
+    <p>Let's build the system that lets your team, and your AI tools, ship faster without losing consistency.</p>
+  </div>
+  <div class="cx-cta-acoes">
+    <a class="cx-btn cx-btn--lima" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3" data-contato="agenda" target="_blank" rel="noopener">{{i:calendario:cx-btn-seta}}Book a call</a>
+    <a class="cx-btn cx-btn--linha" href="mailto:jhoncamiloux@gmail.com" data-contato="email">{{i:email:cx-btn-seta}}Email me</a>
+    <a class="cx-link" href="{{link:work}}">See all cases {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <span class="cx-cta-logo" aria-hidden="true">{{logo:cx-cta-marca}}</span>
+</section>
+
+</main>
+<footer class="cx-rodape"><span>Jhon Camilo Rios</span>{{idiomas}}<span>Senior Product Designer · 2026</span></footer>
+
+<script type="module" src="js/case.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

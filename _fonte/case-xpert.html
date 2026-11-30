@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Xpert · Binamik case · Camilo Rios</title>
+<meta name="description" content="How user data shaped Xpert, Binamik's tourism e-commerce: product vision, Hotjar research, a 14-module architecture and four feature canvases.">
+<meta property="og:title" content="Xpert · Binamik case · Camilo Rios">
+<meta property="og:type" content="article">
+{{alternates}}
+<meta name="theme-color" content="#f4f5fb">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<script src="js/idioma.js"></script>
+<script src="js/config.js"></script>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/black.css">
+<link rel="stylesheet" href="css/portfolio.css">
+<link rel="stylesheet" href="css/case.css">
+</head>
+<body class="campanha-black-2026 cx-pagina">
+
+<!-- ============================================================ TOPO -->
+<header class="cr-topo cr-topo--pagina cx-topo">
+  <a class="cr-marca" href="{{link:home}}" aria-label="Jhon Camilo Rios, home">{{logo:cr-marca-logo}}Jhon</a>
+  <nav class="cr-menu" aria-label="Main">
+    <a href="{{link:home}}">Home</a><a href="{{link:work}}" aria-current="page">Cases</a><a href="{{link:home}}#services">Services</a><a href="{{link:home}}#about">About</a>
+  </nav>
+  {{idiomas}}
+  <a class="cr-topo-cta" href="#cx-contato">Get in touch</a>
+</header>
+
+<main class="cx-miolo">
+
+<!-- ============================================================ ABERTURA -->
+<section class="cx-heroi" aria-labelledby="cx-titulo">
+  <div class="cx-heroi-topo">
+    <div class="cx-heroi-texto">
+      <a class="cx-voltar" href="{{link:work}}">{{i:direita:cx-voltar-seta}}All cases</a>
+      <p class="cx-eyebrow"><span class="cx-ponto"></span>Case study · Binamik · Xpert</p>
+      <h1 id="cx-titulo">Turning trip planning<br><span>into online sales.</span></h1>
+      <p class="cx-lead">Xpert is Binamik's tourism e-commerce: travelers build their own itinerary of tours and activities and buy it online. I led the product design from vision to features, guided by what users actually did on the&nbsp;site.</p>
+      <div class="cx-acoes">
+        <a class="cx-btn cx-btn--lima" href="#processo">See the process {{i:direita:cx-btn-seta}}</a>
+        <a class="cx-btn cx-btn--linha" href="#cx-pesquisa">What the data showed {{i:olho:cx-btn-seta}}</a>
+      </div>
+      <ul class="cx-provas"><li>Hotjar sessions</li><li>Journey map</li><li>4 feature canvases</li></ul>
+    </div>
+    <figure class="cx-heroi-imagem">
+      <div class="cx-board cx-board--heroi" role="img" aria-label="Xpert roadmap drawn as a mountain: milestones climbing to the project goals and the long-term ambition">
+        <p class="cx-board-tag">Roadmap · Binamik</p>
+        <p class="cx-mt-titulo">The mountain of tomorrow</p>
+        <div class="cx-mt"><svg class="cx-mt-svg" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="cxMtA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6bff"/><stop offset="1" stop-color="#622ffd"/></linearGradient>
+    <linearGradient id="cxMtB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ccceff"/><stop offset="1" stop-color="#9aa0f5"/></linearGradient>
+  </defs>
+  <path d="M560 560 L1010 70 L1200 300 L1200 560 Z" fill="url(#cxMtA)"/>
+  <path d="M1010 70 L1050 560 L1200 560 L1200 300 Z" fill="#4b1fd6" opacity=".55"/>
+  <path d="M1010 70 L960 150 L990 140 L975 210 L1010 160 L1030 230 L1040 150 Z" fill="#fff" opacity=".9"/>
+  <path d="M820 300 L870 250 L860 300 L900 270 L880 330 Z M1110 200 L1150 250 L1120 245 L1160 300 L1100 260 Z" fill="#fff" opacity=".55"/>
+  <path d="M170 560 L700 205 L1010 560 Z" fill="url(#cxMtB)"/>
+  <path d="M700 205 L760 560 L1010 560 Z" fill="#8a90f0" opacity=".7"/>
+  <path d="M700 205 L655 260 L690 250 L670 320 L705 270 L730 330 L735 255 Z" fill="#fff"/>
+  <path d="M430 420 L480 390 L465 430 L510 405 L470 460 Z M560 330 L600 300 L590 340 L620 320 L580 370 Z M820 420 L870 400 L850 450 Z" fill="#fff" opacity=".7"/>
+  <path class="cx-mt-trilha" d="M255 545 C300 520 320 470 360 455 S470 420 520 395 S610 340 645 318 S690 240 700 207 L1010 72" fill="none" stroke="#14131a" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g class="cx-mt-bandeiras" fill="#f94706" stroke="#14131a" stroke-width="2.5">
+    <path d="M360 455 V418 L384 427 L360 436"/><path d="M520 395 V358 L544 367 L520 376"/><path d="M645 318 V281 L669 290 L645 299"/><path d="M700 207 V170 L724 179 L700 188"/><path d="M1010 72 V35 L1034 44 L1010 53"/>
+  </g>
+  <circle cx="255" cy="545" r="9" fill="#aafe60" stroke="#14131a" stroke-width="2.5"/>
+</svg>
+          <ul class="cx-mt-notas cx-mt-notas--heroi">
+            <li class="cx-mt-grupo" style="--x:46%;--y:8%"><ul><li class="cx-post cx-post--lima">30% revenue</li></ul></li>
+            <li class="cx-mt-grupo" style="--x:76%;--y:-4%"><ul><li class="cx-post cx-post--pes">Platform abroad</li><li class="cx-post cx-post--pes">100% of Bonitour&#x27;s revenue</li></ul></li>
+          </ul>
+        </div>
+      </div>
+    </figure>
+  </div>
+
+  <div class="cx-faixa-cartoes">
+    <a class="cx-cartao" href="#cx-quadro-visao"><span class="cx-cartao-cabeca"><b>Product vision</b><small>Who, why and how it sells</small></span><span class="cx-mini cx-mini--visao" aria-hidden="true"><i>Travelers</i><i>Agents</i><i>Sales channels</i><i>Smart itinerary</i><i>White-label</i></span></a>
+    <a class="cx-cartao" href="#cx-quadro-csd"><span class="cx-cartao-cabeca"><b>User research</b><small>Certainties, assumptions, doubts</small></span><span class="cx-mini cx-mini--csd" aria-hidden="true"><i style="--c:#22c55e"><b>12</b>certainties</i><i style="--c:#622ffd"><b>7</b>assumptions</i><i style="--c:#f43f5e"><b>2</b>doubts</i></span></a>
+    <div class="cx-cartao cx-cartao--escuro"><span class="cx-cartao-icone">{{logo:cx-logo}}</span><p>Where user data meets design, <em>itineraries turn into&nbsp;sales.</em></p></div>
+    <div class="cx-cartao cx-cartao--lista"><span class="cx-cartao-cabeca"><b>Architecture</b><small>Backoffice + e-commerce</small></span><ul><li><i style="--c:#622ffd"></i>Backoffice<b>6 modules</b></li><li><i style="--c:#22c55e"></i>E-commerce<b>8 modules</b></li><li><i style="--c:#f59e0b"></i>Features<b>50+</b></li></ul></div>
+    <a class="cx-cartao" href="#cx-roadmap"><span class="cx-cartao-cabeca"><b>Roadmap</b><small>Milestones to goals</small></span><span class="cx-mini cx-mini--passos" aria-hidden="true"><i style="--h:.3"></i><i style="--h:.48"></i><i style="--h:.64"></i><i style="--h:.8"></i><i style="--h:1"></i></span></a>
+  </div>
+</section>
+
+<!-- ============================================================ SOBRE O PROJETO -->
+<section class="cx-sobre" aria-labelledby="cx-sobre-titulo">
+  <p class="cx-eyebrow"><span class="cx-ponto"></span>About the project</p>
+  <div class="cx-sobre-grade">
+    <h2 id="cx-sobre-titulo">A tourism platform where travelers <em>build</em> their trip and <em>buy</em> it&nbsp;online.</h2>
+    <div class="cx-sobre-texto">
+      <p>Binamik already powered sales channels like Bonitour. Xpert had to make buying an itinerary simple, intuitive and online, without needing a travel agent, while giving agencies and sales channels a white-label store built to sell&nbsp;more.</p>
+      <p class="cx-sobre-visao"><b>Vision</b> “Make it easy to buy travel itineraries online.”</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================ NÚMEROS -->
+<section class="cx-numeros" aria-label="Project in numbers">
+  <article class="cx-num"><span class="cx-num-icone">{{i:blocos}}</span><small>Architecture</small><b>14</b><p>modules mapped: 6 in the backoffice, 8 in the e-commerce</p></article>
+  <article class="cx-num cx-num--lima"><span class="cx-num-icone">{{i:olho}}</span><small>Research</small><b>12</b><p>certainties from user behavior, plus 7 assumptions and 2 open questions</p></article>
+  <a class="cx-num cx-num--persona" href="#cx-quadro-persona"><span class="cx-avatar" aria-hidden="true">FR</span><small>Persona</small><b>Felipe, 34</b><p>“I just want to enjoy my vacation with my family in peace, with no bad&nbsp;surprises.”</p><span class="cx-num-rodape">8-step journey {{i:direita:cx-btn-seta}}</span></a>
+  <article class="cx-num"><span class="cx-num-icone">{{i:camadas}}</span><small>Features</small><b>4</b><p>feature canvases: coupon, agent profile, single purchase and translation</p></article>
+</section>
+
+<ul class="cx-ferramentas" aria-label="Methods and tools"><li>{{i:pagina}}Miro</li><li>{{i:olho}}Hotjar</li><li>{{i:pena}}Figma</li><li>{{i:alvo}}Product Vision Board</li><li>{{i:camadas}}Feature Canvas</li><li>{{i:pessoa}}Persona &amp; journey map</li></ul>
+
+<!-- ============================================================ O QUE OS DADOS MOSTRARAM -->
+<section id="cx-pesquisa" class="cx-bloco cx-achados" aria-labelledby="cx-achados-titulo">
+  <div class="cx-achados-texto">
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>What the data showed</p>
+    <h2 id="cx-achados-titulo">Users came to research.<br><span>Not to buy.</span></h2>
+    <p>Hotjar recordings and journey mapping showed exactly where the itinerary broke. Every insight became a design decision, not an&nbsp;opinion.</p>
+    <a class="cx-btn cx-btn--lima" href="#cx-quadro-csd">See the research board {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <div class="cx-achados-grade">
+    <article class="cx-achado"><span class="cx-achado-icone" style="--c:#3b82f6">{{i:busca}}</span><h3>Research, not purchase</h3><p>New users used the site to research and left before&nbsp;checkout.</p><i class="cx-achado-graf"><em style="--h:1"></em><em style="--h:.72"></em><em style="--h:.45"></em><em style="--h:.2"></em></i></article>
+    <article class="cx-achado"><span class="cx-achado-icone" style="--c:#22c55e">{{i:pasta}}</span><h3>They wanted packages</h3><p>People looked for ready-made packages instead of building an itinerary from&nbsp;scratch.</p><i class="cx-achado-graf cx-achado-graf--chips"><em>Package</em><em>Itinerary</em></i></article>
+    <article class="cx-achado"><span class="cx-achado-icone" style="--c:#f59e0b">{{i:ponteiro}}</span><h3>The key action was hidden</h3><p>On the activity page, “Add activity” sat fixed at the top, out of sight, while the main button finished the&nbsp;itinerary.</p><i class="cx-achado-graf cx-achado-graf--botao"><em>Add activity</em></i></article>
+    <article class="cx-achado"><span class="cx-achado-icone" style="--c:#f43f5e">{{i:raio}}</span><h3>Silent errors at payment</h3><p>“Error registering guest” told users nothing, and “Server error” showed up again and again along the&nbsp;journey.</p><i class="cx-achado-graf cx-achado-graf--erro"><em>Server error</em></i></article>
+  </div>
+  <ul class="cx-certezas" aria-label="More certainties from research">
+    <li>Icons are read more than text</li><li>Users read reviews a lot</li><li>Photos get opened a lot</li><li>The cookie popup was too big</li><li>“10x interest-free” was clicked like a button</li><li>Search only found dates 2 days ahead</li><li>Almost nobody adjusted the itinerary to search</li>
+  </ul>
+</section>
+
+<!-- ============================================================ CASE: ONDE A JORNADA QUEBRAVA -->
+<section class="cx-bloco cx-caso" aria-labelledby="cx-caso-titulo">
+  <figure class="cx-caso-imagem">
+    <div class="cx-board cx-board--hj" role="img" aria-label="Hotjar timeline: two sessions, both ended at payment with unclear errors">
+      <p class="cx-board-tag">Hotjar · user timeline</p>
+      <div class="cx-hj2">
+        <ol class="cx-hj2-passos"><li>Activities</li><li>Activity page</li><li>Add activity</li><li>Trip summary</li><li>Log in</li><li>Payment</li></ol>
+        <div class="cx-hj2-sessao" style="--ini:0"><span>Session 0dc1</span><i></i></div>
+        <div class="cx-hj2-sessao" style="--ini:1"><span>Session 9cbd</span><i></i></div>
+        <ul class="cx-hj2-notas"><li class="cx-post cx-post--pes">“Error registering guest” · “Server error”</li><li class="cx-post cx-post--lima">Add activity</li></ul>
+      </div>
+    </div>
+    <div class="cx-flutua cx-flutua--caso"><small>Sessions analyzed</small><b>2 of 2</b><span>ended at payment</span><i class="cx-linha"></i></div>
+  </figure>
+  <div class="cx-caso-texto">
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>Hotjar timeline</p>
+    <h2 id="cx-caso-titulo">Where the journey<br><span>broke.</span></h2>
+    <p>Following sessions from the activities page to payment showed the drop at the very last step, where the system never said what had gone&nbsp;wrong.</p>
+    <a class="cx-link" href="#cx-quadro-persona">See the journey map {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <ul class="cx-caso-lista" aria-label="Features designed from the findings">
+    <li><span style="--c:#22c55e">{{i:alvo}}</span><div><b>Discount coupon</b><small>Push purchases to the finish and win back abandoned carts</small></div>{{i:direita:cx-lista-seta}}</li>
+    <li><span style="--c:#622ffd">{{i:pessoa}}</span><div><b>Agent profile</b><small>Agents quote, sell itineraries and see what they sold</small></div>{{i:direita:cx-lista-seta}}</li>
+    <li><span style="--c:#06b6d4">{{i:raio}}</span><div><b>Single purchase</b><small>Buy one activity without filling in trip data</small></div>{{i:direita:cx-lista-seta}}</li>
+    <li><span style="--c:#f97316">{{i:mundo}}</span><div><b>Translation</b><small>Reach foreign travelers in English and Spanish</small></div>{{i:direita:cx-lista-seta}}</li>
+  </ul>
+</section>
+
+<!-- ============================================================ PROCESSO: os quadros do Miro, com a identidade do portfólio -->
+<section id="processo" class="cx-processo" aria-labelledby="cx-processo-titulo">
+  <header class="cx-processo-topo"><p class="cx-eyebrow"><span class="cx-ponto"></span>The process, redesigned</p><h2 id="cx-processo-titulo">From vision<br><span>to features.</span></h2><p>The original Miro boards, rebuilt so each step reads in&nbsp;seconds.</p></header>
+
+  <article id="cx-quadro-visao" class="cx-board">
+    <p class="cx-board-tag">01 · Vision</p>
+    <h3 class="cx-board-titulo">Product Vision Board</h3>
+    <div class="cx-vb2">
+      <div class="cx-vb2-cel cx-vb2-cel--visao"><p class="cx-vb2-titulo">{{i:olho}}<b>Vision</b></p><ul class="cx-notas"><li class="cx-post cx-post--lima cx-post--grande">“Make it easy to buy travel itineraries online.”</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:pessoa}}<b>Target group</b></p><ul class="cx-notas"><li class="cx-post cx-post--lav">Travelers</li><li class="cx-post cx-post--lav">Local travelers buying activities</li><li class="cx-post cx-post--lav">Travel agents</li><li class="cx-post cx-post--lav">Activity sales channels</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:alvo}}<b>Needs</b></p><ul class="cx-notas"><li class="cx-post cx-post--pes">Buy an itinerary simply and online</li><li class="cx-post cx-post--pes">No agent needed</li><li class="cx-post cx-post--pes">Easy to build an itinerary</li><li class="cx-post cx-post--pes">SEO-ready e-commerce</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:blocos}}<b>Product</b></p><ul class="cx-notas"><li class="cx-post cx-post--lav">Easy way to buy and organize a trip</li><li class="cx-post cx-post--lav">Smart itinerary builder</li><li class="cx-post cx-post--lav">Less time to build an itinerary</li><li class="cx-post cx-post--lav">White-label for each channel</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:cresce}}<b>Business goals</b></p><ul class="cx-notas"><li class="cx-post cx-post--pes">Data for machine learning</li><li class="cx-post cx-post--pes">More reach and sales through e-commerce</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:busca}}<b>Competitors</b></p><ul class="cx-notas"><li class="cx-post cx-post--lav">Airbnb Experiences</li><li class="cx-post cx-post--lav">Tripadvisor</li><li class="cx-post cx-post--lav">Bókun</li><li class="cx-post cx-post--lav">Aviator</li><li class="cx-post cx-post--lav">GetYourGuide</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:grafico}}<b>Revenue</b></p><ul class="cx-notas"><li class="cx-post cx-post--lav">Monthly fee (Binamik + Xpert)</li><li class="cx-post cx-post--lav">Fee per transaction</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:camadas}}<b>Cost factors</b></p><ul class="cx-notas"><li class="cx-post cx-post--pes">Same as the Binamik canvas</li></ul></div>
+      <div class="cx-vb2-cel"><p class="cx-vb2-titulo">{{i:email}}<b>Channels</b></p><ul class="cx-notas"><li class="cx-post cx-post--pes">Organic</li><li class="cx-post cx-post--pes">Binamik website</li><li class="cx-post cx-post--pes">E-mail marketing</li></ul></div>
+    </div>
+  </article>
+
+  <article class="cx-board">
+    <p class="cx-board-tag">02 · Architecture</p>
+    <h3 class="cx-board-titulo cx-board-titulo--faixa">Xpert structure</h3>
+    <div class="cx-est2">
+      <div class="cx-est2-lado"><p class="cx-est2-moldura">Backoffice</p><div class="cx-est2-cols"><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Site setup</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Brand setup</li><li class="cx-post cx-post--lav">Footer setup</li><li class="cx-post cx-post--lav">Basic integrations</li><li class="cx-post cx-post--lav">Widget</li><li class="cx-post cx-post--lav">Purchase policy</li><li class="cx-post cx-post--pes">Complex integration (RD)</li><li class="cx-post cx-post--lav">Translations</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Algorithm</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Algorithm setup</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Experiences</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Region ordering</li><li class="cx-post cx-post--lav">Main activities</li><li class="cx-post cx-post--lav">Activity CMS</li><li class="cx-post cx-post--lav">Translations</li><li class="cx-post cx-post--lav">Main transport</li><li class="cx-post cx-post--lav">Transport CMS</li><li class="cx-post cx-post--lav">Service priority by region</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">E-mails</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">E-mail setup</li><li class="cx-post cx-post--lav">Translations</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Dashboard</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Quotes sent</li><li class="cx-post cx-post--lav">Abandoned carts</li><li class="cx-post cx-post--pes">Best-selling activities</li><li class="cx-post cx-post--pes">Total sales</li><li class="cx-post cx-post--pes">Average ticket</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Quotes</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Quote list</li></ul></div></div></div>
+      <div class="cx-est2-lado"><p class="cx-est2-moldura">E-commerce</p><div class="cx-est2-cols"><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Authentication</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Log in</li><li class="cx-post cx-post--lav">Sign up</li><li class="cx-post cx-post--lav">Forgot password</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Home</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Multi-region home</li><li class="cx-post cx-post--lav">Single-region home</li><li class="cx-post cx-post--pes">Near you</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Experiences list</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Activity list</li><li class="cx-post cx-post--pes">Transport list</li><li class="cx-post cx-post--lav">Empty list with suggestions</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Service page</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Service view</li><li class="cx-post cx-post--lav">Reviews</li><li class="cx-post cx-post--lav">Other activities</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Cart</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Cart</li><li class="cx-post cx-post--lav">Empty cart with suggestions</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Checkout</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Guest details</li><li class="cx-post cx-post--lav">Payment details</li><li class="cx-post cx-post--lav">Success</li><li class="cx-post cx-post--lav">Name travelers</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Traveler area</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--lav">Favorites</li><li class="cx-post cx-post--lav">My trips</li><li class="cx-post cx-post--lav">My reviews</li><li class="cx-post cx-post--lav">Link travelers</li><li class="cx-post cx-post--lav">Edit my details</li><li class="cx-post cx-post--lav">Edit dependents</li><li class="cx-post cx-post--lav">Link accommodation</li><li class="cx-post cx-post--pes">Notifications</li><li class="cx-post cx-post--pes">Check-in</li><li class="cx-post cx-post--pes">Add activity</li></ul></div><div class="cx-est2-col"><p class="cx-post cx-post--lima cx-post--cab">Agent profile</p><ul class="cx-notas cx-notas--pilha"><li class="cx-post cx-post--pes">My quotes</li></ul></div></div></div>
+    </div>
+    <ul class="cx-board-leg"><li><i class="cx-post--lav"></i>Core</li><li><i class="cx-post--pes"></i>Next phase</li></ul>
+  </article>
+
+  <article id="cx-quadro-persona" class="cx-board">
+    <p class="cx-board-tag">03 · People</p>
+    <h3 class="cx-board-titulo">Persona &amp; journey</h3>
+    <div class="cx-per2">
+      <div class="cx-per2-ficha">
+        <p class="cx-per2-nome">Felipe Rezende</p>
+        <div class="cx-per2-corpo">
+          <dl class="cx-per2-dados"><div><dt>Age</dt><dd>34</dd></div><div><dt>Job</dt><dd>Commercial manager</dd></div><div><dt>Status</dt><dd>Married</dd></div><div><dt>From</dt><dd>Cabo Frio, RJ</dd></div><div><dt>Traveler</dt><dd>Experienced</dd></div></dl>
+          <ul class="cx-fc-tags"><li>Curious</li><li>Careful</li><li>Organized</li></ul>
+          <p class="cx-per2-frase">“I just want to enjoy my vacation with my family in peace, with no bad&nbsp;surprises.”</p>
+          <div><h4>Goals</h4><ul class="cx-per2-lista"><li>Travel with the family to relax</li><li>Find a promo package</li><li>Buy tickets, hotel and tours together</li><li>Book a tour just for him and his wife</li></ul></div>
+          <div><h4>Frustrations</h4><ul class="cx-per2-lista cx-per2-lista--dor"><li>A tour that doesn&#x27;t fit a baby</li><li>Few food options</li><li>Missing details that turn into surprise fees</li></ul></div>
+        </div>
+      </div>
+      <div class="cx-jor2">
+        <ol class="cx-jor2-passos"><li class="cx-jor2-azul">Trip definition</li><li class="cx-jor2-azul">Home</li><li>Activity page</li><li>Add activity</li><li>Trip summary</li><li>Guest</li><li>Payment</li><li>Travelers</li></ol>
+        <div class="cx-jor2-faixa"><h4>Pain points</h4><ul class="cx-notas"><li class="cx-post cx-post--pes">Cards miss deal-breaker information</li><li class="cx-post cx-post--pes">The main action may not be adding from this page</li><li class="cx-post cx-post--pes">Can&#x27;t edit travelers per activity</li></ul></div>
+        <div class="cx-jor2-faixa"><h4>Thinks</h4><ul class="cx-notas"><li class="cx-post cx-post--lima">“I can&#x27;t take a tour with just my wife.”</li><li class="cx-post cx-post--lima">“I&#x27;d like to know more about this tour.”</li><li class="cx-post cx-post--lima">“I think I&#x27;ll call to clear things up.”</li></ul></div>
+        <div class="cx-jor2-faixa"><h4>Says</h4><ul class="cx-notas"><li class="cx-post cx-post--lima">“I couldn&#x27;t buy it there, but if you call them they help you.”</li></ul></div>
+      </div>
+    </div>
+  </article>
+
+  <article id="cx-quadro-csd" class="cx-board">
+    <p class="cx-board-tag">04 · Research</p>
+    <div class="cx-csd2">
+      <div class="cx-csd2-col"><p class="cx-csd2-cab cx-csd2-cab--lima">Certainties</p><ul class="cx-notas"><li class="cx-post cx-post--lima">New users research, they don&#x27;t buy</li><li class="cx-post cx-post--lima">People look for ready-made packages</li><li class="cx-post cx-post--lima">Icons are read more than text</li><li class="cx-post cx-post--lima">Users open photos a lot</li><li class="cx-post cx-post--lima">Users read reviews a lot</li><li class="cx-post cx-post--lima">Almost nobody adjusts the itinerary to search</li><li class="cx-post cx-post--lima">Many users close modals by clicking outside</li><li class="cx-post cx-post--lima">Users add and remove lunch, photos, etc.</li><li class="cx-post cx-post--lima">Popups get in the way</li><li class="cx-post cx-post--lima">The cookie popup is too big</li><li class="cx-post cx-post--lima">“10x interest-free” is clicked like a button</li><li class="cx-post cx-post--lima">Search only finds dates 2 days ahead</li></ul></div>
+      <div class="cx-csd2-col"><p class="cx-csd2-cab cx-csd2-cab--lav">Assumptions</p><ul class="cx-notas"><li class="cx-post cx-post--lav">Users don&#x27;t pick an activity without opening its page</li><li class="cx-post cx-post--lav">Travelers use the Bonitour site to research, not to buy</li><li class="cx-post cx-post--lav">Users don&#x27;t understand how to build the itinerary</li><li class="cx-post cx-post--lav">First-time visitors don&#x27;t feel safe building their own itinerary</li><li class="cx-post cx-post--lav">A call or invite to build the experience may be missing</li><li class="cx-post cx-post--lav">Adding an activity could ask the date or let Xpert choose</li><li class="cx-post cx-post--lav">The itinerary isn&#x27;t intuitive</li></ul></div>
+      <div class="cx-csd2-col"><p class="cx-csd2-cab cx-csd2-cab--pes">Doubts</p><ul class="cx-notas"><li class="cx-post cx-post--pes">Why don&#x27;t most users add activities to the cart?</li><li class="cx-post cx-post--pes">Which information matters on the cards?</li></ul></div>
+    </div>
+  </article>
+
+  <article class="cx-board">
+    <p class="cx-board-tag">05 · Details</p>
+    <p class="cx-post cx-post--lima cx-post--cab cx-obs2-cab">Observations</p>
+    <ul class="cx-notas cx-obs2"><li class="cx-post cx-post--lav">Children pay differently, explained in a tooltip</li><li class="cx-post cx-post--lav">Price per pax</li><li class="cx-post cx-post--lav">Height and weight limits up front</li><li class="cx-post cx-post--lav">Prices can change with the date</li><li class="cx-post cx-post--lav">Clearer text to finish the purchase</li><li class="cx-post cx-post--lav">Child and senior ages on the activity</li><li class="cx-post cx-post--roxo">Single activities on the same day became a feature</li></ul>
+  </article>
+
+  <article id="cx-quadro-features" class="cx-board">
+    <p class="cx-board-tag">06 · Features</p>
+    <h3 class="cx-board-titulo">Feature canvases</h3>
+    <div class="cx-fc" data-cx-abas>
+      <div class="cx-fc-abas" role="tablist" aria-label="Feature canvases">
+        <button type="button" role="tab" id="cx-fc-aba-cupom" aria-controls="cx-fc-cupom" aria-selected="true">Discount coupon</button>
+        <button type="button" role="tab" id="cx-fc-aba-agente" aria-controls="cx-fc-agente" aria-selected="false" tabindex="-1">Agent profile</button>
+        <button type="button" role="tab" id="cx-fc-aba-avulsa" aria-controls="cx-fc-avulsa" aria-selected="false" tabindex="-1">Single purchase</button>
+        <button type="button" role="tab" id="cx-fc-aba-traducao" aria-controls="cx-fc-traducao" aria-selected="false" tabindex="-1">Translation</button>
+      </div>
+      <div class="cx-fc-painel" role="tabpanel" id="cx-fc-cupom" aria-labelledby="cx-fc-aba-cupom"><div class="cx-fc2"><div class="cx-fc2-grade"><div class="cx-fc2-cel cx-fc2-cel--1"><span class="cx-fc2-num" aria-hidden="true">1</span><h4>Idea</h4><ul class="cx-notas"><li class="cx-post cx-post--pes cx-post--grande">Discount coupon</li><li class="cx-post cx-post--lav">A discount mechanism for the user at the moment of purchase</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--3"><span class="cx-fc2-num" aria-hidden="true">3</span><h4>Contextual situations</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">The user gets the code from the sales channel</li><li class="cx-post cx-post--lav">In the purchase flow through Xpert</li><li class="cx-post cx-post--lav">When paying a payment link</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--4"><span class="cx-fc2-num" aria-hidden="true">4</span><h4>Problems to solve</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">More ways to negotiate with customers</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--2"><span class="cx-fc2-num" aria-hidden="true">2</span><h4>Why</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Marketing campaigns</li><li class="cx-post cx-post--lav">Push purchases to the finish (abandoned carts)</li><li class="cx-post cx-post--lav">A way to discount tickets</li><li class="cx-post cx-post--lav">User loyalty</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--5"><span class="cx-fc2-num" aria-hidden="true">5</span><h4>Value</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Discount on activity prices</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--7"><span class="cx-fc2-num" aria-hidden="true">7</span><h4>Restrictions</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Minimum-value coupon</li><li class="cx-post cx-post--lav">First-access coupon</li><li class="cx-post cx-post--lav">Coupon funded by the attraction</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--6"><span class="cx-fc2-num" aria-hidden="true">6</span><h4>Capabilities</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Fee on demand</li></ul></div></div><ul class="cx-notas cx-fc2-lado"><li class="cx-post cx-post--lima">A coupon has: code, validity, max quantity, discount %, sales channel, region</li><li class="cx-post cx-post--lima">The sales channel creates and distributes coupons as it sees fit; the discount always comes from the seller&#x27;s share.</li></ul><ol class="cx-fc2-entregas"><li><small>1</small>Coupon from the attraction</li><li><small>2</small>Coupon in the online flow (payment link)</li><li><small>3</small>Coupon at counter sales</li></ol></div><p class="cx-fc2-credito">Feature Canvas by Nikita Efimov, CC BY-SA 4.0</p></div><div class="cx-fc-painel" role="tabpanel" id="cx-fc-agente" aria-labelledby="cx-fc-aba-agente" hidden><div class="cx-fc2"><div class="cx-fc2-grade"><div class="cx-fc2-cel cx-fc2-cel--1"><span class="cx-fc2-num" aria-hidden="true">1</span><h4>Idea</h4><ul class="cx-notas"><li class="cx-post cx-post--pes cx-post--grande">Agent profile</li><li class="cx-post cx-post--lav">Agents quote and sell itineraries to clients and see their own results</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--3"><span class="cx-fc2-num" aria-hidden="true">3</span><h4>Contextual situations</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Inside travel agencies</li><li class="cx-post cx-post--lav">While building an itinerary for a client</li><li class="cx-post cx-post--lav">After understanding what the client wants</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--4"><span class="cx-fc2-num" aria-hidden="true">4</span><h4>Problems to solve</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Agents don&#x27;t know how many itineraries closed</li><li class="cx-post cx-post--lav">Agencies don&#x27;t know which agent closed</li><li class="cx-post cx-post--lav">Is the tool selling alone or with help?</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--2"><span class="cx-fc2-num" aria-hidden="true">2</span><h4>Why</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Commission per sale</li><li class="cx-post cx-post--lav">Serve travel agencies better</li><li class="cx-post cx-post--lav">Know if a sale had an agent&#x27;s help</li><li class="cx-post cx-post--lav">Track what each agent sold</li><li class="cx-post cx-post--lav">Requirement for the Bonitour migration</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--5"><span class="cx-fc2-num" aria-hidden="true">5</span><h4>Value</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Agents included in the flow</li><li class="cx-post cx-post--lav">Itinerary linked to the agent</li><li class="cx-post cx-post--lav">See the itineraries sent</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--7"><span class="cx-fc2-num" aria-hidden="true">7</span><h4>Restrictions</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">No commission calculation</li><li class="cx-post cx-post--lav">Offline itineraries are not listed</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--6"><span class="cx-fc2-num" aria-hidden="true">6</span><h4>Capabilities</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Agents use Xpert without login and share itineraries by e-mail</li></ul></div></div><ul class="cx-notas cx-fc2-lado"><li class="cx-post cx-post--lima">Ask traveler name or phone when sending</li><li class="cx-post cx-post--lima">Remove the 48h rule</li><li class="cx-post cx-post--lima">Show all activities to the agent</li></ul><ol class="cx-fc2-entregas"><li><small>1</small>Agent access with a new sending flow</li><li><small>2</small>List of itineraries sent</li><li><small>3</small>All activities shown to the agent</li></ol></div><p class="cx-fc2-credito">Feature Canvas by Nikita Efimov, CC BY-SA 4.0</p></div><div class="cx-fc-painel" role="tabpanel" id="cx-fc-avulsa" aria-labelledby="cx-fc-aba-avulsa" hidden><div class="cx-fc2"><div class="cx-fc2-grade"><div class="cx-fc2-cel cx-fc2-cel--1"><span class="cx-fc2-num" aria-hidden="true">1</span><h4>Idea</h4><ul class="cx-notas"><li class="cx-post cx-post--pes cx-post--grande">Single purchase</li><li class="cx-post cx-post--lav">Let the user buy one activity without filling in trip data</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--3"><span class="cx-fc2-num" aria-hidden="true">3</span><h4>Contextual situations</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Buying an activity for the same day</li><li class="cx-post cx-post--lav">Buying on the phone on the way</li><li class="cx-post cx-post--lav">A local already knows the activity and buys at home</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--4"><span class="cx-fc2-num" aria-hidden="true">4</span><h4>Problems to solve</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Same-day purchases</li><li class="cx-post cx-post--lav">People not traveling who want activities</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--2"><span class="cx-fc2-num" aria-hidden="true">2</span><h4>Why</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Activity sales to locals</li><li class="cx-post cx-post--lav">Activities for people staying less than 2 days</li><li class="cx-post cx-post--lav">More regions on the platform</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--5"><span class="cx-fc2-num" aria-hidden="true">5</span><h4>Value</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Fast single purchases</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--7"><span class="cx-fc2-num" aria-hidden="true">7</span><h4>Restrictions</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Buying more than one activity at a time</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--6"><span class="cx-fc2-num" aria-hidden="true">6</span><h4>Capabilities</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Set a 2-day trip, pick one activity and add it to the itinerary</li></ul></div></div></div><p class="cx-fc2-credito">Feature Canvas by Nikita Efimov, CC BY-SA 4.0</p></div><div class="cx-fc-painel" role="tabpanel" id="cx-fc-traducao" aria-labelledby="cx-fc-aba-traducao" hidden><div class="cx-fc2"><div class="cx-fc2-grade"><div class="cx-fc2-cel cx-fc2-cel--1"><span class="cx-fc2-num" aria-hidden="true">1</span><h4>Idea</h4><ul class="cx-notas"><li class="cx-post cx-post--pes cx-post--grande">Translation</li><li class="cx-post cx-post--lav">Let the sales channel translate activity information in Xpert</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--3"><span class="cx-fc2-num" aria-hidden="true">3</span><h4>Contextual situations</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">When searching and building the ideal itinerary</li><li class="cx-post cx-post--lav">Foreign travelers</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--4"><span class="cx-fc2-num" aria-hidden="true">4</span><h4>Problems to solve</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">The e-commerce only supports Portuguese</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--2"><span class="cx-fc2-num" aria-hidden="true">2</span><h4>Why</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Reach foreign travelers</li><li class="cx-post cx-post--lav">Requirement for Bonitour</li><li class="cx-post cx-post--lav">Requirement for markets abroad</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--5"><span class="cx-fc2-num" aria-hidden="true">5</span><h4>Value</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Sales channels translate their e-commerce into other languages</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--7"><span class="cx-fc2-num" aria-hidden="true">7</span><h4>Restrictions</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Translation only into English and Spanish</li></ul></div><div class="cx-fc2-cel cx-fc2-cel--6"><span class="cx-fc2-num" aria-hidden="true">6</span><h4>Capabilities</h4><ul class="cx-notas"><li class="cx-post cx-post--lav">Doesn&#x27;t exist yet</li></ul></div></div><ul class="cx-notas cx-fc2-lado"><li class="cx-post cx-post--lima">Automatic translation by Google</li><li class="cx-post cx-post--lima">Benchmark how others do it</li></ul></div><p class="cx-fc2-credito">Feature Canvas by Nikita Efimov, CC BY-SA 4.0</p></div>
+    </div>
+  </article>
+</section>
+
+<!-- ============================================================ ROADMAP: a montanha do amanhã -->
+<section id="cx-roadmap" class="cx-board cx-board--montanha" aria-labelledby="cx-roadmap-titulo">
+  <p class="cx-board-tag">Roadmap · Binamik</p>
+  <h2 id="cx-roadmap-titulo" class="cx-board-titulo cx-board-titulo--grande">The mountain of tomorrow</h2>
+  <div class="cx-mt cx-mt--grande"><svg class="cx-mt-svg" viewBox="0 0 1200 560" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="cxMtA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a6bff"/><stop offset="1" stop-color="#622ffd"/></linearGradient>
+    <linearGradient id="cxMtB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ccceff"/><stop offset="1" stop-color="#9aa0f5"/></linearGradient>
+  </defs>
+  <path d="M560 560 L1010 70 L1200 300 L1200 560 Z" fill="url(#cxMtA)"/>
+  <path d="M1010 70 L1050 560 L1200 560 L1200 300 Z" fill="#4b1fd6" opacity=".55"/>
+  <path d="M1010 70 L960 150 L990 140 L975 210 L1010 160 L1030 230 L1040 150 Z" fill="#fff" opacity=".9"/>
+  <path d="M820 300 L870 250 L860 300 L900 270 L880 330 Z M1110 200 L1150 250 L1120 245 L1160 300 L1100 260 Z" fill="#fff" opacity=".55"/>
+  <path d="M170 560 L700 205 L1010 560 Z" fill="url(#cxMtB)"/>
+  <path d="M700 205 L760 560 L1010 560 Z" fill="#8a90f0" opacity=".7"/>
+  <path d="M700 205 L655 260 L690 250 L670 320 L705 270 L730 330 L735 255 Z" fill="#fff"/>
+  <path d="M430 420 L480 390 L465 430 L510 405 L470 460 Z M560 330 L600 300 L590 340 L620 320 L580 370 Z M820 420 L870 400 L850 450 Z" fill="#fff" opacity=".7"/>
+  <path class="cx-mt-trilha" d="M255 545 C300 520 320 470 360 455 S470 420 520 395 S610 340 645 318 S690 240 700 207 L1010 72" fill="none" stroke="#14131a" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round"/>
+  <g class="cx-mt-bandeiras" fill="#f94706" stroke="#14131a" stroke-width="2.5">
+    <path d="M360 455 V418 L384 427 L360 436"/><path d="M520 395 V358 L544 367 L520 376"/><path d="M645 318 V281 L669 290 L645 299"/><path d="M700 207 V170 L724 179 L700 188"/><path d="M1010 72 V35 L1034 44 L1010 53"/>
+  </g>
+  <circle cx="255" cy="545" r="9" fill="#aafe60" stroke="#14131a" stroke-width="2.5"/>
+</svg>
+    <ul class="cx-mt-notas">
+      <li class="cx-mt-grupo" style="--x:14%;--y:52%"><span class="cx-mt-rotulo">Milestone 4.1</span><ul><li class="cx-post cx-post--lima">Digital voucher</li><li class="cx-post cx-post--lima">New Xpert home</li></ul></li>
+      <li class="cx-mt-grupo" style="--x:27%;--y:37%"><span class="cx-mt-rotulo">Milestone 4.2</span><ul><li class="cx-post cx-post--lima">Restricted production access</li><li class="cx-post cx-post--lima">Credit transfer</li></ul></li>
+      <li class="cx-mt-grupo" style="--x:39%;--y:20%"><span class="cx-mt-rotulo">Milestone 4.3</span><ul><li class="cx-post cx-post--lima">Security policy</li><li class="cx-post cx-post--lima">Agent profile</li><li class="cx-post cx-post--lima">Billing</li></ul></li>
+      <li class="cx-mt-grupo" style="--x:51%;--y:6%"><span class="cx-mt-rotulo">Milestone 4.4</span><ul><li class="cx-post cx-post--lima">Bonitour site on Xpert</li><li class="cx-post cx-post--lima">LGPD compliance</li></ul></li>
+      <li class="cx-mt-grupo" style="--x:64%;--y:-4%"><span class="cx-mt-rotulo">Project goals</span><ul><li class="cx-post cx-post--lav">Data security</li><li class="cx-post cx-post--lav">Platform stability</li><li class="cx-post cx-post--lav">30% of Bonitour&#x27;s revenue</li></ul></li>
+      <li class="cx-mt-grupo" style="--x:86%;--y:-8%"><span class="cx-mt-rotulo">Ambition</span><ul><li class="cx-post cx-post--pes">Platform abroad</li><li class="cx-post cx-post--pes">100% of Bonitour&#x27;s revenue</li></ul></li>
+    </ul>
+  </div>
+  <ol class="cx-mt-legenda">
+    <li><b>1 · Ultimate ambitions</b>What is the long-term ambition for the project?</li>
+    <li><b>2 · Stability &amp; security</b>What challenges do users and the business face today?</li>
+    <li><b>3 · Project goals</b>What do we want to create, and who benefits?</li>
+    <li><b>4 · Milestones &amp; sprints</b>Which steps lead to the project goals?</li>
+    <li><b>Climbing equipment</b>Mindset, data, skills and resources to reach the goals</li>
+    <li><b>Ways of working</b>Who needs to be involved, and how we collaborate</li>
+  </ol>
+</section>
+
+<!-- ============================================================ CHAMADA FINAL -->
+<section id="cx-contato" class="cx-cta" aria-labelledby="cx-cta-titulo">
+  <div>
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>Next step</p>
+    <h2 id="cx-cta-titulo">Have a product that needs<br><span>to sell more?</span></h2>
+    <p>Let's turn user data into design decisions, and decisions into&nbsp;growth.</p>
+  </div>
+  <div class="cx-cta-acoes">
+    <a class="cx-btn cx-btn--lima" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3" data-contato="agenda" target="_blank" rel="noopener">{{i:calendario:cx-btn-seta}}Book a call</a>
+    <a class="cx-btn cx-btn--linha" href="mailto:jhoncamiloux@gmail.com" data-contato="email">{{i:email:cx-btn-seta}}Email me</a>
+    <a class="cx-link" href="{{link:work}}">See all cases {{i:direita:cx-btn-seta}}</a>
+  </div>
+  <span class="cx-cta-logo" aria-hidden="true">{{logo:cx-cta-marca}}</span>
+</section>
+
+</main>
+<footer class="cx-rodape"><span>Jhon Camilo Rios</span>{{idiomas}}<span>Senior Product Designer · 2026</span></footer>
+
+<script type="module" src="js/case.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
