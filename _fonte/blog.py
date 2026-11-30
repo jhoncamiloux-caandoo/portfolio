@@ -104,7 +104,10 @@ MESES = {
 }
 AGENDA = 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3'
 SAME_AS = ['https://www.linkedin.com/in/jhon-camilo-rios/', 'https://www.behance.net/CamiloRiosQuintero', 'https://medium.com/@jhoncamiloux']
-LOGO = ('<svg viewBox="0 0 300 300" aria-hidden="true"><path fill="currentColor" d="M150 20c11 0 20 9 20 20v58l41-41a20 20 0 1 1 28 28l-41 41h58a20 20 0 1 1 0 40h-58l41 41a20 20 0 1 1-28 28l-41-41v58a20 20 0 1 1-40 0v-58l-41 41a20 20 0 1 1-28-28l41-41H40a20 20 0 1 1 0-40h58L57 85a20 20 0 1 1 28-28l41 41V40c0-11 9-20 20-20Z"/></svg>')
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent))
+from montar import LOGO_PATHS  # o logo oficial, o mesmo da home e dos cases
+LOGO = f'<svg viewBox="0 0 451 450" fill="#6670FF" aria-hidden="true">{LOGO_PATHS}</svg>'
 BANDEIRAS = {
     'en': '<rect width="24" height="24" fill="#fff"/><g fill="#B22234"><rect width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.8"/></g><rect width="11" height="12.95" fill="#3C3B6E"/>',
     'pt': '<rect width="24" height="24" fill="#009B3A"/><path d="M12 4.2 22 12l-10 7.8L2 12Z" fill="#FEDF00"/><circle cx="12" cy="12" r="4.4" fill="#002776"/>',
@@ -339,20 +342,46 @@ def texto_de(v):
     return ''
 
 
+NUMERO = re.compile(r'^(\D{0,12}?)(\d+(?:[.,]\d+)?)(\s?%|x|X| mil| milhões| bilhões| million| billion| millones)?')
+
+
+def com_contador(t):
+    """Destaca o número do começo da frase e deixa o JS contar até ele quando aparece."""
+    m = NUMERO.match(t)
+    if not m or len(m.group(2)) > 6:
+        return e(t)
+    antes, num, suf = m.group(1), m.group(2), m.group(3) or ''
+    return f'{e(antes)}<b class="bl-conta" data-alvo="{e(num)}">{e(num)}</b><b>{e(suf)}</b>{e(t[m.end():])}'
+
+
 def bloco_cena(b):
+    """Cenas animadas do site antigo, refeitas em motion leve: passo a passo, cadeia de processo,
+    antes e depois e números que contam. Tudo vem dos textos da própria cena."""
     d = b.get('data') or {}
-    titulo = d.get('title') or d.get('heading') or ''
-    paras = [d[k] for k in ('body', 'text', 'note', 'caption', 'subtitle') if isinstance(d.get(k), str)]
+    titulo = d.get('title') or d.get('heading') or d.get('lead') or ''
+    paras = [d[k] for k in ('body', 'text', 'note', 'caption', 'subtitle') if isinstance(d.get(k), str) and d.get(k)]
+    if d.get('lead') and d.get('lead') != titulo:
+        paras.insert(0, d['lead'])
     itens = []
-    for k in ('items', 'steps', 'rows', 'cards', 'points', 'stats', 'lines'):
+    for k in ('items', 'steps', 'tips', 'lines', 'labels', 'floors', 'cards', 'questions', 'rows', 'points', 'stats'):
         if isinstance(d.get(k), list):
             itens += [x for x in (texto_de(i) for i in d[k]) if x]
-    if not (titulo or paras or itens):
-        return ''
+    if not itens and all(isinstance(d.get(k), str) for k in ('a', 'b')):
+        itens = [d[k] for k in ('a', 'b', 'c', 'd') if isinstance(d.get(k), str)]
+    fecho = d.get('close') if isinstance(d.get('close'), str) else ''
     h = f'<p class="bl-cena-titulo">{e(titulo)}</p>' if titulo else ''
     h += ''.join(f'<p>{e(p)}</p>' for p in paras)
-    if itens:
-        h += '<ul>' + ''.join(f'<li>{e(i)}</li>' for i in itens[:8]) + '</ul>'
+    if isinstance(d.get('before'), str) and isinstance(d.get('after'), str):
+        h += (f'<div class="bl-antes-depois" data-bl-passos><div><small>{e(d.get("beforeLabel") or "Antes")}</small><p>{e(d["before"])}</p></div>'
+              f'<i aria-hidden="true"></i><div><small>{e(d.get("afterLabel") or "Depois")}</small><p>{e(d["after"])}</p></div></div>')
+    elif itens and all(len(x) <= 30 for x in itens) and 2 <= len(itens) <= 6:
+        h += '<ol class="bl-cadeia" data-bl-passos>' + ''.join(f'<li style="--n:{n}"><span>{e(x)}</span></li>' for n, x in enumerate(itens)) + '</ol>'
+    elif itens:
+        h += '<ol class="bl-passos" data-bl-passos>' + ''.join(f'<li style="--n:{n}"><i aria-hidden="true">{n + 1:02d}</i><p>{com_contador(x)}</p></li>' for n, x in enumerate(itens[:10])) + '</ol>'
+    if fecho:
+        h += f'<p class="bl-cena-fecho">{e(fecho)}</p>'
+    if not (titulo or paras or itens):
+        return ''
     return f'<aside class="bl-cena bl-revela">{h}</aside>'
 
 

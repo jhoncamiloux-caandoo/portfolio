@@ -64,3 +64,54 @@ if (barra && texto) {
   addEventListener('resize', atualizar);
   atualizar();
 }
+
+// Passo a passo: cada etapa acende quando chega no meio da tela, e a linha cresce junto com a leitura.
+const sequencias = [...document.querySelectorAll('[data-bl-passos]')];
+if (sequencias.length) {
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let fila = false;
+  const passo = () => {
+    fila = false;
+    const meio = innerHeight * 0.62;
+    sequencias.forEach((seq) => {
+      const itens = seq.matches('.bl-passos') ? [...seq.children] : null;
+      if (!itens) {
+        if (seq.getBoundingClientRect().top < meio) seq.classList.add('ativo');
+        return;
+      }
+      let acesos = 0;
+      itens.forEach((li) => {
+        const on = calmo || li.getBoundingClientRect().top < meio;
+        li.classList.toggle('ativo', on);
+        if (on) acesos++;
+      });
+      seq.style.setProperty('--prog', itens.length > 1 ? Math.max(0, acesos - 1) / (itens.length - 1) : acesos);
+    });
+  };
+  addEventListener('scroll', () => { if (!fila) { fila = true; requestAnimationFrame(passo); } }, { passive: true });
+  addEventListener('resize', passo);
+  passo();
+}
+
+// Números que contam até o valor quando aparecem (16% → conta de 0 a 16).
+const contadores = [...document.querySelectorAll('.bl-conta')];
+if (contadores.length && 'IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const io2 = new IntersectionObserver((ents) => ents.forEach(({ target: el, isIntersecting }) => {
+    if (!isIntersecting) return;
+    io2.unobserve(el);
+    const alvoTxt = el.dataset.alvo;
+    const decimal = /[.,]/.test(alvoTxt) ? alvoTxt.split(/[.,]/)[1].length : 0;
+    const sep = alvoTxt.includes(',') ? ',' : '.';
+    const alvo = parseFloat(alvoTxt.replace(',', '.'));
+    const t0 = performance.now();
+    const dur = 1100;
+    const quadro = (agora) => {
+      const k = Math.min(1, (agora - t0) / dur);
+      const v = alvo * (1 - Math.pow(1 - k, 3));
+      el.textContent = v.toFixed(decimal).replace('.', sep);
+      if (k < 1) requestAnimationFrame(quadro); else el.textContent = alvoTxt;
+    };
+    requestAnimationFrame(quadro);
+  }), { threshold: 0.6 });
+  contadores.forEach((el) => io2.observe(el));
+}
