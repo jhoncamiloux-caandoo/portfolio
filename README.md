@@ -5,7 +5,7 @@ Portfólio em inglês montado sobre o clone `../lp-human-black`: mesmo CSS, mesm
 ## Rodar
 
 ```bash
-python3 -m http.server 4179
+python3 _fonte/servidor.py
 ```
 
 Depois abra http://localhost:4179

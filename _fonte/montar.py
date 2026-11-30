@@ -365,6 +365,19 @@ def com_versao(html):
     return re.sub(r'((?:href|src)=")((?:css|js)/[\w.-]+\.(?:css|js))"', troca, html)
 
 
+
+def sem_html(html):
+    # Links limpos: "pt" em vez de "pt.html" e "./" em vez de "index.html".
+    # O GitHub Pages entrega pt.html quando alguém abre /pt; no computador, use python3 _fonte/servidor.py.
+    paginas = {a[:-5] for _, (_, arqs) in PAGINAS.items() for a in arqs.values()}
+    def troca(m):
+        nome, resto = m.group(2), m.group(3) or ''
+        if nome not in paginas:
+            return m.group(0)
+        return f'{m.group(1)}{"./" if nome == "index" else nome}{resto}"'
+    return re.sub(r'((?:href)=")([\w-]+)\.html(#[^"]*)?"', troca, html)
+
+
 def montar_pagina():
     casa = (RAIZ / '_fonte' / 'pagina.html').read_text(encoding='utf-8')
     # Capas da página de cases: as mesmas telas desenhadas dos itens do acordeão da home.
@@ -372,7 +385,7 @@ def montar_pagina():
     for pagina, (arquivo_fonte, arquivos) in PAGINAS.items():
         fonte = preparar((RAIZ / '_fonte' / arquivo_fonte).read_text(encoding='utf-8'), capas)
         for idioma in IDIOMAS:
-            html = com_versao(versao(fonte, idioma, pagina))
+            html = sem_html(com_versao(versao(fonte, idioma, pagina)))
             (RAIZ / arquivos[idioma]).write_text(html, encoding='utf-8')
             print(f"{arquivos[idioma]}: {len(html) // 1024} KB")
 
