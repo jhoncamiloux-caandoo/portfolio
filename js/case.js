@@ -53,3 +53,10 @@ if (videos.length) {
     });
   });
 }
+
+// A história em 4 passos: acende quando entra na tela.
+document.querySelectorAll('[data-cx-historia]').forEach((sec) => {
+  if (!('IntersectionObserver' in window)) { sec.classList.add('visivel'); return; }
+  const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sec.classList.add('visivel'); io.disconnect(); } }, { threshold: 0.3 });
+  io.observe(sec);
+});
