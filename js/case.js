@@ -66,3 +66,28 @@ document.querySelectorAll('.cs-curva').forEach((svg) => {
   const ver = new IntersectionObserver(([e]) => { if (e.isIntersecting) { svg.classList.add('cs-visto'); ver.disconnect(); } }, { threshold: 0.4 });
   ver.observe(svg);
 });
+
+// WhatsApp Next: a ilustração real do blog anda em passos (st-1 … st-N) quando aparece na tela.
+document.querySelectorAll('.wn-viz').forEach((fig) => {
+  const svg = fig.querySelector('.cb-viz');
+  if (!svg) return;
+  const passos = Number(svg.dataset.steps) || 6;
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timers = [];
+  const tocar = () => {
+    timers.forEach(clearTimeout); timers = [];
+    svg.classList.add('no-tr');
+    for (let i = 1; i <= passos; i++) svg.classList.remove('st-' + i);
+    svg.classList.add('is-anim');
+    void svg.getBoundingClientRect();
+    svg.classList.remove('no-tr');
+    for (let i = 1; i <= passos; i++) timers.push(setTimeout(() => svg.classList.add('st-' + i), 250 + i * 550));
+  };
+  if (calmo) return;
+  svg.classList.add('is-anim');
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { tocar(); io.disconnect(); } }, { threshold: 0.4 });
+    io.observe(svg);
+  } else tocar();
+  fig.querySelector('[data-wn-repetir]')?.addEventListener('click', tocar);
+});

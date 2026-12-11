@@ -214,8 +214,8 @@ def cabeca(L, titulo, desc, canonical, alternates, og_tipo, imagem, extra=''):
 <meta name="twitter:description" content="{e(desc)}">
 <meta name="theme-color" content="#f4f5fb">
 <link rel="icon" href="{r}assets/img/favicon.svg" type="image/svg+xml">
-<link rel="preload" href="{r}assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="preload" href="{r}assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="{r}assets/fonts/BricolageGrotesque-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{r}assets/fonts/DMSans-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{r}css/blog.css?v={versao('css/blog.css')}">
 {extra}
 <script>document.documentElement.classList.add("js")</script>

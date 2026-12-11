@@ -254,8 +254,11 @@ document.addEventListener('click', (e) => {
   const faixa = document.querySelector('[data-cr-heroi]');
   let visivel = false, anim;
   const passouDoTopo = () => (faixa && faixa.getClientRects().length ? faixa.getBoundingClientRect().bottom <= innerHeight * 0.25 : scrollY > 200);
+  // Some quando o contato final aparece: o mesmo botão já está na tela e a barra cobriria o rodapé.
+  const fim = document.querySelector('#proximo');
+  const chegouNoFim = () => !!fim && fim.getBoundingClientRect().top < innerHeight * 0.85;
   const atualizar = () => {
-    const mostrar = passouDoTopo() && !algumModalAberto();
+    const mostrar = passouDoTopo() && !chegouNoFim() && !algumModalAberto();
     if (mostrar === visivel) return;
     visivel = mostrar;
     anim?.cancel();

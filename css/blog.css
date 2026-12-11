@@ -1,9 +1,9 @@
 /* Blog: CSS próprio e enxuto (sem o CSS pesado do clone), com a mesma identidade dos cases:
    fundo claro, roxo #622FFD, lavanda, lima #AAFE60, Bricolage Grotesque nos títulos e DM Sans no texto. */
 
-@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Variable.ttf") format("truetype"); font-weight: 100 1000; font-style: normal; font-display: swap; }
-@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Italic-Variable.ttf") format("truetype"); font-weight: 100 1000; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bricolage Grotesque"; src: url("../assets/fonts/BricolageGrotesque-Variable.ttf") format("truetype"); font-weight: 200 800; font-stretch: 75% 100%; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Variable.woff2") format("woff2"); font-weight: 100 1000; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Italic-Variable.woff2") format("woff2"); font-weight: 100 1000; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("../assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; font-style: normal; font-display: swap; }
 
 :root {
   --fundo: #f4f5fb; --cartao: #fff; --tinta: #14131a; --suave: #55536a; --linha: rgb(20 19 26 / .09);
@@ -243,3 +243,6 @@ p { margin: 0; }
 .bl-cena-fecho { margin-top: .4rem; font-weight: 600; color: var(--lima) !important; }
 @media (max-width: 760px) { .bl-antes-depois { grid-template-columns: 1fr; } .bl-antes-depois i { display: none; } .bl-cadeia { flex-direction: column; align-items: flex-start; } .bl-cadeia li + li::before { width: 2px; height: .9rem; margin-left: 1.2rem; } .bl-cadeia li { flex-direction: column; align-items: flex-start; } }
 @media (prefers-reduced-motion: reduce) { .bl-passos li, .bl-cadeia li, .bl-antes-depois > div { opacity: 1 !important; transform: none !important; } .bl-passos::after { transform: scaleY(1); } }
+
+/* Auditoria 12/2026: o brilho do topo do blog não pode criar rolagem lateral */
+html, body { overflow-x: clip; }

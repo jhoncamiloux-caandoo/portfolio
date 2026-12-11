@@ -2,9 +2,9 @@
    Tipografia do kit (Bricolage Grotesque nos títulos, DM Sans no resto), paleta roxa/lima e os
    blocos novos: banner gr◐wth, capas do universo, telas dos projetos, painel do processo. */
 
-@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Variable.ttf") format("truetype"); font-weight: 100 1000; font-style: normal; font-display: swap; }
-@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Italic-Variable.ttf") format("truetype"); font-weight: 100 1000; font-style: italic; font-display: swap; }
-@font-face { font-family: "Bricolage Grotesque"; src: url("../assets/fonts/BricolageGrotesque-Variable.ttf") format("truetype"); font-weight: 200 800; font-stretch: 75% 100%; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Variable.woff2") format("woff2"); font-weight: 100 1000; font-style: normal; font-display: swap; }
+@font-face { font-family: "DM Sans"; src: url("../assets/fonts/DMSans-Italic-Variable.woff2") format("woff2"); font-weight: 100 1000; font-style: italic; font-display: swap; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("../assets/fonts/BricolageGrotesque-Variable.woff2") format("woff2"); font-weight: 200 800; font-stretch: 75% 100%; font-style: normal; font-display: swap; }
 
 :root, .campanha-black-2026 {
   --font-display: "Bricolage Grotesque", "DM Sans", "Helvetica Neue", Arial, sans-serif;
@@ -590,7 +590,7 @@ body, .campanha-black-2026 { font-family: var(--font-body); }
 .cr-topo--pagina { position: sticky; top: 0; z-index: 20; padding: 1rem clamp(1rem, 4vw, 3.5rem); color: var(--cr-creme); background: rgb(3 3 7 / .75); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid rgb(255 255 255 / .06); }
 .cr-topo--pagina .cr-menu a[aria-current="page"] { opacity: 1; }
 .cr-cases-abertura { max-width: 72rem; margin: 0 auto; padding: clamp(2.5rem, 6vw, 5rem) clamp(1.25rem, 4vw, 2.5rem) 2rem; display: grid; gap: 1.2rem; }
-.cr-voltar { justify-self: start; display: inline-flex; align-items: center; gap: .45rem; font-size: .875rem; color: var(--color-ink-soft); text-decoration: none; }
+.cr-voltar { justify-self: start; display: inline-flex; min-height: 32px; align-items: center; gap: .45rem; font-size: .875rem; color: var(--color-ink-soft); text-decoration: none; }
 .cr-voltar:hover { color: var(--color-ink); }
 .cr-voltar-seta { width: 1rem; height: 1rem; transform: rotate(180deg); }
 .cr-cases-h1 { font-size: clamp(2.75rem, 7vw, 6rem) !important; line-height: 1 !important; }
@@ -755,3 +755,18 @@ body, .campanha-black-2026 { font-family: var(--font-body); }
 .cr-caso-extra { margin-top: .9rem; }
 .cr-caso-extra a { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: .2em; }
 .cr-caso-extra svg { width: 1rem; height: 1rem; }
+
+/* ================================================================== Acessibilidade: pular para o conteúdo */
+.cr-pular { position: fixed; left: 1rem; top: -4rem; z-index: 100; padding: .75rem 1.1rem; border-radius: 99px; background: #aafe60; color: #131313; font-weight: 700; font-size: .9rem; text-decoration: none; transition: top .2s; }
+.cr-pular:focus, .cr-pular:focus-visible { top: 1rem; outline: 3px solid #622ffd; outline-offset: 2px; }
+main#conteudo { scroll-margin-top: 5rem; }
+
+/* ================================================================== Menu no tablet e no celular: uma linha rolável abaixo do topo */
+@media (max-width: 900px) {
+  .cr-topo { flex-wrap: wrap; row-gap: .25rem; }
+  .cr-menu { display: flex; order: 10; flex: 1 0 100%; margin: 0 -.25rem; gap: .25rem; overflow-x: auto; scrollbar-width: none; font-size: .875rem; }
+  .cr-menu::-webkit-scrollbar { display: none; }
+  .cr-menu a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 .75rem; white-space: nowrap; }
+  .cr-idiomas a { min-height: 32px; display: inline-flex; align-items: center; }
+}
+@media (max-width: 420px) { .cr-menu a { padding: 0 .55rem; } }
