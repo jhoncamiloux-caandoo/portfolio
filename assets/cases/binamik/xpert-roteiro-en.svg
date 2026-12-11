@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="v-xpert-roteiro" viewBox="0 0 720 760" width="720" height="760" role="img" aria-labelledby="xpert-roteiro-t xpert-roteiro-d">
+<title id="xpert-roteiro-t">The itinerary that rearranges itself: an illustrative Binamik Xpert example</title>
+<desc id="xpert-roteiro-d">Illustrative two-day example. Three tours are added to Day 1: Snorkeling (3h, 8am to 11am), Cave (1h30) and Waterfall (4h). The Cave starts at 11am with no travel time and the Waterfall overlaps it, creating a schedule conflict highlighted in yellow. Xpert then adds 1h of travel, moves the Cave to 12pm and takes the Waterfall to Day 2, 8am to 12pm. The result is an itinerary with no conflict, with travel and duration calculated for every tour.</desc>
+<style>
+#v-xpert-roteiro{--p:1;--t0:3.6s}
+#v-xpert-roteiro text{font-family:"DM Sans", ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif}
+#v-xpert-roteiro .s{--k:clamp(0,calc((var(--p) - var(--s,0)) / var(--l,.16)),1);--i:calc(1 - var(--k));--e:calc(1 - var(--i) * var(--i) * var(--i));--d:calc(var(--k) * var(--k) * (3 - 2 * var(--k)))}
+#v-xpert-roteiro .fade{opacity:var(--d)}
+#v-xpert-roteiro .rise{opacity:var(--k);transform:translateY(calc((1 - var(--e)) * 24px))}
+#v-xpert-roteiro .sink{opacity:var(--k);transform:translateY(calc((var(--e) - 1) * 28px))}
+#v-xpert-roteiro .slide{opacity:var(--k);transform:translateX(calc((1 - var(--e)) * -28px))}
+#v-xpert-roteiro .slideR{opacity:var(--k);transform:translateX(calc((1 - var(--e)) * 28px))}
+#v-xpert-roteiro .pop{opacity:var(--k);transform:scale(calc(.6 + .4 * var(--e)));transform-box:fill-box;transform-origin:center}
+#v-xpert-roteiro .grow{opacity:calc(.2 + .8 * var(--d));transform:scaleY(calc(.22 + .78 * var(--e)));transform-box:fill-box;transform-origin:50% 100%}
+#v-xpert-roteiro .bloom{opacity:var(--d);transform:scale(calc(.5 + .5 * var(--e)));transform-box:fill-box;transform-origin:center}
+#v-xpert-roteiro .draw{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--d))}
+#v-xpert-roteiro .drawL{stroke-dasharray:1;stroke-dashoffset:calc(1 - var(--k))}
+#v-xpert-roteiro .wipeR{clip-path:inset(-20% calc((1 - var(--e)) * 100%) -20% -2%)}
+#v-xpert-roteiro .wipeL{clip-path:inset(-20% -2% -20% calc((1 - var(--e)) * 100%))}
+#v-xpert-roteiro .wipeUp{clip-path:inset(calc((1 - var(--e)) * 100%) -4% -4% -4%)}
+#v-xpert-roteiro .wipeDown{clip-path:inset(-4% -4% calc((1 - var(--e)) * 100%) -4%)}
+#v-xpert-roteiro .iris{clip-path:circle(calc(var(--e) * 72%) at 50% 50%)}
+#v-xpert-roteiro .mark{transform:scaleX(var(--e));transform-box:fill-box;transform-origin:0 50%}
+#v-xpert-roteiro .from{opacity:clamp(0,calc(var(--k) * 6),1);transform:translate(calc((1 - var(--e)) * var(--dx,0) * 1px),calc((1 - var(--e)) * var(--dy,0) * 1px))}
+#v-xpert-roteiro .move{transform:translate(calc((1 - var(--e)) * var(--dx,0) * 1px),calc((1 - var(--e)) * var(--dy,0) * 1px))}
+#v-xpert-roteiro .along{offset-rotate:0deg;offset-distance:calc(var(--k) * 100%)}
+#v-xpert-roteiro .lit{opacity:var(--d)}
+#v-xpert-roteiro .dim{opacity:calc(1 - var(--d))}
+#v-xpert-roteiro .loop{opacity:0}
+
+@property --p{syntax:"\3C number>";inherits:true;initial-value:1}
+@media (prefers-reduced-motion:no-preference){
+#v-xpert-roteiro:not([data-scrub]){animation:v-xpert-roteiro-build 3.4s cubic-bezier(.3,0,.2,1) .15s both}
+@keyframes v-xpert-roteiro-build{from{--p:0}to{--p:1}}
+#v-xpert-roteiro.done{--t0:0s}
+#v-xpert-roteiro[data-scrub]:not(.done) .loop{animation:none}
+
+}
+@media (prefers-reduced-motion:reduce){#v-xpert-roteiro .mv{display:none}}</style>
+<defs><linearGradient id="xpert-roteiro-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F7F5FD"/><stop offset="1" stop-color="#FFFFFF"/></linearGradient>
+<pattern id="xpert-roteiro-dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.1" fill="#B9A6FF"/></pattern>
+<radialGradient id="xpert-roteiro-dotfade" cx=".78" cy=".12" r=".75"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+<mask id="xpert-roteiro-dotmask"><rect width="720" height="760" fill="url(#xpert-roteiro-dotfade)"/></mask><radialGradient id="xpert-roteiro-glow0"><stop offset="0" stop-color="#B9A6FF" stop-opacity="0.35"/><stop offset="1" stop-color="#B9A6FF" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="760" rx="28" fill="url(#xpert-roteiro-bg)"/><rect width="720" height="760" rx="28" fill="url(#xpert-roteiro-dots)" mask="url(#xpert-roteiro-dotmask)" opacity=".55"/><circle cx="640" cy="90" r="280" fill="url(#xpert-roteiro-glow0)"/><g class="s wipeR" style="--s:0.000;--l:0.120"><text x="40" y="78" font-size="30" text-anchor="start" fill="#17112E" letter-spacing="-.01em"><tspan font-weight="300" fill="#5F5980">Every tour you add rearranges the</tspan></text></g>
+<rect x="31" y="96.8" width="270.0" height="33.0" rx="8" fill="#D4F75A" class="s mark" style="--s:0.100;--l:0.100"/>
+<g class="s wipeR" style="--s:0.040;--l:0.120"><text x="40" y="122" font-size="30" text-anchor="start" fill="#17112E" letter-spacing="-.01em"><tspan font-weight="700">whole itinerary</tspan></text></g><g class="s fade" style="--s:0.040;--l:0.080"><text x="150" y="206" font-size="15" text-anchor="middle" fill="#5F5980">8h</text><text x="258" y="206" font-size="15" text-anchor="middle" fill="#5F5980">10h</text><text x="366" y="206" font-size="15" text-anchor="middle" fill="#5F5980">12h</text><text x="474" y="206" font-size="15" text-anchor="middle" fill="#5F5980">14h</text><text x="582" y="206" font-size="15" text-anchor="middle" fill="#5F5980">16h</text><text x="690" y="206" font-size="15" text-anchor="middle" fill="#5F5980">18h</text></g><g class="s fade" style="--s:0.060;--l:0.080"><text x="40" y="276" font-size="22" font-weight="600" fill="#17112E">Day 1</text>
+<rect x="150" y="236" width="540" height="64" rx="14" fill="#EFEBFC"/><path d="M204 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M258 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M312 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M366 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M420 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M474 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M528 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M582 244V292" stroke="#E4DDFA" stroke-width="1"/><path d="M636 244V292" stroke="#E4DDFA" stroke-width="1"/></g><g class="s fade" style="--s:0.060;--l:0.080"><text x="40" y="444" font-size="22" font-weight="600" fill="#17112E">Day 2</text>
+<rect x="150" y="404" width="540" height="64" rx="14" fill="#EFEBFC"/><path d="M204 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M258 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M312 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M366 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M420 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M474 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M528 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M582 412V460" stroke="#E4DDFA" stroke-width="1"/><path d="M636 412V460" stroke="#E4DDFA" stroke-width="1"/></g><g class="s sink" style="--s:0.120;--l:0.070"><rect x="150" y="242" width="162" height="52" rx="12" fill="#fff" stroke="#5B2EE8" stroke-width="2"/>
+<text x="162" y="266" font-size="17" font-weight="600" fill="#17112E">Snorkeling</text>
+<text x="162" y="284" font-size="14" fill="#5F5980">3h</text></g><g class="s sink" style="--s:0.190;--l:0.070"><g class="s move" style="--s:0.540;--l:0.140;--dx:-54"><rect x="366" y="242" width="81" height="52" rx="12" fill="#fff" stroke="#5B2EE8" stroke-width="2"/>
+<text x="378" y="266" font-size="17" font-weight="600" fill="#17112E">Cave</text>
+<text x="378" y="284" font-size="14" fill="#5F5980">1h30</text></g></g><g class="s sink" style="--s:0.260;--l:0.070"><g class="s move" style="--s:0.580;--l:0.180;--dx:216;--dy:-168"><rect x="150" y="410" width="216" height="52" rx="12" fill="#fff" stroke="#5B2EE8" stroke-width="2"/>
+<text x="162" y="434" font-size="17" font-weight="600" fill="#17112E">Waterfall</text>
+<text x="162" y="452" font-size="14" fill="#5F5980">4h</text></g></g><g class="s fade" style="--s:0.320;--l:0.050"><g class="s dim" style="--s:0.460;--l:0.050"><rect x="312" y="242" width="270" height="52" rx="12" fill="none" stroke="#F5B83D" stroke-width="3"/>
+<rect x="366" y="238" width="27" height="60" rx="4" fill="#F5B83D" opacity=".55"/>
+<g transform="translate(312,326)"><rect width="318" height="38" rx="19" fill="#FFF1CF" stroke="#F5B83D" stroke-width="2"/>
+<path d="M22 11l9 16H13z" fill="#F5B83D" stroke="#17112E" stroke-width="1.6" stroke-linejoin="round"/><path d="M22 17v4.5M22 24.2v.4" stroke="#17112E" stroke-width="2" stroke-linecap="round"/>
+<text x="42" y="25" font-size="16" font-weight="600" fill="#17112E">conflict: no travel time</text></g></g></g><g class="s pop" style="--s:0.520;--l:0.060"><rect x="315" y="250" width="48" height="36" rx="9" fill="none" stroke="#5B2EE8" stroke-width="1.8" stroke-dasharray="5 4"/>
+<text x="339" y="273" font-size="13" font-weight="600" text-anchor="middle" fill="#5B2EE8">1h</text></g><g class="s pop" style="--s:0.770;--l:0.050"><circle cx="308" cy="244" r="10" fill="#D4F75A" stroke="#17112E" stroke-width="2"/><path d="M303.5 244l3 3 6-6.5" fill="none" stroke="#17112E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="s pop" style="--s:0.800;--l:0.050"><circle cx="443" cy="244" r="10" fill="#D4F75A" stroke="#17112E" stroke-width="2"/><path d="M438.5 244l3 3 6-6.5" fill="none" stroke="#17112E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="s pop" style="--s:0.830;--l:0.050"><circle cx="362" cy="412" r="10" fill="#D4F75A" stroke="#17112E" stroke-width="2"/><path d="M357.5 412l3 3 6-6.5" fill="none" stroke="#17112E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></g><g class="s rise" style="--s:0.840;--l:0.080"><g transform="translate(150,556)"><rect width="300" height="46" rx="23" fill="#D4F75A" stroke="#17112E" stroke-width="1.6"/>
+<circle cx="26" cy="23" r="10" fill="#fff" stroke="#17112E" stroke-width="2"/><path d="M21.5 23l3 3 6-6.5" fill="none" stroke="#17112E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><text x="48" y="29" font-size="18" font-weight="700" fill="#17112E">Itinerary with no conflict</text></g>
+<text x="468" y="577" font-size="16" fill="#5F5980">travel and duration</text><text x="468" y="597" font-size="16" fill="#5F5980">calculated for every tour</text></g><g class="s fade" style="--s:0.900;--l:0.080" font-size="16" fill="#5F5980"><g transform="translate(40,672)">
+<rect x="0" y="-10" width="26" height="20" rx="6" fill="#fff" stroke="#5B2EE8" stroke-width="2"/><text x="36" y="5">tour</text>
+<rect x="128" y="-10" width="26" height="20" rx="6" fill="none" stroke="#5B2EE8" stroke-width="1.8" stroke-dasharray="5 4"/><text x="164" y="5">travel</text>
+<rect x="300" y="-10" width="26" height="20" rx="6" fill="#FFF1CF" stroke="#F5B83D" stroke-width="2"/><text x="336" y="5">conflict</text></g></g><g class="s fade" style="--s:0.900;--l:0.080"><g transform="translate(444,706)"><rect width="236" height="32" rx="16" fill="#fff" stroke="#5B2EE8" stroke-width="1.6" stroke-dasharray="5 4"/><text x="118" y="21" font-size="15" font-weight="700" letter-spacing=".08em" text-anchor="middle" fill="#17112E">ILLUSTRATIVE EXAMPLE</text></g></g>
+</svg>

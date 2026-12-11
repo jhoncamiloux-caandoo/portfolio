@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clint website 2026 · Camilo Rios</title>
+<meta name="description" content="How the new useclint.com was designed and built by one designer: goals, proto-personas and journey, information architecture, a page anatomy, a decision log, motion and mobile audits.">
+<meta property="og:title" content="Clint website 2026 · Camilo Rios">
+<meta property="og:type" content="article">
+<link rel="alternate" hreflang="en" href="case-website"><link rel="alternate" hreflang="pt-BR" href="case-site"><link rel="alternate" hreflang="es" href="case-sitio-web"><link rel="alternate" hreflang="x-default" href="case-website"><meta property="og:locale" content="en_US">
+<meta name="theme-color" content="#f4f5fb">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/BricolageGrotesque-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="assets/fonts/DMSans-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<script src="js/idioma.js?v=97680a56"></script>
+<script src="js/config.js?v=3749ecc0"></script>
+<link rel="stylesheet" href="css/base.css?v=25f525ef">
+<link rel="stylesheet" href="css/black.css?v=47276530">
+<link rel="stylesheet" href="css/portfolio.css?v=da939d5a">
+<link rel="stylesheet" href="css/case.css?v=9e6b0897">
+</head>
+<body class="campanha-black-2026 cx-pagina">
+
+<header class="cr-topo cr-topo--pagina cx-topo">
+  <a class="cr-marca" href="./" aria-label="Jhon Camilo Rios, home"><svg viewBox="0 0 451 450" fill="#6670FF" aria-hidden="true" class="cr-marca-logo"><path d="M195.467 380.109C195.467 361.153 195.439 342.199 195.485 323.244C195.499 317.738 195.362 312.199 189.35 309.691C183.163 307.109 179.465 311.464 175.636 315.312C159.176 331.845 142.446 348.115 126.258 364.91C119.42 372.003 113.978 372.97 107.015 365.177C99.58 356.856 91.4972 349.077 83.3279 341.458C77.1416 335.689 76.2404 330.772 82.7671 324.429C99.8429 307.832 116.303 290.598 133.473 274.101C145.989 262.075 162.847 261.689 175.397 273.784C199.191 296.713 222.329 320.329 245.589 343.806C251.637 349.91 254.327 357.456 254.237 366.262C253.999 389.588 253.8 412.928 254.324 436.244C254.558 446.678 250.148 449.456 240.418 449.685C195.462 450.744 195.467 450.96 195.467 406.354C195.467 397.606 195.467 388.857 195.467 380.109Z" /><path d="M379.77 253.732C360.778 253.732 341.787 253.761 322.795 253.715C317.277 253.701 311.789 253.752 309.503 260.113C307.479 265.749 311.239 269.198 314.725 272.683C330.907 288.865 346.758 305.397 363.382 321.111C371.855 329.121 372.875 334.806 363.97 343.717C333.095 374.613 333.396 374.919 302.399 344.002C293.091 334.717 283.553 325.648 274.563 316.064C262.069 302.745 261.9 285.975 274.537 273.064C297.355 249.75 320.643 226.896 343.67 203.786C349.487 197.946 356.371 194.998 364.583 194.999C388.931 195.005 413.28 195.168 437.625 194.89C445.486 194.8 448.758 197.529 449.425 205.715C453.344 253.742 453.508 253.729 406.066 253.729C397.301 253.729 388.536 253.729 379.771 253.729L379.77 253.732Z" /><path d="M254.157 68.9416C254.161 87.4124 254.151 105.883 254.165 124.354C254.17 130.134 253.152 136.529 259.85 139.574C266.729 142.703 270.583 137.459 274.678 133.364C290.832 117.21 307.274 101.329 322.982 84.7531C330.446 76.877 335.658 77.2113 343.346 84.7257C375.54 116.194 375.744 115.99 344.311 147.382C335.368 156.313 326.574 165.401 317.417 174.106C303.321 187.504 287.016 188.036 273.396 174.771C250.067 152.052 227.262 128.793 204.246 105.751C198.491 99.9901 195.458 93.1155 195.477 84.8701C195.528 60.5656 195.712 36.2596 195.355 11.9596C195.226 3.16568 198.491 -0.332439 207.331 0.0246676C218.979 0.494224 230.671 0.436482 242.323 0.036827C251.1 -0.264054 254.469 3.24926 254.279 12.069C253.869 31.0169 254.153 49.98 254.156 68.9371L254.157 68.9416Z" /><path d="M69.8935 195.908C88.884 195.897 107.873 195.908 126.863 195.891C132.41 195.887 137.882 195.339 140.055 189.114C141.989 183.57 138.323 180.008 134.812 176.502C118.276 159.989 102.019 143.185 85.1321 127.039C77.5249 119.767 77.0326 114.582 84.7248 106.63C116.054 74.247 115.823 74.0175 147.338 105.368C156.313 114.296 165.549 122.984 174.149 132.261C187.827 147.018 187.846 163.303 173.828 177.648C151.71 200.281 129.115 222.449 106.745 244.834C100.214 251.37 92.528 254.484 83.1475 254.382C59.7775 254.13 36.4 254.026 13.0346 254.44C3.83491 254.602 -0.477722 251.82 0.0556579 241.968C0.660459 230.802 0.677177 219.553 0.0480617 208.39C-0.505073 198.587 3.71182 195.596 12.9282 195.794C31.9095 196.201 50.9046 195.917 69.895 195.906L69.8935 195.908Z" /><path d="M225.5 267.444C248.951 267.444 267.962 248.433 267.962 224.982C267.962 201.531 248.951 182.52 225.5 182.52C202.048 182.52 183.037 201.531 183.037 224.982C183.037 248.433 202.048 267.444 225.5 267.444Z" /></svg>Jhon</a>
+  <nav class="cr-menu" aria-label="Main">
+    <a href="./">Home</a><a href="work" aria-current="page">Cases</a><a href="./#services">Services</a><a href="./#about">About</a><a href="blog/">Blog</a>
+  </nav>
+  <nav class="cr-idiomas" aria-label="Language"><a href="case-website" data-idioma="en" hreflang="en" lang="en" title="English" aria-label="English" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><g fill="#B22234"><rect y="0" width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.8"/></g><rect width="11" height="12.95" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.2" cy="2.2" r=".7"/><circle cx="5.5" cy="2.2" r=".7"/><circle cx="8.8" cy="2.2" r=".7"/><circle cx="3.85" cy="4.8" r=".7"/><circle cx="7.15" cy="4.8" r=".7"/><circle cx="2.2" cy="7.4" r=".7"/><circle cx="5.5" cy="7.4" r=".7"/><circle cx="8.8" cy="7.4" r=".7"/><circle cx="3.85" cy="10" r=".7"/><circle cx="7.15" cy="10" r=".7"/></g></svg></a><a href="case-site" data-idioma="pt" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#009B3A"/><path d="M12 4.2 22 12l-10 7.8L2 12Z" fill="#FEDF00"/><circle cx="12" cy="12" r="4.4" fill="#002776"/><path d="M7.8 11.1c2.8-.6 5.8-.2 8.3 1.2" stroke="#fff" stroke-width=".9" fill="none"/></svg></a><a href="case-sitio-web" data-idioma="es" hreflang="es" lang="es" title="Español" aria-label="Español"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="12" fill="#FCD116"/><rect y="12" width="24" height="6" fill="#003893"/><rect y="18" width="24" height="6" fill="#CE1126"/></svg></a></nav>
+  <a class="cr-topo-cta" href="#cx-contato">Get in touch</a>
+</header>
+
+<main class="cx-miolo">
+
+<!-- ============================================================ ABERTURA -->
+<section class="cx-heroi" aria-labelledby="cx-titulo">
+  <div class="cx-heroi-topo">
+    <div class="cx-heroi-texto">
+      <a class="cx-voltar" href="work"><svg viewBox="0 0 24 24" class="cx-voltar-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>All cases</a>
+      <p class="cx-eyebrow"><span class="cx-ponto"></span>Case study · Clint · Website 2026</p>
+      <h1 id="cx-titulo">How to sell AI<br><span>to people who distrust AI.</span></h1>
+      <p class="cx-lead">The new useclint.com, from the why to the published code. I did the structure, research, flows, layout, design system and motion, and built the site without a development team.</p>
+      <dl class="cx-evidencia"><div><dt>My role</dt><dd>Product designer: UX, UI, design system, motion and implementation. Copy by Kaio, marketing analyst.</dd></div><div><dt>What I delivered</dt><dd>18 pages in light and dark plus mobile, one page anatomy, a decision log with 14 entries, 9 micro-interactions and the code.</dd></div><div><dt>What changed</dt><dd>The site went live in June 2026 with one main action on every page, the 7-day free trial. An audit of the live site set the next steps.</dd></div></dl>
+      <div class="cx-acoes">
+        <a class="cx-btn cx-btn--lima" href="#etapas">See the step by step <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+        <a class="cx-btn cx-btn--linha" href="#resultado">See the result <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></svg></a>
+      </div>
+      <ul class="cx-provas"><li>18 pages</li><li>14 decisions</li><li>4 mobile audits</li></ul>
+    </div>
+    <figure class="cx-heroi-imagem">
+      <div class="cl-tela"><video class="cl-tela-video" src="assets/cases/clint-site/hero.mp4" poster="assets/cases/clint-site/hero-poster.webp" muted loop playsinline autoplay preload="metadata" data-cl-video aria-label="Top of useclint.com: the prompt bar types requests and a phone shows Clara, the AI agent, talking to a customer on WhatsApp"></video></div>
+      <div class="cx-flutua"><small>Pages</small><b>18</b><span>in light and dark, plus mobile</span></div>
+    </figure>
+  </div>
+</section>
+
+<nav class="cl-trilha cl-trilha--6" aria-label="Clint cases">
+  <p>Clint cases</p>
+  <ol>
+    <li><a href="case-scale">Design system</a></li>
+    <li><span aria-current="page">Website</span></li>
+    <li><a href="case-launch">AI agents launch</a></li>
+    <li><a href="case-creatives">Performance creatives</a></li>
+    <li><a href="case-tools">Interactive tools</a></li>
+    <li><a href="case-studio">AI video studio</a></li>
+  </ol>
+</nav>
+
+<!-- ============================================================ A HISTÓRIA EM 4 PASSOS -->
+<section class="cx-historia" aria-labelledby="cx-historia-titulo" data-cx-historia>
+  <header><p class="cx-eyebrow"><span class="cx-ponto"></span>The story in 4 steps</p><h2 id="cx-historia-titulo">From the problem<br><span>to the result.</span></h2></header>
+  <ol><li style="--n:0"><span class="cx-historia-num">01</span><b>Problem</b><p>Clint now had AI agents, but the site still sold a CRM. And the buyer, a small business owner, distrusts AI.</p></li><li style="--n:1"><span class="cx-historia-num">02</span><b>Hypothesis</b><p>If the site showed the AI working and proof from someone similar, visitors would trust it enough to start the free trial.</p></li><li style="--n:2"><span class="cx-historia-num">03</span><b>Solution</b><p>Six goals, one page anatomy in the order the buyer decides, a prompt bar in the hero and cases with numbers on every page.</p></li><li style="--n:3"><span class="cx-historia-num">04</span><b>Result</b><p>18 pages live, designed and built by one designer. An audit of the live site against Figma set the next 5 steps.</p></li></ol>
+</section>
+
+<!-- ============================================================ SOBRE -->
+<section class="cx-sobre" aria-labelledby="cx-sobre-titulo">
+  <p class="cx-eyebrow"><span class="cx-ponto"></span>The problem</p>
+  <div class="cx-sobre-grade">
+    <h2 id="cx-sobre-titulo">Clint changed. <em>The site had to tell it.</em></h2>
+    <div class="cx-sobre-texto">
+      <p>Clint was born as a CRM for people who sell on WhatsApp. In 2026 it gained AI agents that answer, qualify, book and sell on WhatsApp and Instagram, and Aura, which sets up the sales operation from a single request.</p>
+      <p>The buyer owns a small or medium business, sells on WhatsApp and distrusts AI. For this person a promise isn't enough. They need to see it working and see the result of someone like them.</p>
+      <p class="cx-sobre-visao"><b>The challenge</b> Explain Clint in 5 seconds, prove the AI works to people who distrust it, and lead to the free trial without losing those who prefer to talk to someone.</p>
+    </div>
+  </div>
+</section>
+
+<section class="cx-numeros" aria-label="Project in numbers">
+  <article class="cx-num"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/></svg></span><small>Products</small><b>8</b><p>products to explain, each with its own page</p></article>
+  <article class="cx-num"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg></span><small>Pages</small><b>18</b><p>in light and dark, plus the mobile version</p></article>
+  <article class="cx-num cx-num--lima"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><small>Main action</small><b>1</b><p>the 7-day free trial, on every page</p></article>
+  <article class="cx-num"><span class="cx-num-icone"><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.7 4.3a2.4 2.4 0 0 1 3.4 0l.6.6a2.4 2.4 0 0 1 0 3.4L9 19l-5 1 1-5Z"/><path d="m14 6 4 4"/></svg></span><small>Decisions</small><b>14</b><p>logged with the why and the option left out</p></article>
+</section>
+
+<ul class="cx-ferramentas" aria-label="Methods and tools"><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg>Goals and KPIs</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>Proto-personas</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg>Journey map</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"/><path d="m22 17.65-9.17 4.16a2 2 0 0 1-1.66 0L2 17.65"/><path d="m22 12.65-9.17 4.16a2 2 0 0 1-1.66 0L2 12.65"/></svg>Information architecture</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.7 4.3a2.4 2.4 0 0 1 3.4 0l.6.6a2.4 2.4 0 0 1 0 3.4L9 19l-5 1 1-5Z"/><path d="m14 6 4 4"/></svg>Figma</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>Claude Code</li><li><svg viewBox="0 0 24 24" class="size-5 shrink-0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"/><circle cx="12" cy="12" r="3"/></svg>WCAG contrast</li></ul>
+
+<!-- ============================================================ PASSO A PASSO -->
+<section id="etapas" class="cl-etapas" aria-labelledby="cl-etapas-titulo">
+  <header class="cl-etapas-topo"><p class="cx-eyebrow"><span class="cx-ponto"></span>Step by step</p><h2 id="cl-etapas-titulo">From the why<br><span>to the published code.</span></h2><p>Seven steps, in the order the work happened.</p></header>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>1</b>Goals</p>
+      <h3>Six goals. Every decision serves one</h3>
+      <p>Before drawing any screen, I wrote down why the site was being rebuilt and how to know it was working. Every design choice in the file points to one of these goals.</p>
+      <p class="bk-sub">How to measure</p>
+      <ul class="cl-regras"><li>CTA clicks</li><li>Trial sign-ups</li><li>Prompt bar use</li><li>Consultant clicks</li><li>Partner leads</li><li>Organic traffic</li><li>LCP under 2.5 s</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ol class="cs-metas">
+        <li><b>Drive free trials</b><span>Lead qualified visitors to the 7-day trial. It is the main action of every page.</span></li>
+        <li><b>Explain Clint in 5 seconds</b><span>A CRM with AI agents that sell for you.</span></li>
+        <li><b>Prove it with results</b><span>Real cases with numbers on every product page.</span></li>
+        <li><b>Create demand for partners</b><span>Agencies, ambassadors and affiliates as a second acquisition path.</span></li>
+        <li><b>Be found on Google</b><span>One page per product and per segment, with full SEO.</span></li>
+        <li><b>Stay easy to evolve</b><span>Single components and light and dark tokens: change once, update everywhere.</span></li>
+      </ol>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>2</b>People and journey</p>
+      <h3>Who it is for, and how they decide</h3>
+      <p>I built proto-personas and the journey from the site content and customer cases. I marked confidence as low, because they weren't validated yet, and left a plan to validate them.</p>
+      <ul class="cl-pontos"><li>Primary: the small business owner who sells on WhatsApp and doesn't want to lose leads</li><li>Primary: the sales manager who wants an organized funnel and less spreadsheet</li><li>Secondary: the agency or consultant who wants a product to implement and resell</li></ul>
+      <p class="cl-proximo">Validation plan: interview 8 to 10 recent customers, read each page's funnel, and test with 5 people. Over 80% must reach the trial in under 3 minutes.</p>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <svg class="cs-curva" viewBox="0 0 520 230" role="img" aria-label="Emotion curve of the journey: curious at discovery, interested but distrustful at evaluation, unsure at decision, excited at the trial and confident at adoption">
+        <line x1="40" y1="40" x2="500" y2="40" class="cs-grade"/><line x1="40" y1="90" x2="500" y2="90" class="cs-grade"/><line x1="40" y1="140" x2="500" y2="140" class="cs-grade"/><line x1="40" y1="190" x2="500" y2="190" class="cs-grade"/>
+        <path class="cs-linha" d="M60 115 C 110 115, 130 115, 165 115 S 240 165, 270 165 S 340 90, 375 90 S 450 40, 480 40"/>
+        <circle cx="60" cy="115" r="7"/><circle cx="165" cy="115" r="7"/><circle class="cs-baixo" cx="270" cy="165" r="9"/><circle cx="375" cy="90" r="7"/><circle cx="480" cy="40" r="7"/>
+        <text x="60" y="218" text-anchor="middle">Discovery</text><text x="165" y="218" text-anchor="middle">Evaluation</text><text x="270" y="218" text-anchor="middle">Decision</text><text x="375" y="218" text-anchor="middle">Trial</text><text x="480" y="218" text-anchor="middle">Adoption</text>
+      </svg>
+      <ol class="cs-jornada">
+        <li><b>Discovery</b><span>Doesn't understand what Clint is.</span><i>A one-sentence hero with the product name right above it.</i></li>
+        <li><b>Evaluation</b><span>Hasn't seen the product working yet.</span><i>Simulator and demo before long text.</i></li>
+        <li class="cs-jornada-baixo"><b>Decision</b><span>Doesn't know which plan to pick and fears a contract.</span><i>Cases from the same segment, FAQ and a consultant.</i></li>
+        <li><b>Trial</b><span>Connecting WhatsApp is technical.</span><i>Carry the prompt bar request into the app.</i></li>
+      </ol>
+      <p class="bk-nota">The lowest point is the decision. That is where the site needs proof the most.</p>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>3</b>Architecture</p>
+      <h3>Every pain has its own page</h3>
+      <p>Visitors arrive with a specific pain: answering, organizing the funnel, measuring. Each product got its own page to answer that pain and to be found on Google. The 18 pages were numbered in menu order, so everyone talks about the same page by its number.</p>
+      <ul class="cl-pontos"><li>Features: CRM, Conversations, Automations, Campaigns, Dashboards, Integrations, Aura and AI agents</li><li>Pricing and customer cases: proof and decision</li><li>Partners: 4 programs</li></ul>
+      <p class="bk-sub">The paths the site has to support</p>
+      <ol class="cs-fluxos">
+        <li><b>Visitor to trial</b><span>Ad or Google</span><span>Product page</span><span>Free trial</span></li>
+        <li><b>Prompt bar</b><span>Request in the bar</span><span>Sign-up with the request saved</span><span>Aura builds the funnel</span></li>
+        <li><b>Consultant</b><span>WhatsApp button</span><span>Clara qualifies</span><span>Talk to a consultant</span></li>
+      </ol>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cl-mosaico cs-paginas">
+        <figure class="cl-tela"><img src="assets/cases/clint-site/page-crm.webp" width="1200" height="750" alt="Top of the CRM page on useclint.com" loading="lazy"><figcaption>CRM</figcaption></figure>
+        <figure class="cl-tela"><img src="assets/cases/clint-site/page-conversas.webp" width="1200" height="750" alt="Top of the Conversations page on useclint.com" loading="lazy"><figcaption>Conversations</figcaption></figure>
+        <figure class="cl-tela"><img src="assets/cases/clint-site/page-automacoes.webp" width="1200" height="750" alt="Top of the Automations page on useclint.com" loading="lazy"><figcaption>Automations</figcaption></figure>
+        <figure class="cl-tela"><img src="assets/cases/clint-site/page-clint-ia.webp" width="1200" height="750" alt="Top of the Aura page on useclint.com" loading="lazy"><figcaption>Aura</figcaption></figure>
+        <figure class="cl-tela"><img src="assets/cases/clint-site/page-agentes.webp" width="1200" height="750" alt="Top of the AI agents page on useclint.com" loading="lazy"><figcaption>AI agents</figcaption></figure>
+        <figure class="cl-tela"><img src="assets/cases/clint-site/page-planos.webp" width="1200" height="750" alt="Top of the pricing page on useclint.com" loading="lazy"><figcaption>Pricing</figcaption></figure>
+      </div>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>4</b>Page anatomy</p>
+      <h3>One anatomy for every page</h3>
+      <p>Every product page follows the order in which the buyer decides: understand, trust, see it working, see value, believe and act. Repeating the same order lowers the reading effort and speeds up every new page.</p>
+      <ol class="cs-anatomia"><li><b>Hero with prompt bar</b><span>understand</span></li><li><b>Customer logos</b><span>trust</span></li><li><b>Video demo</b><span>see it working</span></li><li><b>Alternating benefits</b><span>see value</span></li><li><b>Modules and features</b><span>see value</span></li><li><b>Cases with numbers</b><span>believe</span></li><li><b>Final CTA</b><span>act</span></li></ol>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cs-rolagem" tabindex="0" aria-label="The whole CRM page, scroll to go down">
+        <img src="assets/cases/clint-site/crm-full.webp" width="720" height="6698" alt="The whole CRM page on useclint.com, from top to bottom" loading="lazy">
+      </div>
+      <p class="bk-nota">The CRM page, top to bottom. Scroll inside to go down.</p>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>5</b>Decisions</p>
+      <h3>Every choice with its why and what was left out</h3>
+      <p>The decision log has 14 entries. Each one says the reason, the option discarded and where it shows up in the file. These six define the site.</p>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <ul class="cs-decisoes">
+        <li><b>Prompt bar in the hero</b><span>Shows right away that Clint is AI: visitors ask and see what it would do.</span><s>Only a free trial button</s></li>
+        <li><b>The free trial as the single action</b><span>One clear main action converts more. The consultant stays as a second path.</span><s>Several CTAs fighting for attention</s></li>
+        <li><b>Big screenshots that bleed off the edge</b><span>The real product builds trust, size shows detail and the bleed adds movement.</span><s>Small mockups in a laptop frame</s></li>
+        <li><b>Cases with a number on every page</b><span>Specific social proof breaks down distrust of AI.</span><s>Text-only testimonials</s></li>
+        <li><b>Light by default, dark as a variant</b><span>A white background feels clear and trustworthy to small businesses. Dark stays as a theme through tokens.</span><s>Dark only, like the previous version</s></li>
+        <li><b>A single family: Poppins</b><span>Readable, geometric and friendly like the brand. One family weighs less and stays consistent.</span><s>Sora for titles and Inter for body</s></li>
+      </ul>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa cl-etapa--inv">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>6</b>Motion</p>
+      <h3>Motion that explains, not decorates</h3>
+      <p>One curve for the whole site, animation of position and opacity only, reveals that happen once and loops that pause on hover. I documented 9 micro-interactions and the motion inventory of every page.</p>
+      <ul class="cl-regras"><li>cubic-bezier(0.22, 1, 0.36, 1)</li><li>Only transform and opacity</li><li>Reveal happens once</li><li>Loops pause on hover</li></ul>
+    </div>
+    <figure class="cl-etapa-visual cl-painel">
+      <div class="cs-clipes">
+        <figure><div class="cl-tela"><video class="cl-tela-video" src="assets/cases/clint-site/agentes.mp4" poster="assets/cases/clint-site/agentes-poster.webp" muted loop playsinline preload="none" data-cl-video aria-label="The agent switches roles and the phone shows the conversation for that role"></video></div><figcaption>AI agents: the role changes every 3.2 seconds and the phone follows with the right conversation.</figcaption></figure>
+        <figure><div class="cl-tela"><video class="cl-tela-video" src="assets/cases/clint-site/aura.mp4" poster="assets/cases/clint-site/aura-poster.webp" muted loop playsinline preload="none" data-cl-video aria-label="Aura receives a request and the commercial operation is set up"></video></div><figcaption>Aura: one request, and the sales operation is set up and running.</figcaption></figure>
+      </div>
+    </figure>
+  </article>
+
+  <article class="cx-bloco cl-etapa">
+    <div class="cl-etapa-texto">
+      <p class="cl-etapa-num"><b>7</b>Mobile</p>
+      <h3>Mobile isn't a squeezed desktop</h3>
+      <p>I redesigned every section at 390 px with auto layout and ran 4 audit rounds until the automatic check found no problems. The WhatsApp button moved to the thumb zone.</p>
+      <ol class="bk-alerta cs-rodadas" aria-label="4 audit rounds"><li><b>1</b>Type scale</li><li><b>2</b>Auto layout</li><li><b>3</b>44 px touch targets</li><li><b>4</b>Contrast and 12 px minimum text</li></ol>
+      <p class="bk-nota">Automatic check at 360, 390 and 430 px: text under 12 px, contrast problems and touch targets under 44 px.</p>
+    </div>
+    <figure class="cl-etapa-visual cl-painel cs-moveis">
+      <div class="cs-cel"><video src="assets/cases/clint-site/mobile.mp4" poster="assets/cases/clint-site/mobile-poster.webp" muted loop playsinline preload="none" data-cl-video aria-label="Top of useclint.com on the phone, with the prompt bar and the button to talk to a consultant"></video></div>
+      <div class="cs-cel"><img src="assets/cases/clint-site/m-crm.webp" width="520" height="1125" alt="CRM page on the phone" loading="lazy"></div>
+      <div class="cs-cel"><img src="assets/cases/clint-site/m-planos.webp" width="520" height="1125" alt="Pricing page on the phone" loading="lazy"></div>
+    </figure>
+  </article>
+</section>
+
+<!-- ============================================================ RESULTADO -->
+<section id="resultado" class="cx-bloco cx-caso" aria-labelledby="cx-caso-titulo">
+  <figure class="cx-caso-imagem">
+    <div class="cl-tela cl-ao-vivo cl-ao-vivo--mexe" data-cl-ao-vivo><img src="assets/cases/clint-site/page-home.webp" width="1200" height="750" alt="useclint.com home page" loading="lazy"><iframe src="https://www.useclint.com/" sandbox="allow-scripts allow-same-origin allow-popups" title="useclint.com, live and scrollable" loading="lazy"></iframe><span class="cl-dica">Scroll inside</span></div>
+    <figcaption class="cl-legenda">useclint.com, live.</figcaption>
+  </figure>
+  <div class="cx-caso-texto">
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>The result</p>
+    <h2 id="cx-caso-titulo">The site is live.<br><span>The audit set what comes next.</span></h2>
+    <p>After publishing, I audited the site against its own Figma file. The process was right, but the code hadn't reached everything the file decided yet. These are the next steps, in order of priority.</p>
+    <p>In a site that sells AI, proof is worth more than promise. Writing the why of every choice is what let one designer design, build and audit the whole site without losing the thread.</p>
+    <a class="cx-link" href="https://www.useclint.com/" target="_blank" rel="noopener">Open useclint.com <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+    <a class="cx-link" href="case-scale">See the design system case <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </div>
+  <ol class="cs-proximos" aria-label="Next steps">
+    <li><b>A prompt bar that works</b><span>Today it looks like a field but doesn't take text. Next: carry the request into the trial sign-up, as in the designed flow.</span></li>
+    <li><b>Menus by keyboard</b><span>Features, Segments and Partners must open without a mouse, announcing open and closed.</span></li>
+    <li><b>Free trial at the top on mobile</b><span>On the phone the first trial call shows only at the end of the page. Both actions belong at the top.</span></li>
+    <li><b>Reduced motion on every page</b><span>The motion inventory itself flags the pages that don't respect this preference yet.</span></li>
+    <li><b>A lighter home</b><span>Load less to keep LCP under 2.5 s, the goal set at the start.</span></li>
+  </ol>
+</section>
+
+<!-- ============================================================ CHAMADA FINAL -->
+<section id="cx-contato" class="cx-cta" aria-labelledby="cx-cta-titulo">
+  <div>
+    <p class="cx-eyebrow"><span class="cx-ponto"></span>Next step</p>
+    <h2 id="cx-cta-titulo">A product that's hard<br><span>to explain?</span></h2>
+    <p>Let's turn it into a site that shows the product working and leads people to try it.</p>
+  </div>
+  <div class="cx-cta-acoes">
+    <a class="cx-btn cx-btn--lima" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1kwaO--x29if04lpDX4L4Tpp0FT2varqm6DV6gwIvoKGJYTjxM1TYRtj_ONi9pK8kYHLDlRtp3" data-contato="agenda" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01"/></svg>Book a call</a>
+    <a class="cx-btn cx-btn--linha" href="mailto:jhoncamiloux@gmail.com" data-contato="email"><svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>Email me</a>
+    <a class="cx-link" href="work">See all cases <svg viewBox="0 0 24 24" class="cx-btn-seta" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </div>
+  <span class="cx-cta-logo" aria-hidden="true"><svg viewBox="0 0 451 450" fill="#6670FF" aria-hidden="true" class="cx-cta-marca"><path d="M195.467 380.109C195.467 361.153 195.439 342.199 195.485 323.244C195.499 317.738 195.362 312.199 189.35 309.691C183.163 307.109 179.465 311.464 175.636 315.312C159.176 331.845 142.446 348.115 126.258 364.91C119.42 372.003 113.978 372.97 107.015 365.177C99.58 356.856 91.4972 349.077 83.3279 341.458C77.1416 335.689 76.2404 330.772 82.7671 324.429C99.8429 307.832 116.303 290.598 133.473 274.101C145.989 262.075 162.847 261.689 175.397 273.784C199.191 296.713 222.329 320.329 245.589 343.806C251.637 349.91 254.327 357.456 254.237 366.262C253.999 389.588 253.8 412.928 254.324 436.244C254.558 446.678 250.148 449.456 240.418 449.685C195.462 450.744 195.467 450.96 195.467 406.354C195.467 397.606 195.467 388.857 195.467 380.109Z" /><path d="M379.77 253.732C360.778 253.732 341.787 253.761 322.795 253.715C317.277 253.701 311.789 253.752 309.503 260.113C307.479 265.749 311.239 269.198 314.725 272.683C330.907 288.865 346.758 305.397 363.382 321.111C371.855 329.121 372.875 334.806 363.97 343.717C333.095 374.613 333.396 374.919 302.399 344.002C293.091 334.717 283.553 325.648 274.563 316.064C262.069 302.745 261.9 285.975 274.537 273.064C297.355 249.75 320.643 226.896 343.67 203.786C349.487 197.946 356.371 194.998 364.583 194.999C388.931 195.005 413.28 195.168 437.625 194.89C445.486 194.8 448.758 197.529 449.425 205.715C453.344 253.742 453.508 253.729 406.066 253.729C397.301 253.729 388.536 253.729 379.771 253.729L379.77 253.732Z" /><path d="M254.157 68.9416C254.161 87.4124 254.151 105.883 254.165 124.354C254.17 130.134 253.152 136.529 259.85 139.574C266.729 142.703 270.583 137.459 274.678 133.364C290.832 117.21 307.274 101.329 322.982 84.7531C330.446 76.877 335.658 77.2113 343.346 84.7257C375.54 116.194 375.744 115.99 344.311 147.382C335.368 156.313 326.574 165.401 317.417 174.106C303.321 187.504 287.016 188.036 273.396 174.771C250.067 152.052 227.262 128.793 204.246 105.751C198.491 99.9901 195.458 93.1155 195.477 84.8701C195.528 60.5656 195.712 36.2596 195.355 11.9596C195.226 3.16568 198.491 -0.332439 207.331 0.0246676C218.979 0.494224 230.671 0.436482 242.323 0.036827C251.1 -0.264054 254.469 3.24926 254.279 12.069C253.869 31.0169 254.153 49.98 254.156 68.9371L254.157 68.9416Z" /><path d="M69.8935 195.908C88.884 195.897 107.873 195.908 126.863 195.891C132.41 195.887 137.882 195.339 140.055 189.114C141.989 183.57 138.323 180.008 134.812 176.502C118.276 159.989 102.019 143.185 85.1321 127.039C77.5249 119.767 77.0326 114.582 84.7248 106.63C116.054 74.247 115.823 74.0175 147.338 105.368C156.313 114.296 165.549 122.984 174.149 132.261C187.827 147.018 187.846 163.303 173.828 177.648C151.71 200.281 129.115 222.449 106.745 244.834C100.214 251.37 92.528 254.484 83.1475 254.382C59.7775 254.13 36.4 254.026 13.0346 254.44C3.83491 254.602 -0.477722 251.82 0.0556579 241.968C0.660459 230.802 0.677177 219.553 0.0480617 208.39C-0.505073 198.587 3.71182 195.596 12.9282 195.794C31.9095 196.201 50.9046 195.917 69.895 195.906L69.8935 195.908Z" /><path d="M225.5 267.444C248.951 267.444 267.962 248.433 267.962 224.982C267.962 201.531 248.951 182.52 225.5 182.52C202.048 182.52 183.037 201.531 183.037 224.982C183.037 248.433 202.048 267.444 225.5 267.444Z" /></svg></span>
+</section>
+
+</main>
+<footer class="cx-rodape"><span>Jhon Camilo Rios</span><nav class="cr-idiomas" aria-label="Language"><a href="case-website" data-idioma="en" hreflang="en" lang="en" title="English" aria-label="English" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#fff"/><g fill="#B22234"><rect y="0" width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.8"/></g><rect width="11" height="12.95" fill="#3C3B6E"/><g fill="#fff"><circle cx="2.2" cy="2.2" r=".7"/><circle cx="5.5" cy="2.2" r=".7"/><circle cx="8.8" cy="2.2" r=".7"/><circle cx="3.85" cy="4.8" r=".7"/><circle cx="7.15" cy="4.8" r=".7"/><circle cx="2.2" cy="7.4" r=".7"/><circle cx="5.5" cy="7.4" r=".7"/><circle cx="8.8" cy="7.4" r=".7"/><circle cx="3.85" cy="10" r=".7"/><circle cx="7.15" cy="10" r=".7"/></g></svg></a><a href="case-site" data-idioma="pt" hreflang="pt-BR" lang="pt-BR" title="Português" aria-label="Português"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" fill="#009B3A"/><path d="M12 4.2 22 12l-10 7.8L2 12Z" fill="#FEDF00"/><circle cx="12" cy="12" r="4.4" fill="#002776"/><path d="M7.8 11.1c2.8-.6 5.8-.2 8.3 1.2" stroke="#fff" stroke-width=".9" fill="none"/></svg></a><a href="case-sitio-web" data-idioma="es" hreflang="es" lang="es" title="Español" aria-label="Español"><svg viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="12" fill="#FCD116"/><rect y="12" width="24" height="6" fill="#003893"/><rect y="18" width="24" height="6" fill="#CE1126"/></svg></a></nav><span>Senior Product Designer · 2026</span></footer>
+
+<script type="module" src="js/case.js?v=b9facb64"></script>
+<script type="module" src="js/main.js?v=9a8a71a2"></script>
+</body>
+</html>

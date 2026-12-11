@@ -60,3 +60,9 @@ document.querySelectorAll('[data-cx-historia]').forEach((sec) => {
   const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { sec.classList.add('visivel'); io.disconnect(); } }, { threshold: 0.3 });
   io.observe(sec);
 });
+
+// curva da jornada (case do site): a linha se desenha quando entra na tela
+document.querySelectorAll('.cs-curva').forEach((svg) => {
+  const ver = new IntersectionObserver(([e]) => { if (e.isIntersecting) { svg.classList.add('cs-visto'); ver.disconnect(); } }, { threshold: 0.4 });
+  ver.observe(svg);
+});

@@ -158,7 +158,7 @@ body, .campanha-black-2026 { font-family: var(--font-body); }
 .cr-camada--claro .cr-cursor-bola, .cr-camada--claro .cr-cursor-seta { fill: var(--cr-grafite); }
 .cr-camada--claro .cr-cursor-seta { stroke: #eeeeee; }
 
-.cr-apoio { max-width: 40rem; font-size: clamp(1rem, 1.35vw, 1.25rem); line-height: 1.5; font-weight: 500; color: #c9c8d2; text-wrap: pretty; }
+.cr-apoio { max-width: 40rem; font-size: clamp(1rem, 1.35vw, 1.25rem); line-height: 1.5; font-weight: 500; color: #c9c8d2; text-wrap: balance; }
 .cr-apoio b { color: #fff; font-weight: 750; }
 .cr-camada--claro .cr-apoio { color: #555; }
 .cr-camada--claro .cr-apoio b { color: var(--cr-grafite); }
@@ -751,3 +751,6 @@ body, .campanha-black-2026 { font-family: var(--font-body); }
 /* capas: o texto do card nunca fica por cima da imagem sem contraste */
 .cr-mock--claro2 { background: #f1effb; }
 .ins-forms .ins-form .ins-form-video:has(.cr-mock--foto) { -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
+.cr-caso-extra { margin-top: .9rem; }
+.cr-caso-extra a { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; color: inherit; text-decoration: underline; text-underline-offset: .2em; }
+.cr-caso-extra svg { width: 1rem; height: 1rem; }
