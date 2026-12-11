@@ -42,7 +42,7 @@
   <h1 id="cr-cases-titulo" class="font-display font-normal black-display-title cr-cases-h1">Selected cases<br><span class="black-silver-type">in full detail</span></h1>
   <p class="cr-cases-intro">Projects where design, technology and growth come together. Each case shows the context, the problem, what I did and what changed. Filter by what you want to&nbsp;see.</p>
   <div class="cr-filtros" role="group" aria-label="Filter case studies" data-cr-filtros>
-    <button type="button" data-filtro="todos" aria-pressed="true">All <span data-cr-conta>7</span></button>
+    <button type="button" data-filtro="todos" aria-pressed="true">All <span data-cr-conta>6</span></button>
     <button type="button" data-filtro="growth" aria-pressed="false">Growth &amp; CRO</button>
     <button type="button" data-filtro="ia" aria-pressed="false">AI products</button>
     <button type="button" data-filtro="ds" aria-pressed="false">Design systems</button>
@@ -50,23 +50,50 @@
     <button type="button" data-filtro="produto" aria-pressed="false">Product design</button>
   </div>
   <nav class="cr-indice" aria-label="Case studies">
-    <a href="#case-ds" data-tags="ds ia growth"><span>01</span>Design systems for growth</a>
-    <a href="#case-saas" data-tags="produto ds"><span>02</span>Digital experiences for tourism</a>
-    <a href="#case-perf" data-tags="criativo growth"><span>03</span>Creative strategy meets performance</a>
-    <a href="#case-tools" data-tags="ia growth"><span>04</span>Interactive growth tools</a>
-    <a href="#case-ia" data-tags="ia criativo"><span>05</span>AI-powered audiovisual studio</a>
+    <a href="#case-saas" data-tags="produto ds"><span>01</span>The AI that keeps travelers from missing the tour</a>
+    <a href="#case-ds" data-tags="ds ia growth"><span>02</span>Design systems for growth</a>
+    <a href="#case-site" data-tags="produto growth ia"><span>03</span>Selling AI to people who distrust AI</a>
+    <a href="#case-perf" data-tags="criativo growth"><span>04</span>Creative strategy meets performance</a>
+    <a href="#case-tools" data-tags="ia growth"><span>05</span>Interactive growth tools</a>
     <a href="#case-lanc" data-tags="criativo growth"><span>06</span>AI agents launch campaign</a>
-    <a href="#case-site" data-tags="produto growth ia"><span>07</span>Selling AI to people who distrust AI</a>
   </nav>
 </section>
 
 <div class="cr-cases" data-cr-cases>
 
-<!-- ============================================================ 01 DESIGN SYSTEM -->
-<article id="case-ds" class="cr-caso" data-tags="ds ia growth" aria-labelledby="case-ds-titulo">
+<!-- ============================================================ 01 SAAS TURISMO -->
+<article id="case-saas" class="cr-caso" data-tags="produto ds" aria-labelledby="case-saas-titulo">
   <div class="cr-caso-topo">
     <div class="cr-caso-cabeca">
       <span class="cr-caso-num">01</span>
+      <ul class="cr-caso-tags"><li>Product design</li><li>Design systems</li></ul>
+      <h2 id="case-saas-titulo">The AI that keeps travelers from missing the&nbsp;tour</h2>
+      <p class="cr-caso-lead">Xpert, an AI e-commerce that builds tour itineraries with no schedule conflicts, and Orb, the SaaS that runs the operation behind&nbsp;it.</p>
+      <a class="cr-caso-completo" href="{{link:binamik}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Binamik</dd></div><div><dt>Role</dt><dd>UX/UI Designer</dd></div><div><dt>Period</dt><dd>January to September 2023</dd></div><div><dt>Product</dt><dd>SaaS for tourism</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:saas}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Binamik is a platform for the tourism industry, bringing bookings, payments, sales and distribution into one&nbsp;product.</p></section>
+    <section><h3>The challenge</h3><p>Keep a growing product consistent: many screens, many flows and a team shipping in&nbsp;parallel.</p></section>
+    <section><h3>My role</h3><p>Interface design and the evolution of the design system, side by side with the&nbsp;developers.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Interfaces</b><span>Designed interfaces for the platform's&nbsp;flows.</span></li>
+      <li><b>System</b><span>Structured and evolved the design system in Figma with Atomic&nbsp;Design.</span></li>
+      <li><b>Libraries</b><span>Built reusable component libraries and visual&nbsp;patterns.</span></li>
+      <li><b>Hand-off</b><span>Worked with developers on implementation and&nbsp;consistency.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Results</h3><div class="cr-caso-numeros"><div><b>+22%</b><span>online sales for a tourism agency in the 3 months after launch</span></div><div><b>−30%</b><span>post-sale problems in the same period</span></div><div><b>−46%</b><span>task time on Orb's availability map, tested with 8 agents</span></div></div><p class="cr-caso-extra"><a href="{{link:xpert}}">See also the Xpert discovery and roadmap {{i:direita:cr-ver-seta}}</a></p></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Storybook}}{{ferr:Atomic Design}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 02 DESIGN SYSTEM -->
+<article id="case-ds" class="cr-caso" data-tags="ds ia growth" aria-labelledby="case-ds-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">02</span>
       <ul class="cr-caso-tags"><li>Design systems</li><li>AI products</li><li>Growth &amp; CRO</li></ul>
       <h2 id="case-ds-titulo">Building a scalable design system for&nbsp;growth</h2>
       <p class="cr-caso-lead">How I turned four disconnected landing pages into one library that designers, developers and AI tools build&nbsp;with.</p>
@@ -91,39 +118,40 @@
   </div>
 </article>
 
-<!-- ============================================================ 02 SAAS TURISMO -->
-<article id="case-saas" class="cr-caso" data-tags="produto ds" aria-labelledby="case-saas-titulo">
-  <div class="cr-caso-topo">
-    <div class="cr-caso-cabeca">
-      <span class="cr-caso-num">02</span>
-      <ul class="cr-caso-tags"><li>Product design</li><li>Design systems</li></ul>
-      <h2 id="case-saas-titulo">Designing digital experiences for&nbsp;tourism</h2>
-      <p class="cr-caso-lead">Xpert, an AI e-commerce that builds tour itineraries with no schedule conflicts, and Orb, the SaaS that runs the operation behind&nbsp;it.</p>
-      <a class="cr-caso-completo" href="{{link:binamik}}">Read the full case {{i:direita:cr-ver-seta}}</a>
-      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Binamik</dd></div><div><dt>Role</dt><dd>UX/UI Designer</dd></div><div><dt>Period</dt><dd>January to September 2023</dd></div><div><dt>Product</dt><dd>SaaS for tourism</dd></div></dl>
-    </div>
-    <div class="cr-caso-capa" aria-hidden="true">{{capa:saas}}</div>
-  </div>
-  <div class="cr-caso-corpo">
-    <section><h3>Context</h3><p>Binamik is a platform for the tourism industry, bringing bookings, payments, sales and distribution into one&nbsp;product.</p></section>
-    <section><h3>The challenge</h3><p>Keep a growing product consistent: many screens, many flows and a team shipping in&nbsp;parallel.</p></section>
-    <section><h3>My role</h3><p>Interface design and the evolution of the design system, side by side with the&nbsp;developers.</p></section>
-    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
-      <li><b>Interfaces</b><span>Designed interfaces for the platform's&nbsp;flows.</span></li>
-      <li><b>System</b><span>Structured and evolved the design system in Figma with Atomic&nbsp;Design.</span></li>
-      <li><b>Libraries</b><span>Built reusable component libraries and visual&nbsp;patterns.</span></li>
-      <li><b>Hand-off</b><span>Worked with developers on implementation and&nbsp;consistency.</span></li>
-    </ol></section>
-    <section class="cr-caso-largo"><h3>Results</h3><div class="cr-caso-numeros"><div><b>+22%</b><span>online sales for a tourism agency in the 3 months after launch</span></div><div><b>−30%</b><span>post-sale problems in the same period</span></div><div><b>−46%</b><span>task time on Orb's availability map, tested with 8 agents</span></div></div><p class="cr-caso-extra"><a href="{{link:xpert}}">See also the Xpert discovery and roadmap {{i:direita:cr-ver-seta}}</a></p></section>
-    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Storybook}}{{ferr:Atomic Design}}</ul></section>
-  </div>
-</article>
-
-<!-- ============================================================ 03 PERFORMANCE -->
-<article id="case-perf" class="cr-caso" data-tags="criativo growth" aria-labelledby="case-perf-titulo">
+<!-- ============================================================ 03 SITE DA CLINT -->
+<article id="case-site" class="cr-caso" data-tags="produto growth ia" aria-labelledby="case-site-titulo">
   <div class="cr-caso-topo">
     <div class="cr-caso-cabeca">
       <span class="cr-caso-num">03</span>
+      <ul class="cr-caso-tags"><li>Product design</li><li>Growth &amp; CRO</li><li>AI products</li></ul>
+      <h2 id="case-site-titulo">Selling AI to people who distrust&nbsp;AI</h2>
+      <p class="cr-caso-lead">The new useclint.com, from goals and journey to the published code, designed and built by one&nbsp;designer.</p>
+      <a class="cr-caso-completo" href="{{link:site}}">Read the full case {{i:direita:cr-ver-seta}}</a>
+      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Product designer</dd></div><div><dt>Period</dt><dd>June 2026</dd></div><div><dt>Output</dt><dd>18 pages in light and dark, plus mobile</dd></div></dl>
+    </div>
+    <div class="cr-caso-capa" aria-hidden="true">{{capa:site}}</div>
+  </div>
+  <div class="cr-caso-corpo">
+    <section><h3>Context</h3><p>Clint grew from a WhatsApp CRM into a platform with AI agents and Aura. The site still told the old&nbsp;story.</p></section>
+    <section><h3>The challenge</h3><p>Explain Clint in 5 seconds and prove the AI works to small business owners who distrust&nbsp;it.</p></section>
+    <section><h3>My role</h3><p>UX, UI, design system, motion and implementation, without a development&nbsp;team.</p></section>
+    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
+      <li><b>Goals</b><span>Six goals and the KPIs to measure&nbsp;them.</span></li>
+      <li><b>Journey</b><span>Proto-personas and a journey that showed the decision as the lowest&nbsp;point.</span></li>
+      <li><b>Anatomy</b><span>One page order for 18 pages: understand, trust, see it working, believe,&nbsp;act.</span></li>
+      <li><b>Decisions</b><span>A log of 14 decisions, each with the option left&nbsp;out.</span></li>
+      <li><b>Audit</b><span>4 mobile audit rounds and an audit of the live site against&nbsp;Figma.</span></li>
+    </ol></section>
+    <section class="cr-caso-largo"><h3>Outcome</h3><div class="cr-caso-numeros"><div><b>18</b><span>pages live, in light and dark plus mobile</span></div><div><b>14</b><span>decisions logged with their why</span></div><div><b>1</b><span>main action on every page: the 7-day free trial</span></div></div></section>
+    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Claude Code}}</ul></section>
+  </div>
+</article>
+
+<!-- ============================================================ 04 PERFORMANCE -->
+<article id="case-perf" class="cr-caso" data-tags="criativo growth" aria-labelledby="case-perf-titulo">
+  <div class="cr-caso-topo">
+    <div class="cr-caso-cabeca">
+      <span class="cr-caso-num">04</span>
       <ul class="cr-caso-tags"><li>Creative strategy</li><li>Growth &amp; CRO</li></ul>
       <h2 id="case-perf-titulo">Creative strategy meets&nbsp;performance</h2>
       <p class="cr-caso-lead">Creative concepts judged by the bookings and the quality of the leads they bring, not only by&nbsp;clicks.</p>
@@ -148,11 +176,11 @@
   </div>
 </article>
 
-<!-- ============================================================ 04 FERRAMENTAS INTERATIVAS -->
+<!-- ============================================================ 05 FERRAMENTAS INTERATIVAS -->
 <article id="case-tools" class="cr-caso" data-tags="ia growth" aria-labelledby="case-tools-titulo">
   <div class="cr-caso-topo">
     <div class="cr-caso-cabeca">
-      <span class="cr-caso-num">04</span>
+      <span class="cr-caso-num">05</span>
       <ul class="cr-caso-tags"><li>AI products</li><li>Growth &amp; CRO</li></ul>
       <h2 id="case-tools-titulo">Interactive tools as growth&nbsp;experiences</h2>
       <p class="cr-caso-lead">Calculators and diagnostics that give people something useful first, and qualify the lead along the&nbsp;way.</p>
@@ -177,33 +205,6 @@
   </div>
 </article>
 
-<!-- ============================================================ 05 ESTÚDIO DE IA -->
-<article id="case-ia" class="cr-caso" data-tags="ia criativo" aria-labelledby="case-ia-titulo">
-  <div class="cr-caso-topo">
-    <div class="cr-caso-cabeca">
-      <span class="cr-caso-num">05</span>
-      <ul class="cr-caso-tags"><li>AI products</li><li>Creative strategy</li></ul>
-      <h2 id="case-ia-titulo">An AI-powered audiovisual&nbsp;studio</h2>
-      <p class="cr-caso-lead">A video studio run through a conversation with Claude, with an editor to fine-tune every&nbsp;cut.</p>
-      <a class="cr-caso-completo" href="{{link:estudio}}">Read the full case {{i:direita:cr-ver-seta}}</a>
-      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Concept, AI workflow and editor</dd></div><div><dt>Focus</dt><dd>AI in audiovisual production</dd></div><div><dt>Format</dt><dd>Video and animation</dd></div></dl>
-    </div>
-    <div class="cr-caso-capa" aria-hidden="true">{{capa:ia}}</div>
-  </div>
-  <div class="cr-caso-corpo">
-    <section><h3>Context</h3><p>Audiovisual work is slow: ideas, scripts, boards, production and editing each take their own&nbsp;time.</p></section>
-    <section><h3>The challenge</h3><p>Use AI at every step, from ideation to the final cut, and keep the creative direction&nbsp;human.</p></section>
-    <section><h3>My role</h3><p>Concept, creative direction and production of the&nbsp;pieces.</p></section>
-    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
-      <li><b>Ideation</b><span>Ideas and scripts developed with&nbsp;AI.</span></li>
-      <li><b>Boards</b><span>Visual prototypes and storyboards before&nbsp;production.</span></li>
-      <li><b>Production</b><span>Video, animation and editing of the final&nbsp;pieces.</span></li>
-    </ol></section>
-    <section class="cr-caso-largo"><h3>Results</h3><div class="cr-caso-numeros"><div><b>88</b><span>video projects produced in the studio</span></div><div><b>16</b><span>approved video templates, ready to repeat</span></div><div><b>49</b><span>caption styles in the Clint Editor</span></div></div></section>
-    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Claude Code}}{{ferr:After Effects}}{{ferr:Premiere Pro}}{{ferr:Photoshop}}</ul></section>
-  </div>
-</article>
-
 <!-- ============================================================ 06 LANÇAMENTO DOS AGENTES -->
 <article id="case-lanc" class="cr-caso" data-tags="criativo growth" aria-labelledby="case-lanc-titulo">
   <div class="cr-caso-topo">
@@ -216,35 +217,6 @@
       <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Visual direction and design</dd></div><div><dt>Event</dt><dd>Hotmart FIRE</dd></div><div><dt>Touchpoints</dt><dd>6</dd></div></dl>
     </div>
     <div class="cr-caso-capa"><img src="assets/cases/clint/lanc-feed.jpg" width="1000" height="1250" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;object-position:center 30%"></div>
-  </div>
-</article>
-
-<!-- ============================================================ 07 SITE DA CLINT -->
-<article id="case-site" class="cr-caso" data-tags="produto growth ia" aria-labelledby="case-site-titulo">
-  <div class="cr-caso-topo">
-    <div class="cr-caso-cabeca">
-      <span class="cr-caso-num">07</span>
-      <ul class="cr-caso-tags"><li>Product design</li><li>Growth &amp; CRO</li><li>AI products</li></ul>
-      <h2 id="case-site-titulo">Selling AI to people who distrust&nbsp;AI</h2>
-      <p class="cr-caso-lead">The new useclint.com, from goals and journey to the published code, designed and built by one&nbsp;designer.</p>
-      <a class="cr-caso-completo" href="{{link:site}}">Read the full case {{i:direita:cr-ver-seta}}</a>
-      <dl class="cr-caso-ficha"><div><dt>Company</dt><dd>Clint</dd></div><div><dt>Role</dt><dd>Product designer</dd></div><div><dt>Period</dt><dd>June 2026</dd></div><div><dt>Output</dt><dd>18 pages in light and dark, plus mobile</dd></div></dl>
-    </div>
-    <div class="cr-caso-capa" aria-hidden="true">{{capa:site}}</div>
-  </div>
-  <div class="cr-caso-corpo">
-    <section><h3>Context</h3><p>Clint grew from a WhatsApp CRM into a platform with AI agents and Aura. The site still told the old&nbsp;story.</p></section>
-    <section><h3>The challenge</h3><p>Explain Clint in 5 seconds and prove the AI works to small business owners who distrust&nbsp;it.</p></section>
-    <section><h3>My role</h3><p>UX, UI, design system, motion and implementation, without a development&nbsp;team.</p></section>
-    <section class="cr-caso-largo"><h3>What I did</h3><ol class="cr-caso-passos">
-      <li><b>Goals</b><span>Six goals and the KPIs to measure&nbsp;them.</span></li>
-      <li><b>Journey</b><span>Proto-personas and a journey that showed the decision as the lowest&nbsp;point.</span></li>
-      <li><b>Anatomy</b><span>One page order for 18 pages: understand, trust, see it working, believe,&nbsp;act.</span></li>
-      <li><b>Decisions</b><span>A log of 14 decisions, each with the option left&nbsp;out.</span></li>
-      <li><b>Audit</b><span>4 mobile audit rounds and an audit of the live site against&nbsp;Figma.</span></li>
-    </ol></section>
-    <section class="cr-caso-largo"><h3>Outcome</h3><div class="cr-caso-numeros"><div><b>18</b><span>pages live, in light and dark plus mobile</span></div><div><b>14</b><span>decisions logged with their why</span></div><div><b>1</b><span>main action on every page: the 7-day free trial</span></div></div></section>
-    <section class="cr-caso-largo"><h3>Tools</h3><ul class="cr-ferramentas">{{ferr:Figma}}{{ferr:Claude Code}}</ul></section>
   </div>
 </article>
 

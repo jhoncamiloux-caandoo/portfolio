@@ -601,6 +601,7 @@ body, .campanha-black-2026 { font-family: var(--font-body); }
 .cr-filtros button[aria-pressed="true"] { color: var(--cr-escuro); background: var(--cr-lima); border-color: var(--cr-lima); }
 .cr-filtros button span { font-size: .75rem; opacity: .7; }
 .cr-indice { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem; margin-top: .4rem; }
+@media (min-width: 1024px) { .cr-indice { grid-template-columns: repeat(3, 1fr); } }
 .cr-indice a { display: flex; gap: .7rem; align-items: baseline; padding: .8rem 1rem; border-radius: .9rem; text-decoration: none; color: var(--color-ink); font-size: .9375rem; background: rgb(255 255 255 / .03); border: 1px solid rgb(255 255 255 / .07); transition: border-color .2s; }
 .cr-indice a:hover { border-color: rgb(180 186 250 / .4); }
 .cr-indice a span { font-size: .75rem; color: var(--cr-lavanda); font-weight: 700; }

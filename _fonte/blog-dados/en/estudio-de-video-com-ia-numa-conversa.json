@@ -1,0 +1,123 @@
+{
+ "title": "A video studio inside a conversation: how I make videos with AI",
+ "description": "How I built a way to make ads, reels and YouTube videos at Clint with Claude: a guided brief, approval in parts, motion with real product pieces and an editor for the fine-tuning.",
+ "updateNote": "",
+ "summary": [
+  "AI does the heavy lifting of video (script, voices, motion, mixing) and people approve every step.",
+  "Approving in parts, with audio before image, avoids rendering what is still going to change.",
+  "An editor with a timeline handles the fine-tuning that is hard to describe in a message.",
+  "Every fix becomes a written rule, so the same mistake does not come back in the next video."
+ ],
+ "blocks": [
+  {
+   "type": "p",
+   "text": "At Clint, videos started to have many layers: characters with their own voices, a sound effect on every action, captions, product screens in motion and pauses to cut. Making all of that by asking for changes in a message was slow. Asking by text to lower the sound at second 12 is imprecise, and every small change went back to the chat."
+  },
+  {
+   "type": "p",
+   "text": "So I built a way to make the videos by talking to Claude: ads, reels, stories, YouTube videos and shorts. One simple rule guided everything."
+  },
+  {
+   "type": "quote",
+   "text": "AI does the heavy lifting. People decide."
+  },
+  {
+   "type": "h2",
+   "text": "Start with a guided brief"
+  },
+  {
+   "type": "p",
+   "text": "The New video screen organizes the request in four steps: input, template, format and review. It takes the files, the voice, the music and the caption style, and creates the project folder with a log of every decision. Anyone who does not know which template to use can ask for a suggestion."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/estudio-06-novo-2-modelos.jpg",
+   "width": 1600,
+   "height": 1066,
+   "alt": "New video screen at the template step, with cards for talking characters, motion and narration with Clint screens",
+   "caption": "Each template card shows a real clip made in that style."
+  },
+  {
+   "type": "h2",
+   "text": "Approve in parts, audio first"
+  },
+  {
+   "type": "p",
+   "text": "The video is approved scene by scene: what is said, what is shown, which Clint screen and which lettering. Audio comes before the image, so a bad line is redone on its own, without rendering the video again. The cost shows up before anything paid is generated."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Script: what is said",
+    "Storyboard: what is shown",
+    "Audio: the approved voices",
+    "Preview: frames and clips",
+    "Full video: every format"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Animate with real product pieces"
+  },
+  {
+   "type": "p",
+   "text": "Every Clint screen in the video comes from a library of pieces true to the app: the CRM card, the kanban, the chat and the WhatsApp phone. If the app changes, the change is made once in the library. Motion is made in React with Remotion, synced word by word, and the same project ships in 9:16, 4:5 and 16:9."
+  },
+  {
+   "type": "h2",
+   "text": "Adjust by hand in the editor"
+  },
+  {
+   "type": "p",
+   "text": "I designed Clint Editor for the fine-tuning. It is a timeline, like CapCut, that runs on the Mac and splits the video into tracks: scenes, cuts, captions, voices, effects and music. You see, listen, remove, adjust and press Render. Every render is a new version, and nothing is deleted."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/estudio-editor-live.jpg",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Clint Editor with a sound library, preview, inspector and a timeline with scenes, captions, voices and effects",
+   "caption": "Clint Editor: fine-tuning no longer depends on describing every change in text."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/estudio-04-galeria-49-legendas.jpg",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Gallery of 49 caption styles in Clint Editor",
+   "caption": "49 caption styles, previewed in the same engine as the final video."
+  },
+  {
+   "type": "h2",
+   "text": "Every fix becomes a rule"
+  },
+  {
+   "type": "p",
+   "text": "Fixes are written into the project rules, the skills and Claude's memory, so the same mistake does not come back. Some rules that were born this way:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Never two voices at the same time.",
+    "Zoom never cuts the product screen.",
+    "The problem scene shows nothing from Clint.",
+    "In ads, the price is always blurred.",
+    "Lucide icons, never emoji.",
+    "Audio is approved before video."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "What changed"
+  },
+  {
+   "type": "p",
+   "text": "The studio has produced 88 video projects, with 16 approved templates ready to repeat with another theme. Production got faster because nothing is rendered twice, more consistent because the screens come from one library, and more controlled because the fine-tuning is done by hand."
+  },
+  {
+   "type": "quote",
+   "text": "Using AI in production is not about taking people out of the process. It takes the repetitive work off them and keeps the creative direction where it always was."
+  }
+ ],
+ "slug": "estudio-de-video-com-ia-numa-conversa"
+}

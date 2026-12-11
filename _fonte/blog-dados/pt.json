@@ -1,5 +1,144 @@
 [
  {
+  "slug": "estudio-de-video-com-ia-numa-conversa",
+  "title": "Um estúdio de vídeo dentro de uma conversa: como produzo vídeos com IA",
+  "description": "Como montei com o Claude um jeito de produzir anúncios, reels e vídeos de YouTube na Clint: briefing guiado, aprovação por partes, motion com peças reais do produto e um editor para o ajuste fino.",
+  "seoTitle": "Estúdio de vídeo com IA: do briefing ao corte final",
+  "seoDescription": "Um processo de vídeo com IA em que a máquina faz o trabalho pesado e as pessoas decidem: briefing guiado, aprovação por partes, 16 modelos e um editor com linha do tempo.",
+  "date": "2026-12-10",
+  "updated": "2026-12-10",
+  "category": "ai",
+  "tags": [
+   "IA",
+   "Vídeo",
+   "Processo",
+   "Claude"
+  ],
+  "cover": "/blog/estudio-de-video-com-ia-numa-conversa.webp",
+  "mediumUrl": "",
+  "readMinutes": 5,
+  "updateNote": "",
+  "summary": [
+   "A IA faz o trabalho pesado do vídeo (roteiro, vozes, motion, mixagem) e as pessoas aprovam cada etapa.",
+   "Aprovar por partes, com o áudio antes da imagem, evita renderizar o que ainda vai mudar.",
+   "Um editor com linha do tempo resolve o ajuste fino que não dá para descrever bem por mensagem.",
+   "Cada correção vira regra escrita, então o mesmo erro não volta no vídeo seguinte."
+  ],
+  "sources": [],
+  "related": {},
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Na Clint, os vídeos passaram a ter muitas camadas: personagens com vozes próprias, um efeito sonoro em cada ação, legendas, telas do produto em movimento e pausas para cortar. Produzir tudo isso pedindo ajustes por mensagem era lento. Pedir para baixar o som do segundo 12 por texto é impreciso, e cada ajuste pequeno voltava para o chat."
+   },
+   {
+    "type": "p",
+    "text": "Então montei um jeito de produzir os vídeos conversando com o Claude: anúncios, reels, stories, vídeos de YouTube e shorts. A regra que guiou tudo foi simples."
+   },
+   {
+    "type": "quote",
+    "text": "A IA faz o trabalho pesado. As pessoas decidem."
+   },
+   {
+    "type": "h2",
+    "text": "Começar com um briefing guiado"
+   },
+   {
+    "type": "p",
+    "text": "A tela Novo vídeo organiza o pedido em quatro passos: entrada, modelo, formato e revisão. Ela recebe os arquivos, a voz, a trilha e o estilo de legenda, e cria a pasta do projeto com um diário de cada decisão. Quem não sabe qual modelo usar pode pedir uma sugestão."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/estudio-06-novo-2-modelos.jpg",
+    "width": 1600,
+    "height": 1066,
+    "alt": "Tela Novo vídeo na etapa de modelo, com cartões de bonecos falantes, motion e narração com telas da Clint",
+    "caption": "Cada cartão de modelo mostra um trecho real feito naquele estilo."
+   },
+   {
+    "type": "h2",
+    "text": "Aprovar por partes, com o áudio primeiro"
+   },
+   {
+    "type": "p",
+    "text": "O vídeo é aprovado cena por cena: o que se fala, o que aparece, qual tela da Clint e qual lettering. O áudio vem antes da imagem, então uma frase ruim é refeita sozinha, sem renderizar o vídeo de novo. O custo aparece antes de gerar qualquer coisa paga."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Roteiro: o que se fala",
+     "Storyboard: o que aparece",
+     "Áudio: as vozes aprovadas",
+     "Prévia: quadros e trechos",
+     "Vídeo inteiro: todos os formatos"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Animar com peças reais do produto"
+   },
+   {
+    "type": "p",
+    "text": "Toda tela da Clint no vídeo vem de uma biblioteca de peças fiéis ao app: o card do CRM, o kanban, o chat e o celular do WhatsApp. Se o app muda, a mudança é feita uma vez na biblioteca. O motion é feito em React com Remotion, sincronizado palavra por palavra, e o mesmo projeto sai em 9:16, 4:5 e 16:9."
+   },
+   {
+    "type": "h2",
+    "text": "Ajustar com as próprias mãos no editor"
+   },
+   {
+    "type": "p",
+    "text": "Desenhei o Clint Editor para o ajuste fino. É uma linha do tempo, parecida com a do CapCut, que roda no Mac e separa o vídeo em faixas: cenas, cortes, legendas, vozes, efeitos e trilha. Você vê, ouve, tira, ajusta e aperta Render. Cada render vira uma versão nova, e nada é apagado."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/estudio-editor-live.jpg",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Clint Editor com biblioteca de sons, prévia, inspetor e linha do tempo com cenas, legendas, vozes e efeitos",
+    "caption": "O Clint Editor: o ajuste fino deixa de depender de descrever cada mudança por texto."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/estudio-04-galeria-49-legendas.jpg",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Galeria com 49 estilos de legenda no Clint Editor",
+    "caption": "49 estilos de legenda, com prévia no mesmo motor do vídeo final."
+   },
+   {
+    "type": "h2",
+    "text": "Cada correção vira regra"
+   },
+   {
+    "type": "p",
+    "text": "As correções ficam escritas nas regras do projeto, nas skills e na memória do Claude, então o mesmo erro não volta. Algumas regras que nasceram assim:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Nunca duas vozes ao mesmo tempo.",
+     "O zoom nunca corta a tela do produto.",
+     "A cena do problema não mostra nada da Clint.",
+     "Nos anúncios, o preço sempre aparece borrado.",
+     "Ícones Lucide, nunca emoji.",
+     "O áudio é aprovado antes do vídeo."
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "O que mudou"
+   },
+   {
+    "type": "p",
+    "text": "O estúdio já produziu 88 projetos de vídeo, com 16 modelos aprovados e prontos para repetir com outro tema. A produção ficou mais rápida porque nada é renderizado duas vezes, mais consistente porque as telas vêm de uma biblioteca só, e mais controlada porque o ajuste fino é feito à mão."
+   },
+   {
+    "type": "quote",
+    "text": "Usar IA na produção não é tirar as pessoas do processo. É tirar delas o trabalho repetitivo e deixar a direção criativa onde ela sempre esteve."
+   }
+  ]
+ },
+ {
   "slug": "como-o-ux-traz-retorno-para-o-negocio",
   "title": "Como o UX traz retorno para o negócio e como demonstrar isso",
   "description": "UX não é custo, é estratégia de crescimento. As métricas de negócio que o UX move (conversão, retenção e CAC), como medir cada uma e como apresentar o resultado para gestores.",

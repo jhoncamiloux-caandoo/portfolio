@@ -311,7 +311,6 @@ PAGINAS = {
     'lancamento': ('case-lancamento.html', {'en': 'case-launch.html', 'pt': 'case-lancamento.html', 'es': 'case-lanzamiento.html'}),
     'criativos': ('case-criativos.html', {'en': 'case-creatives.html', 'pt': 'case-criativos.html', 'es': 'case-creativos.html'}),
     'ferramentas': ('case-ferramentas.html', {'en': 'case-tools.html', 'pt': 'case-ferramentas.html', 'es': 'case-herramientas.html'}),
-    'estudio': ('case-estudio.html', {'en': 'case-studio.html', 'pt': 'case-estudio.html', 'es': 'case-estudio-es.html'}),
 }
 
 
@@ -348,7 +347,7 @@ def preparar(fonte, capas):
     fonte = re.sub(r'<!--heroi-->(.*?)<!--/heroi-->', camada_clara, fonte, flags=re.S)
     fonte = re.sub(r'<!--cid:(\w+)-->(.*?)<!--/cid-->', com_escopo, fonte, flags=re.S)
     sobra = [x for x in re.findall(r'\{\{[^}]*\}\}|<!--/?(?:cid|heroi)', fonte)
-             if x not in ('{{idiomas}}', '{{alternates}}') and not x.startswith('{{link:')]
+             if x not in ('{{idiomas}}', '{{alternates}}') and not x.startswith(('{{link:', '{{blog:'))]
     if sobra:
         raise SystemExit(f'marcadores sobrando: {sobra[:5]}')
     return fonte
@@ -422,6 +421,7 @@ def versao(fonte, idioma, pagina):
     import traducoes as T
     arquivos = PAGINAS[pagina][1]
     html = fonte.replace('{{idiomas}}', seletor(idioma, pagina))
+    html = re.sub(r'\{\{blog:([\w-]+)\}\}', lambda m: {'en': 'blog/', 'pt': 'blog/pt/', 'es': 'blog/es/'}[idioma] + m.group(1), html)
     html = re.sub(r'\{\{link:(\w+)\}\}', lambda m: ({'en': 'blog/', 'pt': 'blog/pt/', 'es': 'blog/es/'}[idioma] if m.group(1) == 'blog' else PAGINAS[m.group(1)][1][idioma]), html)
     html = html.replace('{{alternates}}', ''.join(
         f'<link rel="alternate" hreflang="{IDIOMAS[k]["lang"]}" href="{arquivos[k]}">' for k in IDIOMAS)
@@ -457,7 +457,23 @@ def versao(fonte, idioma, pagina):
     return html
 
 
+# O case do estúdio de vídeo virou artigo do blog (12/2026). Os endereços antigos levam ao artigo.
+ESTUDIO_BLOG = 'estudio-de-video-com-ia-numa-conversa'
+ESTUDIO_ANTIGO = {'en': ('case-studio.html', 'blog/'), 'pt': ('case-estudio.html', 'blog/pt/'), 'es': ('case-estudio-es.html', 'blog/es/')}
+
+
+def redirecionar_estudio():
+    for idioma, (arquivo, pasta) in ESTUDIO_ANTIGO.items():
+        alvo = pasta + ESTUDIO_BLOG
+        (RAIZ / arquivo).write_text(
+            f'<!doctype html><html lang="{IDIOMAS[idioma]["lang"]}"><head><meta charset="utf-8">'
+            f'<title>AI video studio · Camilo Rios</title><meta name="robots" content="noindex">'
+            f'<link rel="canonical" href="{alvo}"><meta http-equiv="refresh" content="0; url={alvo}"></head>'
+            f'<body><p><a href="{alvo}">{alvo}</a></p></body></html>\n', encoding='utf-8')
+
+
 if __name__ == '__main__':
+    redirecionar_estudio()
     montar_css()
     montar_pagina()
     import blog

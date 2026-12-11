@@ -524,6 +524,8 @@ def sitemap(posts):
     for limpo in paginas:
         urls.append((SITE + limpo, hoje, '1.0' if limpo in ('', 'pt', 'es') else '0.8'))
     for arq in sorted(RAIZ.glob('case-*.html')):
+        if 'name="robots" content="noindex"' in arq.read_text(encoding='utf-8')[:600]:
+            continue
         urls.append((SITE + arq.stem, hoje, '0.8'))
     for L in IDIOMAS:
         urls.append((url_indice(L), hoje, '0.8'))

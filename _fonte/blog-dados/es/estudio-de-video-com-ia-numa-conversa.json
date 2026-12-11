@@ -1,0 +1,123 @@
+{
+ "title": "Un estudio de video dentro de una conversación: cómo hago videos con IA",
+ "description": "Cómo armé con Claude una forma de producir anuncios, reels y videos de YouTube en Clint: brief guiado, aprobación por partes, motion con piezas reales del producto y un editor para el ajuste fino.",
+ "updateNote": "",
+ "summary": [
+  "La IA hace el trabajo pesado del video (guion, voces, motion, mezcla) y las personas aprueban cada etapa.",
+  "Aprobar por partes, con el audio antes de la imagen, evita renderizar lo que todavía va a cambiar.",
+  "Un editor con línea de tiempo resuelve el ajuste fino que no se describe bien en un mensaje.",
+  "Cada corrección se vuelve una regla escrita, así el mismo error no vuelve en el video siguiente."
+ ],
+ "blocks": [
+  {
+   "type": "p",
+   "text": "En Clint, los videos empezaron a tener muchas capas: personajes con voces propias, un efecto de sonido en cada acción, subtítulos, pantallas del producto en movimiento y pausas para cortar. Producir todo eso pidiendo ajustes por mensaje era lento. Pedir por texto que baje el sonido del segundo 12 es impreciso, y cada ajuste pequeño volvía al chat."
+  },
+  {
+   "type": "p",
+   "text": "Entonces armé una forma de producir los videos conversando con Claude: anuncios, reels, stories, videos de YouTube y shorts. Una regla simple guió todo."
+  },
+  {
+   "type": "quote",
+   "text": "La IA hace el trabajo pesado. Las personas deciden."
+  },
+  {
+   "type": "h2",
+   "text": "Empezar con un brief guiado"
+  },
+  {
+   "type": "p",
+   "text": "La pantalla Nuevo video organiza el pedido en cuatro pasos: entrada, modelo, formato y revisión. Recibe los archivos, la voz, la música y el estilo de subtítulo, y crea la carpeta del proyecto con un diario de cada decisión. Quien no sabe qué modelo usar puede pedir una sugerencia."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/estudio-06-novo-2-modelos.jpg",
+   "width": 1600,
+   "height": 1066,
+   "alt": "Pantalla Nuevo video en la etapa de modelo, con tarjetas de muñecos que hablan, motion y narración con pantallas de Clint",
+   "caption": "Cada tarjeta de modelo muestra un fragmento real hecho en ese estilo."
+  },
+  {
+   "type": "h2",
+   "text": "Aprobar por partes, con el audio primero"
+  },
+  {
+   "type": "p",
+   "text": "El video se aprueba escena por escena: lo que se dice, lo que aparece, qué pantalla de Clint y qué lettering. El audio viene antes de la imagen, así una frase mala se rehace sola, sin renderizar el video de nuevo. El costo aparece antes de generar cualquier cosa paga."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Guion: lo que se dice",
+    "Storyboard: lo que aparece",
+    "Audio: las voces aprobadas",
+    "Vista previa: cuadros y fragmentos",
+    "Video completo: todos los formatos"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Animar con piezas reales del producto"
+  },
+  {
+   "type": "p",
+   "text": "Cada pantalla de Clint en el video viene de una biblioteca de piezas fieles a la app: la tarjeta del CRM, el kanban, el chat y el celular de WhatsApp. Si la app cambia, el cambio se hace una vez en la biblioteca. El motion se hace en React con Remotion, sincronizado palabra por palabra, y el mismo proyecto sale en 9:16, 4:5 y 16:9."
+  },
+  {
+   "type": "h2",
+   "text": "Ajustar con las propias manos en el editor"
+  },
+  {
+   "type": "p",
+   "text": "Diseñé Clint Editor para el ajuste fino. Es una línea de tiempo, parecida a la de CapCut, que corre en la Mac y separa el video en pistas: escenas, cortes, subtítulos, voces, efectos y música. Ves, escuchas, quitas, ajustas y aprietas Render. Cada render es una versión nueva, y nada se borra."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/estudio-editor-live.jpg",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Clint Editor con biblioteca de sonidos, vista previa, inspector y línea de tiempo con escenas, subtítulos, voces y efectos",
+   "caption": "Clint Editor: el ajuste fino deja de depender de describir cada cambio por texto."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/estudio-04-galeria-49-legendas.jpg",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Galería con 49 estilos de subtítulo en Clint Editor",
+   "caption": "49 estilos de subtítulo, con vista previa en el mismo motor del video final."
+  },
+  {
+   "type": "h2",
+   "text": "Cada corrección se vuelve regla"
+  },
+  {
+   "type": "p",
+   "text": "Las correcciones quedan escritas en las reglas del proyecto, en las skills y en la memoria de Claude, así el mismo error no vuelve. Algunas reglas que nacieron así:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Nunca dos voces al mismo tiempo.",
+    "El zoom nunca corta la pantalla del producto.",
+    "La escena del problema no muestra nada de Clint.",
+    "En los anuncios, el precio siempre aparece borroso.",
+    "Íconos Lucide, nunca emoji.",
+    "El audio se aprueba antes del video."
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Qué cambió"
+  },
+  {
+   "type": "p",
+   "text": "El estudio ya produjo 88 proyectos de video, con 16 modelos aprobados y listos para repetir con otro tema. La producción se volvió más rápida porque nada se renderiza dos veces, más consistente porque las pantallas vienen de una sola biblioteca, y más controlada porque el ajuste fino se hace a mano."
+  },
+  {
+   "type": "quote",
+   "text": "Usar IA en la producción no es sacar a las personas del proceso. Es quitarles el trabajo repetitivo y dejar la dirección creativa donde siempre estuvo."
+  }
+ ],
+ "slug": "estudio-de-video-com-ia-numa-conversa"
+}

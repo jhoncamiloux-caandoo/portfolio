@@ -2386,3 +2386,18 @@ for en, pt, es in [
  ("I design SaaS products, design systems and pages that convert, guided by&nbsp;data.", "Desenho produtos SaaS, design systems e páginas que convertem, guiado por&nbsp;dados.", "Diseño productos SaaS, design systems y páginas que convierten, guiado por&nbsp;datos."),
 ]:
     PT[en] = pt; ES[en] = es
+
+# ------------------------------------------------------------------ rodada 21: resultados de produto e cases em nova ordem
+for en, pt, es in [
+ ("+22% online sales and −30% post-sale problems in 3 months, with an itinerary that rearranges itself and the SaaS behind&nbsp;it", "+22% em vendas online e −30% de problemas no pós-venda em 3 meses, com um roteiro que se reorganiza sozinho e o SaaS por&nbsp;trás", "+22% en ventas online y −30% de problemas en la posventa en 3 meses, con un itinerario que se reorganiza solo y el SaaS detrás"),
+ ("AI Product", "Produto com IA", "Producto con IA"),
+ ("And −30% post-sale problems. −46% task time on the availability map, tested with 8&nbsp;agents", "E −30% de problemas no pós-venda. −46% no tempo da tarefa no mapa de disponibilidade, testado com 8&nbsp;agentes", "Y −30% de problemas en la posventa. −46% en el tiempo de la tarea en el mapa de disponibilidad, probado con 8&nbsp;agentes"),
+ ("Binamik · Product design · AI e-commerce", "Binamik · Product design · E-commerce com IA", "Binamik · Product design · E-commerce con IA"),
+ ("Binamik · Xpert", "Binamik · Xpert", "Binamik · Xpert"),
+ ("The AI that keeps travelers from missing the&nbsp;tour", "A IA que evita que o turista perca o&nbsp;passeio", "La IA que evita que el turista pierda el&nbsp;paseo"),
+ ("The AI that keeps travelers from missing the tour", "A IA que evita que o turista perca o passeio", "La IA que evita que el turista pierda el paseo"),
+ ("in the 3 months after&nbsp;launch", "nos 3 meses depois do&nbsp;lançamento", "en los 3 meses después del&nbsp;lanzamiento"),
+ ("Online sales", "Vendas online", "Ventas online"),
+ ("Read the AI video studio article", "Ler o artigo do estúdio de vídeo com IA", "Leer el artículo del estudio de video con IA"),
+]:
+    PT[en] = pt; ES[en] = es
