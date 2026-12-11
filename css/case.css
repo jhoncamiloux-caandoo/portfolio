@@ -994,6 +994,10 @@ a.cx-cartao:hover { transform: translateY(-3px); }
   .cx-historia.visivel ol::after { transform: scaleY(1); }
   .cx-historia li { padding: .2rem 0 0 3.6rem; }
 }
+/* a linha passa por trás das bolinhas: sem isto o ::after era pintado por cima dos números */
+.cx-historia ol::before, .cx-historia ol::after { z-index: 0; }
+.cx-historia li { z-index: 1; }
+.cx-historia-num { z-index: 1; }
 @media (prefers-reduced-motion: reduce) { .cx-historia li { opacity: 1; transform: none; transition: none; } .cx-historia ol::after { transform: none; transition: none; } }
 
 /* ------------------------------------------------------------ cases Binamik e site da Clint */
@@ -1096,3 +1100,39 @@ a.cx-cartao:hover { transform: translateY(-3px); }
 
 /* Anel de foco visível em todo link e botão dos cases (teclado) */
 :where(a, button, summary, [tabindex="0"]):focus-visible { outline: 2px solid var(--cx-roxo); outline-offset: 3px; border-radius: 6px; }
+
+/* ------------------------------------------------------------ case WhatsApp Next */
+.wn-jornada { display: grid; gap: .45rem; margin: 0; padding: 0; list-style: none; counter-reset: wn; }
+.wn-jornada li { counter-increment: wn; display: grid; grid-template-columns: 1.9rem 1fr; column-gap: .7rem; align-items: center; padding: .6rem .8rem; border-radius: .9rem; background: #fff; box-shadow: inset 0 0 0 1px var(--cx-linha); font-size: .84rem; line-height: 1.35; color: var(--cx-suave); }
+.wn-jornada li::before { content: counter(wn); grid-row: span 2; width: 1.9rem; height: 1.9rem; border-radius: 50%; display: grid; place-items: center; font: 700 .75rem/1 var(--font-display); background: var(--cx-lavanda); color: var(--cx-roxo); }
+.wn-jornada li b { color: var(--cx-tinta); font-size: .9rem; }
+.wn-jornada li:last-child { background: var(--cx-lima); color: var(--cx-tinta); }
+.wn-jornada li:last-child::before { background: var(--cx-tinta); color: var(--cx-lima); }
+.wn-marca { display: grid; gap: 1.2rem; justify-items: center; background: radial-gradient(ellipse at 50% 0%, #1f3b2a, #0c1410 70%); box-shadow: none; }
+.wn-marca > img { width: min(16rem, 70%); height: auto; }
+.wn-cels { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; width: 100%; max-width: 26rem; margin: 0 auto; padding-bottom: 1.5rem; }
+.wn-cels--um { grid-template-columns: minmax(0, 15rem); justify-content: center; max-width: none; padding-bottom: clamp(1rem, 2.5vw, 1.6rem); }
+.wn-cels--um .cs-cel:nth-child(2) { transform: none; }
+.wn-ads { display: grid; grid-template-columns: repeat(3, 1fr); gap: .6rem; align-items: start; }
+.wn-ads img { display: block; width: 100%; height: auto; border-radius: .8rem; box-shadow: 0 14px 30px -18px rgb(20 19 26 / .5); }
+@media (max-width: 760px) { .wn-ads { grid-template-columns: 1fr 1fr; } }
+
+/* ------------------------------------------------------------ site da Clint: números do GA4 */
+.cs-dados { display: grid; gap: 1.4rem; }
+.cs-dados-topo { display: grid; gap: .6rem; max-width: 46rem; }
+.cs-dados-topo h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.08; }
+.cs-dados-topo h2 span { color: var(--cx-roxo); }
+.cs-barras { margin: 0; padding: clamp(1rem, 2.5vw, 1.6rem); border-radius: 1.4rem; background: linear-gradient(160deg, #eef0ff, #f8f8fd); box-shadow: inset 0 0 0 1px var(--cx-linha); display: grid; gap: 1rem; }
+.cs-barras figcaption { display: grid; gap: .25rem; }
+.cs-barras figcaption b { font-family: var(--font-display); font-size: 1.1rem; color: var(--cx-tinta); }
+.cs-barras figcaption span { font-size: .9rem; color: var(--cx-suave); }
+.cs-barras ol { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(.6rem, 2vw, 1.4rem); align-items: end; height: 14rem; margin: 0; padding: 0; list-style: none; }
+.cs-barras li { display: flex; flex-direction: column; justify-content: flex-end; gap: .35rem; height: 100%; text-align: center; }
+.cs-barras li b { font: 700 .9rem/1 var(--font-display); color: var(--cx-tinta); font-variant-numeric: tabular-nums; }
+.cs-barras li i { height: calc(var(--v) * .105rem); min-height: .4rem; border-radius: .6rem .6rem .2rem .2rem; background: #c9ccf8; }
+.cs-barras li span { font-size: .8rem; font-weight: 600; color: var(--cx-suave); }
+.cs-barras-atual i { background: linear-gradient(to top, var(--cx-roxo), #8f6bff) !important; }
+.cs-barras-atual b { color: var(--cx-roxo) !important; }
+.cs-dados-nota { margin: 0; padding: .9rem 1rem; border-radius: 1rem; background: #fff; box-shadow: inset 0 0 0 1px var(--cx-linha); font-size: .88rem; line-height: 1.55; color: var(--cx-suave); }
+.cs-dados-nota b { display: block; margin-bottom: .2rem; color: var(--cx-tinta); }
+@media (max-width: 900px) { .cs-dados .cx-numeros { grid-template-columns: 1fr 1fr; } }

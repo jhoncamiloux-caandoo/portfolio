@@ -305,6 +305,7 @@ PAGINAS = {
     'home': ('pagina.html', {'en': 'index.html', 'pt': 'pt.html', 'es': 'es.html'}),
     'work': ('trabalhos.html', {'en': 'work.html', 'pt': 'trabalhos.html', 'es': 'proyectos.html'}),
     'binamik': ('case-binamik.html', {'en': 'case-binamik.html', 'pt': 'case-binamik-pt.html', 'es': 'case-binamik-es.html'}),
+    'whatsapp': ('case-whatsapp-next.html', {'en': 'case-whatsapp-next.html', 'pt': 'case-whatsapp-next-pt.html', 'es': 'case-whatsapp-next-es.html'}),
     'site': ('case-site.html', {'en': 'case-website.html', 'pt': 'case-site.html', 'es': 'case-sitio-web.html'}),
     'xpert': ('case-xpert.html', {'en': 'case-xpert.html', 'pt': 'case-xpert-pt.html', 'es': 'case-xpert-es.html'}),
     'scale': ('case-scale.html', {'en': 'case-scale.html', 'pt': 'case-scale-pt.html', 'es': 'case-scale-es.html'}),
