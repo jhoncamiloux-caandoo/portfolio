@@ -1313,3 +1313,11 @@ a.cx-cartao:hover { transform: translateY(-3px); }
 
 /* Auditoria 12/2026: itens da grade do main encolhem até a largura da tela (o case do site passava 2 px no celular) */
 main#conteudo > * { min-width: 0; }
+
+/* WhatsApp Next: fase 1 com dois números e comparação de leads em três barras (12/2026) */
+.cl-etapas .wn-res--2 { grid-template-columns: repeat(2, 1fr); }
+.cs-barras--3 ol { grid-template-columns: repeat(3, minmax(0, 9rem)); justify-content: center; gap: clamp(1rem, 5vw, 3.5rem); }
+@media (max-width: 640px) { .cl-etapas .wn-res--2 { grid-template-columns: 1fr; } }
+@media (min-width: 901px) { .cs-dados .cx-numeros { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 901px) { .wn-fases-grade--3 { grid-template-columns: repeat(3, 1fr); } }
+.wn-fase--blog h3 { color: #f4fbf6; }

@@ -1,0 +1,139 @@
+{
+ "title": "One idea everywhere: how we launched Clint's AI agents",
+ "description": "How one line, “You think, Clint does”, became a photo shoot, 7 short videos, a landing page, a folder and the Hotmart FIRE stand, and what the test ad showed.",
+ "updateNote": "",
+ "summary": [
+  "AI agents are hard to explain. The launch solved it with a single scene: a person asks, the AI does.",
+  "The same scene went to 6 touchpoints: photos, 7 short videos, a landing page, a folder, the stand and the merch.",
+  "The brand colours went into the photo itself, in the clothes and the objects, not only in the layout.",
+  "The AI agents test ad (VD529) brought 31 bookings at R$ 85 each, the lowest cost among the big creatives of November 2026."
+ ],
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Launching AI agents has a starting problem: the product does a lot. At Clint, the agents sell on WhatsApp, build funnels, answer questions and book meetings, inside a CRM with automations and campaigns. The launch had to land in seconds, wherever people met the brand, and be ready on a short deadline."
+  },
+  {
+   "type": "p",
+   "text": "I did the visual direction and design of the launch, from the concept to the event. The decision that guided everything else was not to explain the product piece by piece, but to repeat one scene."
+  },
+  {
+   "type": "h2",
+   "text": "Start with one line"
+  },
+  {
+   "type": "p",
+   "text": "It all started from the tagline “You think, Clint does”. The idea behind it is that you don't set up the CRM, you talk to it. If that is the line, the image has to be the same: a person asks, the AI answers."
+  },
+  {
+   "type": "quote",
+   "text": "Forget setting it up. Start asking."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "A person asks, the AI does: the same conversation in every piece",
+    "Chat bubbles as the visual signature",
+    "The AI seal instead of a generic robot"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Put the brand inside the photo"
+  },
+  {
+   "type": "p",
+   "text": "In the shoot, Clint's colours went into the scene: a lilac knit, a purple phone, a purple cup and natural light. That way the brand doesn't depend on a layout over the image. It is already in the photo, so every crop is recognisable even without the logo."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-feed.jpg",
+   "width": 1000,
+   "height": 1250,
+   "alt": "Launch feed post: a person in lilac holding a purple phone, with chat bubbles over the photo",
+   "caption": "Real people, the brand palette in the clothes and glass bubbles over the photo."
+  },
+  {
+   "type": "h2",
+   "text": "One structure for every video"
+  },
+  {
+   "type": "p",
+   "text": "The 7 short videos follow the same five beats: the person, the request typed in the AI bar, the seal thinking, the CRM's real answer and the tagline. Only the request changes: a ranking of salespeople, a funnel for an online course, a two-month comparison, a chart of loss reasons. With a fixed structure, people could recognise the campaign before reading anything, in the feed (4:5) and in stories (9:16)."
+  },
+  {
+   "type": "video",
+   "items": [
+    {
+     "src": "/cases/clint/videos/cria-um-funil.mp4",
+     "poster": "/cases/clint/videos/cria-um-funil.jpg",
+     "label": "Video: create a sales funnel for an online course"
+    }
+   ],
+   "caption": "One of the 7 videos. The request: “Create a sales funnel for an online course”."
+  },
+  {
+   "type": "h2",
+   "text": "The landing page continues the conversation"
+  },
+  {
+   "type": "p",
+   "text": "The landing page opens with the same model and the same bubbles, and promises an agent selling on WhatsApp in 5 minutes. Three steps (tell, define, publish), one agent for each role (SDR, seller, support, receptionist and scheduler) and a button that opens a WhatsApp conversation. It was built on Clint's design system, the same as the other pages."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-lp.jpg",
+   "width": 1440,
+   "height": 900,
+   "alt": "Clint's AI agents landing page, promising to sell on WhatsApp in 5 minutes",
+   "caption": "The landing page uses the same person and the same bubbles as the ads."
+  },
+  {
+   "type": "h2",
+   "text": "Off the screen, at Hotmart FIRE"
+  },
+  {
+   "type": "p",
+   "text": "At the event the campaign became objects: a 44 × 26 cm three-fold folder with spot varnish, lanyards, kits and the team jackets with “Focus on the mission · We are Clint”. The folder explains the AI with the same chat bubbles as the ads, and the talk on the Business Stage took the jacket on stage."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-folder-mockup.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "Three-fold launch folder with chat bubbles and the campaign tagline",
+   "caption": "The stand folder speaks the same language as the ads."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-palestra-palco.jpg",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Clint's talk on AI agents on the Business Stage at Hotmart FIRE",
+   "caption": "The talk on the Business Stage, with the campaign jacket."
+  },
+  {
+   "type": "h2",
+   "text": "What the paid test showed"
+  },
+  {
+   "type": "p",
+   "text": "The AI agents test ad (VD529) brought 31 bookings at R$ 85 each. It was the lowest cost per booking among the big creatives of November 2026. It is a test, not the whole campaign, so I read this number as a sign that the scene works in paid media, not as the final result of the launch."
+  },
+  {
+   "type": "h2",
+   "text": "What I'd take to the next launch"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Write the line before designing any piece. The line decides the image.",
+    "Put the brand inside the scene, not only on top of it.",
+    "Fix the video structure and change only the request.",
+    "Build everything on the design system, so the landing page ships on the same deadline as the pieces.",
+    "Measure the launch by bookings and cost from the first ad."
+   ]
+  }
+ ],
+ "slug": "lancamento-agentes-de-ia-uma-ideia-em-todo-lugar"
+}

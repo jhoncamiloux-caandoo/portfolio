@@ -48,7 +48,7 @@ function aoMudarModal(fn) {
 })();
 
 /* ---------------------------------------------------------------- formações (acordeão em vídeo) */
-// Desktop: abre ao passar o mouse e avança sozinho a cada 2 s enquanto a seção está na tela.
+// Desktop: abre ao passar o mouse e avança sozinho a cada 6 s enquanto a seção está na tela (tempo de ler o resumo do case).
 // Celular: toque abre/fecha cada uma.
 (function formacoes() {
   const lista = document.querySelector('[data-ins-formacoes]');
@@ -70,7 +70,7 @@ function aoMudarModal(fn) {
   const proxima = () => { const i = itens.findIndex((x) => x.hasAttribute('data-ativa')); abrir(itens[(i + 1) % itens.length]); };
   const agendar = () => {
     clearInterval(relogio); relogio = undefined;
-    if (!escolhidaPeloUsuario && secaoNaTela && !mouseDentro && !reduzMovimento.matches && !celular.matches && !document.hidden) relogio = setInterval(proxima, 2000);
+    if (!escolhidaPeloUsuario && secaoNaTela && !mouseDentro && !reduzMovimento.matches && !celular.matches && !document.hidden) relogio = setInterval(proxima, 6000);
   };
   const escolher = (item) => { escolhidaPeloUsuario = true; agendar(); abrir(item); };
 

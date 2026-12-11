@@ -1,5 +1,307 @@
 [
  {
+  "slug": "ferramentas-que-respondem-antes-de-pedir",
+  "title": "Ferramentas que respondem antes de pedir: o que 90 dias de dados mostraram",
+  "description": "Calculadoras e diagnósticos feitos com IA para responder dúvidas reais e alimentar a base com dados de quem usa. Cerca de 2.900 usuários orgânicos em 90 dias, e o que ainda falta medir.",
+  "seoTitle": "Calculadoras e diagnósticos interativos: 90 dias de dados reais",
+  "seoDescription": "Como desenhei ferramentas interativas que respondem primeiro e perguntam depois, o que o GA4 mostrou em 90 dias e por que a conversão ainda não está medida.",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "category": "growth",
+  "tags": [
+   "Growth",
+   "Ferramentas interativas",
+   "Lovable",
+   "Métricas"
+  ],
+  "cover": "/blog/ferramentas-que-respondem-antes-de-pedir.webp",
+  "mediumUrl": "",
+  "readMinutes": 6,
+  "updateNote": "",
+  "summary": [
+   "As ferramentas nasceram para consulta: responder uma dúvida real e alimentar a base com dados de quem usa, não para converter na hora.",
+   "Em 90 dias (12/set a 10/dez/2026) tiveram cerca de 2.900 usuários pelo orgânico, sem mídia paga, somando os domínios no GA4.",
+   "A Calculadora de custo da API Oficial foi a mais usada: 614 pessoas, 1.940 visualizações e cerca de 3 páginas por pessoa.",
+   "A conversão ainda não está medida: a tag do GA4 registra só a primeira tela. O próximo passo é medir início, resultado e lead em cada ferramenta."
+  ],
+  "sources": [],
+  "related": {},
+  "blocks": [
+   {
+    "type": "p",
+    "text": "A maioria dos formulários pede alguma coisa antes de entregar qualquer coisa. Na Clint quis inverter essa ordem: calculadoras e diagnósticos que respondem uma pergunta que o cliente já faz ao comercial, com os números do próprio visitante, e só depois pedem um contato."
+   },
+   {
+    "type": "p",
+    "text": "O objetivo não era converter na hora. Era servir de consulta para quem está decidindo e alimentar a base com dados de quem usa: o segmento, o tamanho do time, onde o processo trava."
+   },
+   {
+    "type": "quote",
+    "text": "Ser útil antes de pedir qualquer coisa."
+   },
+   {
+    "type": "h2",
+    "text": "Uma pergunta por ferramenta"
+   },
+   {
+    "type": "p",
+    "text": "Cada ferramenta nasce de uma dúvida que aparece nas conversas de venda. Se a resposta ajuda alguém a decidir, vale construir. Algumas das que estão no ar:"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Calculadora de custo da API Oficial do WhatsApp: quanto vou pagar com a cobrança por mensagem?",
+     "Guia de templates Utility: que mensagem posso mandar e em que categoria ela entra?",
+     "Calculadora IA vs SDR: quanto custa um agente de IA comparado a contratar alguém?",
+     "Score de eficiência para clínicas: onde a minha clínica trava na hora de converter pacientes?",
+     "Calculadora de matrículas perdidas: quantas matrículas o WhatsApp deixa escapar por mês?"
+    ]
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/ferramenta-calculadora.jpg",
+    "width": 1600,
+    "height": 1000,
+    "alt": "Calculadora de matrículas perdidas, com perguntas em faixas e o resultado em destaque",
+    "caption": "Uma pergunta por tela, faixas no lugar de números exatos e o resultado antes de qualquer cadastro."
+   },
+   {
+    "type": "h2",
+    "text": "Perguntar pouco, mostrar o número que importa"
+   },
+   {
+    "type": "p",
+    "text": "As regras de interface foram as mesmas em todas. Uma pergunta por tela, com o progresso sempre visível. Faixas como “até 50” no lugar de números exatos, com um campo exato para quem sabe. “De cada 10” no lugar de porcentagem. E nenhum cadastro até o resultado."
+   },
+   {
+    "type": "p",
+    "text": "O resultado vem primeiro e é chamado de estimativa, não de previsão. O cenário padrão é o conservador e o método fica publicado na página. Depois, o plano completo chega pelo WhatsApp, enviado pelo agente de IA da Clint, e as respostas entram no CRM como campos do lead."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/ferramenta-clinicas.jpg",
+    "width": 1440,
+    "height": 900,
+    "alt": "Score de eficiência para clínicas, com o quiz e o relatório",
+    "caption": "O score de clínicas: quiz, score e um relatório grátis."
+   },
+   {
+    "type": "h2",
+    "text": "Construir rápido, sobre o sistema"
+   },
+   {
+    "type": "p",
+    "text": "Construí as ferramentas com desenvolvimento assistido por IA no Lovable, no Claude Code e no Codex, sobre os mesmos tokens e componentes das landing pages da Clint, e liguei tudo ao CRM por webhooks. Cada uma tem um modo de teste, para nenhum lead ser enviado sem querer. Da ideia à página no ar levava dias."
+   },
+   {
+    "type": "h2",
+    "text": "O que 90 dias de dados mostraram"
+   },
+   {
+    "type": "p",
+    "text": "Levantei os números de 12 de setembro a 10 de dezembro de 2026 no GA4 e nas tags do ActiveCampaign. Somando os domínios, as ferramentas tiveram cerca de 2.900 usuários e 4.540 visualizações, todos pelo orgânico, sem mídia paga. A soma é por domínio, então quem usou duas ferramentas conta duas vezes."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Calculadora de custo da API Oficial: 614 usuários, 1.940 visualizações e 23 segundos de engajamento médio. É a mais usada, com cerca de 3 páginas por pessoa.",
+     "Guia de templates Utility: 329 usuários e 31 segundos, o maior tempo de leitura.",
+     "Score de clínicas, com três endereços somados: 736 usuários.",
+     "Score para infoprodutores: 428 usuários. Calculadora IA vs SDR: 418 usuários.",
+     "No site principal, cada quiz iniciado rendeu em média 4,6 passos, e 15 dos 20 raio-x concluídos saíram qualificados (75%)."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A calculadora da API Oficial fala do mesmo tema dos artigos que mais convertem no blog da Clint: custo e regras do WhatsApp. Não é coincidência que seja a mais usada."
+   },
+   {
+    "type": "h2",
+    "text": "O que ainda não dá para afirmar"
+   },
+   {
+    "type": "p",
+    "text": "Não dá para dizer quantos leads as ferramentas geraram. No GA4, a tag dispara na primeira tela e não acompanha o que a pessoa faz depois, por isso várias aparecem com 0 segundos. Isso quer dizer “não medido”, não “ninguém usou”: um quiz respondido não dura zero segundos. E os leads das ferramentas mais novas vão direto para o CRM da Clint, que não entra neste levantamento."
+   },
+   {
+    "type": "p",
+    "text": "Por isso este texto é um artigo, e não um case com resultado de conversão. O alcance está medido, o uso em parte, a conversão ainda não."
+   },
+   {
+    "type": "h2",
+    "text": "O próximo passo"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Disparar três eventos em todas as ferramentas (ferramenta_inicio, ferramenta_resultado e ferramenta_lead), com o nome da ferramenta como parâmetro, para ver o funil de cada uma.",
+     "Cruzar com o CRM quantos leads chegaram por ferramenta.",
+     "Juntar os três endereços do score de clínicas num só.",
+     "Colocar a calculadora da API Oficial dentro do artigo de custos do WhatsApp, o tema que mais converte."
+    ]
+   },
+   {
+    "type": "p",
+    "text": "A lição vale para qualquer ferramenta de growth: decidir o que vai ser medido antes de publicar. Ser útil primeiro funcionou para atrair gente. Medir desde o primeiro dia é o que transforma isso em resultado que dá para mostrar."
+   }
+  ]
+ },
+ {
+  "slug": "lancamento-agentes-de-ia-uma-ideia-em-todo-lugar",
+  "title": "Uma ideia em todo lugar: como lançamos os agentes de IA da Clint",
+  "description": "Como uma frase, “Você pensa, a Clint faz”, virou ensaio de fotos, 7 vídeos curtos, landing page, folder e o stand na Hotmart FIRE, e o que o anúncio de teste mostrou.",
+  "seoTitle": "Lançamento de agentes de IA: uma ideia em todos os pontos de contato",
+  "seoDescription": "A direção visual do lançamento dos agentes de IA da Clint: uma cena só em 6 pontos de contato. O anúncio de teste trouxe 31 agendamentos a R$ 85 cada.",
+  "date": "2026-12-11",
+  "updated": "2026-12-11",
+  "category": "growth",
+  "tags": [
+   "Estratégia criativa",
+   "Lançamento",
+   "IA",
+   "Direção visual"
+  ],
+  "cover": "/blog/lancamento-agentes-de-ia-uma-ideia-em-todo-lugar.webp",
+  "mediumUrl": "",
+  "readMinutes": 5,
+  "updateNote": "",
+  "summary": [
+   "Agentes de IA são difíceis de explicar. O lançamento resolveu isso com uma cena só: a pessoa pede, a IA faz.",
+   "A mesma cena foi para 6 pontos de contato: fotos, 7 vídeos curtos, landing page, folder, stand e brindes.",
+   "As cores da marca entraram na própria foto, no figurino e nos objetos, e não só no layout.",
+   "O anúncio de teste dos agentes (VD529) trouxe 31 agendamentos a R$ 85 cada, o menor custo entre os criativos grandes de novembro de 2026."
+  ],
+  "sources": [],
+  "related": {},
+  "blocks": [
+   {
+    "type": "p",
+    "text": "Lançar agentes de IA tem um problema de partida: o produto faz muita coisa. Na Clint, os agentes vendem no WhatsApp, montam funil, respondem dúvidas e agendam reuniões, dentro de um CRM com automações e campanhas. O lançamento precisava caber em segundos, em qualquer lugar onde alguém encontrasse a marca, e ficar pronto num prazo curto."
+   },
+   {
+    "type": "p",
+    "text": "Fiz a direção visual e o design do lançamento, do conceito ao evento. A decisão que guiou o resto foi não explicar o produto peça por peça, e sim repetir uma cena."
+   },
+   {
+    "type": "h2",
+    "text": "Começar por uma frase"
+   },
+   {
+    "type": "p",
+    "text": "Tudo partiu da assinatura “Você pensa, a Clint faz”. A ideia por trás dela é que você não configura o CRM, você conversa com ele. Se a frase é essa, a imagem também precisa ser: uma pessoa pede, a IA responde."
+   },
+   {
+    "type": "quote",
+    "text": "Esqueça de configurar. Comece a pedir."
+   },
+   {
+    "type": "ul",
+    "items": [
+     "A pessoa pede, a IA faz: a mesma conversa em toda peça",
+     "Balões de conversa como assinatura visual",
+     "O selo da IA no lugar de um robô genérico"
+    ]
+   },
+   {
+    "type": "h2",
+    "text": "Pôr a marca dentro da foto"
+   },
+   {
+    "type": "p",
+    "text": "No ensaio, as cores da Clint entraram na cena: tricô lilás, celular roxo, copo roxo e luz natural. Assim a marca não depende de um layout por cima da imagem. Ela já está na foto, o que deixa cada recorte reconhecível mesmo sem logo."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/lanc-feed.jpg",
+    "width": 1000,
+    "height": 1250,
+    "alt": "Post de feed do lançamento: pessoa com roupa lilás segurando um celular roxo, com balões de conversa sobre a foto",
+    "caption": "Pessoas reais, a paleta da marca no figurino e balões de vidro sobre a foto."
+   },
+   {
+    "type": "h2",
+    "text": "Uma estrutura para todos os vídeos"
+   },
+   {
+    "type": "p",
+    "text": "Os 7 vídeos curtos seguem as mesmas cinco batidas: a pessoa, o pedido digitado na barra da IA, o selo pensando, a resposta real do CRM e a assinatura. Só o pedido muda: um ranking de vendedores, um funil para um curso online, um comparativo de dois meses, um gráfico com os motivos de perda. Com a estrutura fixa, dava para reconhecer a campanha antes de ler qualquer coisa, no feed (4:5) e nos stories (9:16)."
+   },
+   {
+    "type": "video",
+    "items": [
+     {
+      "src": "/cases/clint/videos/cria-um-funil.mp4",
+      "poster": "/cases/clint/videos/cria-um-funil.jpg",
+      "label": "Vídeo: criar um funil de vendas para um curso online"
+     }
+    ],
+    "caption": "Um dos 7 vídeos. O pedido: “Crie um funil de vendas para um curso online”."
+   },
+   {
+    "type": "h2",
+    "text": "A landing page continua a conversa"
+   },
+   {
+    "type": "p",
+    "text": "A landing page abre com o mesmo modelo e os mesmos balões, e promete o agente vendendo no WhatsApp em 5 minutos. São três passos (contar, definir, publicar), um agente para cada função (SDR, vendedor, suporte, recepcionista e agendador) e um botão que abre uma conversa no WhatsApp. Foi construída com o design system da Clint, o mesmo das outras páginas."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/lanc-lp.jpg",
+    "width": 1440,
+    "height": 900,
+    "alt": "Landing page dos agentes de IA da Clint, com a promessa de vender no WhatsApp em 5 minutos",
+    "caption": "A landing page usa a mesma pessoa e os mesmos balões dos anúncios."
+   },
+   {
+    "type": "h2",
+    "text": "Fora da tela, na Hotmart FIRE"
+   },
+   {
+    "type": "p",
+    "text": "No evento, a campanha virou objeto: um folder de 44 × 26 cm em três dobras com verniz localizado, cordões, kits e as jaquetas do time com “Foco na missão · We are Clint”. O folder explica a IA com os mesmos balões de conversa dos anúncios, e a palestra no Palco Business levou a jaqueta para o palco."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/lanc-folder-mockup.jpg",
+    "width": 1800,
+    "height": 1200,
+    "alt": "Folder de três dobras do lançamento, com balões de conversa e a assinatura da campanha",
+    "caption": "O folder do stand fala a mesma língua dos anúncios."
+   },
+   {
+    "type": "figure",
+    "src": "/cases/clint/lanc-palestra-palco.jpg",
+    "width": 1600,
+    "height": 1068,
+    "alt": "Palestra da Clint sobre agentes de IA no Palco Business da Hotmart FIRE",
+    "caption": "A palestra no Palco Business, com a jaqueta da campanha."
+   },
+   {
+    "type": "h2",
+    "text": "O que o teste pago mostrou"
+   },
+   {
+    "type": "p",
+    "text": "O anúncio de teste dos agentes de IA (VD529) trouxe 31 agendamentos a R$ 85 cada. Foi o menor custo por agendamento entre os criativos grandes de novembro de 2026. É um teste, não a campanha inteira, então leio esse número como sinal de que a cena funciona em mídia paga, e não como o resultado final do lançamento."
+   },
+   {
+    "type": "h2",
+    "text": "O que eu levaria para o próximo lançamento"
+   },
+   {
+    "type": "ul",
+    "items": [
+     "Escrever a frase antes de desenhar qualquer peça. É ela que decide a imagem.",
+     "Colocar a marca dentro da cena, não só por cima dela.",
+     "Fixar a estrutura dos vídeos e variar só o pedido.",
+     "Montar tudo sobre o design system, para a landing page sair no mesmo prazo das peças.",
+     "Medir o lançamento por agendamento e custo desde o primeiro anúncio."
+    ]
+   }
+  ]
+ },
+ {
   "slug": "estudio-de-video-com-ia-numa-conversa",
   "title": "Um estúdio de vídeo dentro de uma conversa: como produzo vídeos com IA",
   "description": "Como montei com o Claude um jeito de produzir anúncios, reels e vídeos de YouTube na Clint: briefing guiado, aprovação por partes, motion com peças reais do produto e um editor para o ajuste fino.",

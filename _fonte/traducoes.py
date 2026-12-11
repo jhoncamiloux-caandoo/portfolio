@@ -5,7 +5,7 @@ montar.py lista no terminal os trechos que ficaram sem tradução, para conferir
 
 # Trechos que ficam iguais nos três idiomas de propósito (não aparecem no aviso de "sem tradução").
 IGUAIS = {
-    'Camilo Rios', 'camilo rios', 'jhon camilo rios', 'Jhon', 'LinkedIn', 'Behance', 'Medium', 'Growth Designer', 'gr', 'wth', 'Growth Design', 'UX/UI', 'CRO', 'Design Systems',
+    'Jhon Camilo Rios', 'camilo rios', 'jhon camilo rios', 'Jhon', 'LinkedIn', 'Behance', 'Medium', 'Growth Designer', 'gr', 'wth', 'Growth Design', 'UX/UI', 'CRO', 'Design Systems',
     'Clint', 'E-Saúde Marketing', 'Binamik', 'Bonitour', 'Blie Hotéis', 'Telemark Spain', 'Design System', 'FAQ', 'Hero',
     'Frankenstein', 'Storyboard', 'bookings', 'Performance', 'Growth Tools', 'SaaS Product', 'AI Studio', 'Landing pages',
     'Webhooks &amp; CRM', 'Email marketing', 'Storybook', 'Wireframes', 'Tokens', 'Motion', 'Dashboards', 'Funnels',
@@ -20,13 +20,13 @@ IGUAIS = {
 
 PT = {
     # head
-    'Camilo Rios · Senior Product Designer': 'Camilo Rios · Senior Product Designer',
+    'Jhon Camilo Rios · Senior Product Designer': 'Jhon Camilo Rios · Senior Product Designer',
     '@Senior Product Designer with 10+ years connecting UX/UI, conversion strategy, technology and AI to design digital experiences that attract, engage and convert.':
         'Senior Product Designer com mais de 10 anos conectando UX/UI, estratégia de conversão, tecnologia e IA para criar experiências digitais que atraem, engajam e convertem.',
     '@I design digital experiences that turn attention into growth. Growth Design · UX/UI · CRO · AI-powered Experiences · Design Systems.':
         'Crio experiências digitais que transformam atenção em crescimento. Growth Design · UX/UI · CRO · Experiências com IA · Design Systems.',
     # banner
-    '@Introduction': 'Apresentação', '@Camilo Rios, back to top': 'Camilo Rios, voltar ao topo', '@Main': 'Principal',
+    '@Introduction': 'Apresentação', '@Jhon Camilo Rios, back to top': 'Jhon Camilo Rios, voltar ao topo', '@Main': 'Principal',
     '@Specialties': 'Especialidades',
     'Cases': 'Cases', 'Services': 'Serviços', 'About': 'Sobre', 'Experience': 'Experiência', 'Get in touch': 'Fale comigo',
     'Growth &amp; AI': 'Growth e IA',
@@ -126,7 +126,7 @@ PT = {
     'About me': 'Sobre mim', 'Useful, scalable': 'Útil, escalável', 'and measurable': 'e mensurável',
     'Good design should be useful, scalable and connected to measurable&nbsp;outcomes':
         'Bom design precisa ser útil, escalável e conectado a resultados&nbsp;mensuráveis',
-    'Camilo Rios · Based in Brazil': 'Camilo Rios · No Brasil', "I'm Camilo,": 'Sou o Camilo,', 'a Senior Product Designer': 'Senior Product Designer',
+    'Jhon Camilo Rios · Based in Brazil': 'Jhon Camilo Rios · No Brasil', "I'm Jhon Camilo Rios,": 'Sou Jhon Camilo Rios,', 'a Senior Product Designer': 'Senior Product Designer',
     "With over 10 years in digital design, I've worked across product design, marketing, SaaS platforms, tourism and technology. My approach goes beyond interfaces: I enjoy understanding business challenges, finding opportunities and turning them into experiences that make sense for users and for the business.":
         'São mais de 10 anos em design digital, passando por product design, marketing, plataformas SaaS, turismo e tecnologia. Meu trabalho vai além da interface: gosto de entender o desafio do negócio, encontrar oportunidades e transformá-las em experiências que fazem sentido para quem usa e para a empresa.',
     'I combine UX/UI, design systems, conversion optimization and AI-assisted workflows to move from ideas to real products.':
@@ -270,12 +270,12 @@ PT = {
 }
 
 ES = {
-    'Camilo Rios · Senior Product Designer': 'Camilo Rios · Senior Product Designer',
+    'Jhon Camilo Rios · Senior Product Designer': 'Jhon Camilo Rios · Senior Product Designer',
     '@Senior Product Designer with 10+ years connecting UX/UI, conversion strategy, technology and AI to design digital experiences that attract, engage and convert.':
         'Senior Product Designer con más de 10 años conectando UX/UI, estrategia de conversión, tecnología e IA para diseñar experiencias digitales que atraen, enganchan y convierten.',
     '@I design digital experiences that turn attention into growth. Growth Design · UX/UI · CRO · AI-powered Experiences · Design Systems.':
         'Diseño experiencias digitales que convierten atención en crecimiento. Growth Design · UX/UI · CRO · Experiencias con IA · Design Systems.',
-    '@Introduction': 'Presentación', '@Camilo Rios, back to top': 'Camilo Rios, volver arriba', '@Main': 'Principal',
+    '@Introduction': 'Presentación', '@Jhon Camilo Rios, back to top': 'Jhon Camilo Rios, volver arriba', '@Main': 'Principal',
     '@Specialties': 'Especialidades',
     'Cases': 'Casos', 'Services': 'Servicios', 'About': 'Sobre mí', 'Experience': 'Experiencia', 'Get in touch': 'Hablemos',
     'Growth &amp; AI': 'Growth e IA',
@@ -368,7 +368,7 @@ ES = {
     'About me': 'Sobre mí', 'Useful, scalable': 'Útil, escalable', 'and measurable': 'y medible',
     'Good design should be useful, scalable and connected to measurable&nbsp;outcomes':
         'El buen diseño tiene que ser útil, escalable y estar conectado con resultados&nbsp;medibles',
-    'Camilo Rios · Based in Brazil': 'Camilo Rios · En Brasil', "I'm Camilo,": 'Soy Camilo,', 'a Senior Product Designer': 'Senior Product Designer',
+    'Jhon Camilo Rios · Based in Brazil': 'Jhon Camilo Rios · En Brasil', "I'm Jhon Camilo Rios,": 'Soy Jhon Camilo Rios,', 'a Senior Product Designer': 'Senior Product Designer',
     "With over 10 years in digital design, I've worked across product design, marketing, SaaS platforms, tourism and technology. My approach goes beyond interfaces: I enjoy understanding business challenges, finding opportunities and turning them into experiences that make sense for users and for the business.":
         'Llevo más de 10 años en diseño digital, pasando por product design, marketing, plataformas SaaS, turismo y tecnología. Mi trabajo va más allá de la interfaz: me gusta entender el reto del negocio, encontrar oportunidades y convertirlas en experiencias que tengan sentido para quien las usa y para la empresa.',
     'I combine UX/UI, design systems, conversion optimization and AI-assisted workflows to move from ideas to real products.':
@@ -563,10 +563,10 @@ PT.update({
     'Data Visualization &amp; Dashboard Design': 'Visualização de Dados e Design de Dashboard', 'AI &amp; Productivity': 'IA e Produtividade',
     'Research': 'Pesquisa', 'Strategy': 'criativa', 'Metrics': 'Métricas', 'Data': 'Dados',
     # página de cases
-    'Case studies · Camilo Rios': 'Cases · Camilo Rios',
-    '@Case studies by Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.':
-        'Cases de Camilo Rios, Senior Product Designer: design systems, criativos de performance, ferramentas de growth com IA e product design para SaaS.',
-    '@Case studies · Camilo Rios': 'Cases · Camilo Rios', '@Camilo Rios, home': 'Camilo Rios, início', '@Filter case studies': 'Filtrar cases',
+    'Case studies · Jhon Camilo Rios': 'Cases · Jhon Camilo Rios',
+    '@Case studies by Jhon Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.':
+        'Cases de Jhon Camilo Rios, Senior Product Designer: design systems, criativos de performance, ferramentas de growth com IA e product design para SaaS.',
+    '@Case studies · Jhon Camilo Rios': 'Cases · Jhon Camilo Rios', '@Jhon Camilo Rios, home': 'Jhon Camilo Rios, início', '@Filter case studies': 'Filtrar cases',
     '@Case studies': 'Cases', '@Explore the portfolio': 'Explore o portfólio',
     'Home': 'Início', 'Case studies': 'Cases', 'Back to home': 'Voltar para o início', 'in full detail': 'em detalhes',
     'Projects where design, technology and growth come together. Each case shows the context, the problem, what I did and what changed. Filter by what you want to&nbsp;see.':
@@ -717,10 +717,10 @@ ES.update({
     'Service Design': 'Diseño de Servicios', 'Digital Business Metrics': 'Métricas de Negocios Digitales',
     'Data Visualization &amp; Dashboard Design': 'Visualización de Datos y Diseño de Dashboards', 'AI &amp; Productivity': 'IA y Productividad',
     'Research': 'Investigación', 'Strategy': 'creativa', 'Metrics': 'Métricas', 'Data': 'Datos',
-    'Case studies · Camilo Rios': 'Casos · Camilo Rios',
-    '@Case studies by Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.':
-        'Casos de Camilo Rios, Senior Product Designer: design systems, creativos de performance, herramientas de growth con IA y product design para SaaS.',
-    '@Case studies · Camilo Rios': 'Casos · Camilo Rios', '@Camilo Rios, home': 'Camilo Rios, inicio', '@Filter case studies': 'Filtrar casos',
+    'Case studies · Jhon Camilo Rios': 'Casos · Jhon Camilo Rios',
+    '@Case studies by Jhon Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.':
+        'Casos de Jhon Camilo Rios, Senior Product Designer: design systems, creativos de performance, herramientas de growth con IA y product design para SaaS.',
+    '@Case studies · Jhon Camilo Rios': 'Casos · Jhon Camilo Rios', '@Jhon Camilo Rios, home': 'Jhon Camilo Rios, inicio', '@Filter case studies': 'Filtrar casos',
     '@Case studies': 'Casos', '@Explore the portfolio': 'Explora el portafolio',
     'Home': 'Inicio', 'Case studies': 'Casos', 'Back to home': 'Volver al inicio', 'in full detail': 'en detalle',
     'Projects where design, technology and growth come together. Each case shows the context, the problem, what I did and what changed. Filter by what you want to&nbsp;see.':
@@ -868,11 +868,11 @@ IGUAIS |= {'Hotjar', 'Miro', 'Product Vision Board', 'Feature Canvas', 'Jhon Cam
            'Milestone 4.1', 'Milestone 4.2', 'Milestone 4.3', 'Milestone 4.4', '1 persona', 'Roadmap'}
 _X = [
  # (inglês, português, espanhol)
- ("Xpert · Binamik case · Camilo Rios", "Xpert · Case Binamik · Camilo Rios", "Xpert · Caso Binamik · Camilo Rios"),
+ ("Xpert · Binamik case · Jhon Camilo Rios", "Xpert · Case Binamik · Jhon Camilo Rios", "Xpert · Caso Binamik · Jhon Camilo Rios"),
  ("@How user data shaped Xpert, Binamik's tourism e-commerce: product vision, Hotjar research, a 14-module architecture and four feature canvases.",
   "Como os dados de usuário moldaram o Xpert, o e-commerce de turismo da Binamik: visão de produto, pesquisa no Hotjar, arquitetura de 14 módulos e quatro feature canvases.",
   "Cómo los datos de usuario dieron forma a Xpert, el e-commerce de turismo de Binamik: visión de producto, investigación con Hotjar, una arquitectura de 14 módulos y cuatro feature canvases."),
- ("@Xpert · Binamik case · Camilo Rios", "Xpert · Case Binamik · Camilo Rios", "Xpert · Caso Binamik · Camilo Rios"),
+ ("@Xpert · Binamik case · Jhon Camilo Rios", "Xpert · Case Binamik · Jhon Camilo Rios", "Xpert · Caso Binamik · Jhon Camilo Rios"),
  ("@Jhon Camilo Rios, home", "Jhon Camilo Rios, início", "Jhon Camilo Rios, inicio"),
  ("All cases", "Todos os cases", "Todos los casos"),
  ("Case study · Binamik · Xpert", "Case · Binamik · Xpert", "Caso · Binamik · Xpert"),
@@ -1227,8 +1227,8 @@ _Z = [
  ("approved video templates, ready to repeat", "modelos de vídeo aprovados, prontos para repetir", "plantillas de video aprobadas, listas para repetir"),
  ("caption styles in the Clint Editor", "estilos de legenda no Clint Editor", "estilos de subtítulo en el Clint Editor"),
  # ---------------- design system
- ("Scale · Clint design system · Camilo Rios", "Scale · Design system da Clint · Camilo Rios", "Scale · Design system de Clint · Camilo Rios"),
- ("@Scale · Clint design system · Camilo Rios", "Scale · Design system da Clint · Camilo Rios", "Scale · Design system de Clint · Camilo Rios"),
+ ("Scale · Clint design system · Jhon Camilo Rios", "Scale · Design system da Clint · Jhon Camilo Rios", "Scale · Design system de Clint · Jhon Camilo Rios"),
+ ("@Scale · Clint design system · Jhon Camilo Rios", "Scale · Design system da Clint · Jhon Camilo Rios", "Scale · Design system de Clint · Jhon Camilo Rios"),
  ("@How four Clint landing pages became one design system: an audit, tokens in four layers, 41 components in Storybook, rules for AI tools and governance.", "Como quatro landing pages da Clint viraram um design system: auditoria, tokens em quatro camadas, 41 componentes no Storybook, regras para IA e governança.", "Cómo cuatro landing pages de Clint se convirtieron en un design system: auditoría, tokens en cuatro capas, 41 componentes en Storybook, reglas para IA y gobernanza."),
  ("Case study · Clint · Design system", "Case · Clint · Design system", "Case · Clint · Design system"),
  ("One system,", "Um sistema,", "Un sistema,"),
@@ -1356,8 +1356,8 @@ _Z = [
  ("to ship?", "para sair?", "en salir?"),
  ("Let's build the system that lets your team, and your AI tools, ship faster without losing consistency.", "Vamos criar o sistema que deixa seu time, e suas ferramentas de IA, entregarem mais rápido sem perder consistência.", "Creemos el sistema que permite a tu equipo, y a tus herramientas de IA, entregar más rápido sin perder consistencia."),
  # ---------------- ferramentas
- ("Interactive tools · Clint case · Camilo Rios", "Ferramentas interativas · Case Clint · Camilo Rios", "Herramientas interactivas · Case Clint · Camilo Rios"),
- ("@Interactive tools · Clint case · Camilo Rios", "Ferramentas interativas · Case Clint · Camilo Rios", "Herramientas interactivas · Case Clint · Camilo Rios"),
+ ("Interactive tools · Clint case · Jhon Camilo Rios", "Ferramentas interativas · Case Clint · Jhon Camilo Rios", "Herramientas interactivas · Case Clint · Jhon Camilo Rios"),
+ ("@Interactive tools · Clint case · Jhon Camilo Rios", "Ferramentas interativas · Case Clint · Jhon Camilo Rios", "Herramientas interactivas · Case Clint · Jhon Camilo Rios"),
  ("@Calculators and diagnostics that answer a real business question first, then turn the answer into a qualified lead in the CRM.", "Calculadoras e diagnósticos que primeiro respondem uma pergunta real do negócio e depois transformam a resposta em lead qualificado no CRM.", "Calculadoras y diagnósticos que primero responden una pregunta real del negocio y después convierten la respuesta en un lead calificado en el CRM."),
  ("Case study · Clint · Interactive tools", "Case · Clint · Ferramentas interativas", "Case · Clint · Herramientas interactivas"),
  ("Answer first.", "Primeiro a resposta.", "Primero la respuesta."),
@@ -1491,8 +1491,8 @@ _Z = [
  ("qualifies leads for you?", "qualifique leads por você?", "califique leads por ti?"),
  ("Let's turn your customers' questions into experiences that bring better leads.", "Vamos transformar as perguntas dos seus clientes em experiências que trazem leads melhores.", "Convirtamos las preguntas de tus clientes en experiencias que traen mejores leads."),
  # ---------------- estúdio
- ("AI video studio · Clint case · Camilo Rios", "Estúdio de vídeo com IA · Case Clint · Camilo Rios", "Estudio de video con IA · Case Clint · Camilo Rios"),
- ("@AI video studio · Clint case · Camilo Rios", "Estúdio de vídeo com IA · Case Clint · Camilo Rios", "Estudio de video con IA · Case Clint · Camilo Rios"),
+ ("AI video studio · Clint case · Jhon Camilo Rios", "Estúdio de vídeo com IA · Case Clint · Jhon Camilo Rios", "Estudio de video con IA · Case Clint · Jhon Camilo Rios"),
+ ("@AI video studio · Clint case · Jhon Camilo Rios", "Estúdio de vídeo com IA · Case Clint · Jhon Camilo Rios", "Estudio de video con IA · Case Clint · Jhon Camilo Rios"),
  ("@A video studio run through a conversation with Claude: guided briefs, approval in parts, motion built from real product pieces and the Clint Editor timeline.", "Um estúdio de vídeo que funciona numa conversa com o Claude: briefing guiado, aprovação por partes, motion feito com peças reais do produto e a linha do tempo do Clint Editor.", "Un estudio de video que funciona en una conversación con Claude: brief guiado, aprobación por partes, motion hecho con piezas reales del producto y la línea de tiempo del Clint Editor."),
  ("Case study · Clint · AI video studio", "Case · Clint · Estúdio de vídeo com IA", "Case · Clint · Estudio de video con IA"),
  ("A video studio", "Um estúdio de vídeo", "Un estudio de video"),
@@ -1602,8 +1602,8 @@ IGUAIS |= {'Hotmart FIRE', 'Você pensa,', 'a Clint faz.', '5 min', 'Merch'}
 for en, pt, es in [
  ("AI agents launch", "Lançamento dos agentes", "Lanzamiento de los agentes"),
  ("AI agents launch campaign", "Campanha de lançamento dos agentes de IA", "Campaña de lanzamiento de los agentes de IA"),
- ("AI agents launch · Clint case · Camilo Rios", "Lançamento dos agentes de IA · Case Clint · Camilo Rios", "Lanzamiento de los agentes de IA · Case Clint · Camilo Rios"),
- ("@AI agents launch · Clint case · Camilo Rios", "Lançamento dos agentes de IA · Case Clint · Camilo Rios", "Lanzamiento de los agentes de IA · Case Clint · Camilo Rios"),
+ ("AI agents launch · Clint case · Jhon Camilo Rios", "Lançamento dos agentes de IA · Case Clint · Jhon Camilo Rios", "Lanzamiento de los agentes de IA · Case Clint · Jhon Camilo Rios"),
+ ("@AI agents launch · Clint case · Jhon Camilo Rios", "Lançamento dos agentes de IA · Case Clint · Jhon Camilo Rios", "Lanzamiento de los agentes de IA · Case Clint · Jhon Camilo Rios"),
  ("@How the launch of Clint's AI agents became one visual world: photo shoot, short videos, landing page, printed folder, the Hotmart FIRE stand and team merch.", "Como o lançamento dos agentes de IA da Clint virou um mundo visual só: ensaio de fotos, vídeos curtos, landing page, folder impresso, o stand na Hotmart FIRE e os brindes do time.", "Cómo el lanzamiento de los agentes de IA de Clint se volvió un solo mundo visual: sesión de fotos, videos cortos, landing page, folleto impreso, el stand en Hotmart FIRE y el merch del equipo."),
  ("Case study · Clint · AI agents launch", "Case · Clint · Lançamento dos agentes de IA", "Case · Clint · Lanzamiento de los agentes de IA"),
  ("One idea,", "Uma ideia,", "Una idea,"),
@@ -1843,8 +1843,8 @@ for en, pt, es in [
  ("Each concept became a family: one main video and several variations tested over the months. Every lead was followed from the ad to the CRM, so each family is judged by revenue, not by reach.", "Cada conceito virou uma família: um vídeo principal e várias variações testadas ao longo dos meses. Cada lead foi acompanhado do anúncio até o CRM, então cada família é julgada pela receita, não pelo alcance.", "Cada concepto se volvió una familia: un video principal y varias variaciones probadas a lo largo de los meses. Cada lead se siguió del anuncio al CRM, así cada familia se juzga por los ingresos, no por el alcance."),
  ("Each real in Frankenstein", "Cada real no Frankenstein", "Cada real en Frankenstein"), ("returned 1.4x the average.", "voltou 1,4 vez a média.", "devolvió 1,4 veces el promedio."),
  ("Frankenstein and Talking Objects are two families of video ads I created for Clint's demo campaign. Measured from the ad all the way to the signed contract, one became the sales machine and the other the volume machine.", "Frankenstein e Objetos Falantes são duas famílias de vídeos que criei para a campanha de levantada de mão da Clint. Medidos do anúncio até o contrato assinado, um virou a máquina de vendas e o outro, a máquina de volume.", "Frankenstein y Objetos que Hablan son dos familias de videos que creé para la campaña de demo de Clint. Medidos del anuncio hasta el contrato firmado, uno se volvió la máquina de ventas y el otro, la máquina de volumen."),
- ("Frankenstein and Talking Objects · Clint case · Camilo Rios", "Frankenstein e Objetos Falantes · Case Clint · Camilo Rios", "Frankenstein y Objetos que Hablan · Case Clint · Camilo Rios"),
- ("@Frankenstein and Talking Objects · Clint case · Camilo Rios", "Frankenstein e Objetos Falantes · Case Clint · Camilo Rios", "Frankenstein y Objetos que Hablan · Case Clint · Camilo Rios"),
+ ("Frankenstein and Talking Objects · Clint case · Jhon Camilo Rios", "Frankenstein e Objetos Falantes · Case Clint · Jhon Camilo Rios", "Frankenstein y Objetos que Hablan · Case Clint · Jhon Camilo Rios"),
+ ("@Frankenstein and Talking Objects · Clint case · Jhon Camilo Rios", "Frankenstein e Objetos Falantes · Case Clint · Jhon Camilo Rios", "Frankenstein y Objetos que Hablan · Case Clint · Jhon Camilo Rios"),
  ("@Two Meta Ads creative concepts measured from the ad to the signed contract: R$ 687k in contracts and 1.4x the account average for Frankenstein, cheap volume for Talking Objects.", "Dois conceitos criativos de Meta Ads medidos do anúncio ao contrato assinado: R$ 687 mil em contratos e 1,4 vez a média da conta para o Frankenstein, volume barato para os Objetos Falantes.", "Dos conceptos creativos de Meta Ads medidos del anuncio al contrato firmado: R$ 687 mil en contratos y 1,4 veces el promedio de la cuenta para Frankenstein, volumen barato para Objetos que Hablan."),
  ("Frankenstein for acquisition that sells. Talking Objects for cheap volume and remarketing, where it is already the creative with the most qualified leads.", "Frankenstein para aquisição que vende. Objetos Falantes para volume barato e remarketing, onde já é o criativo com mais leads qualificados.", "Frankenstein para adquisición que vende. Objetos que Hablan para volumen barato y remarketing, donde ya es el creativo con más leads calificados."),
  ("Frankenstein is linked to R$&nbsp;687k in contracts and returns 1.4x the Meta account&nbsp;average", "O Frankenstein está ligado a R$&nbsp;687 mil em contratos e rende 1,4 vez a média da conta do&nbsp;Meta", "Frankenstein está ligado a R$&nbsp;687 mil en contratos y rinde 1,4 veces el promedio de la cuenta de&nbsp;Meta"),
@@ -2076,7 +2076,7 @@ for en, pt, es in [
     PT[en] = pt; ES[en] = es
 
 # ------------------------------------------------------------------ rodada 19: cases Binamik (Xpert & Orb) e site da Clint
-IGUAIS |= {'Binamik · Xpert &amp; Orb · Camilo Rios', 'Google Analytics', 'Orb', 'Roteiro Fácil', '1M+', 'Aura', 'cubic-bezier(0.22, 1, 0.36, 1)',
+IGUAIS |= {'Binamik · Xpert &amp; Orb · Jhon Camilo Rios', 'Google Analytics', 'Orb', 'Roteiro Fácil', '1M+', 'Aura', 'cubic-bezier(0.22, 1, 0.36, 1)',
            'Card sorting', 'Auto layout', 'article', '#f4f5fb'}
 FRAGMENTOS['pt']['xpert-roteiro-en.svg'] = 'xpert-roteiro.svg'
 FRAGMENTOS['es']['xpert-roteiro-en.svg'] = 'xpert-roteiro-es.svg'
@@ -2229,7 +2229,7 @@ for en, pt, es in [
  ("Clint changed.", "A Clint mudou.", "Clint cambió."), ("The site had to tell it.", "O site precisava contar.", "El sitio tenía que contarlo."),
  ("Clint now had AI agents, but the site still sold a CRM. And the buyer, a small business owner, distrusts AI.", "A Clint passou a ter agentes de IA, mas o site ainda vendia um CRM. E quem compra, o dono de PME, desconfia de IA.", "Clint ya tenía agentes de IA, pero el sitio todavía vendía un CRM. Y quien compra, el dueño de una pyme, desconfía de la IA."),
  ("Clint was born as a CRM for people who sell on WhatsApp. In 2026 it gained AI agents that answer, qualify, book and sell on WhatsApp and Instagram, and Aura, which sets up the sales operation from a single request.", "A Clint nasceu como CRM para quem vende pelo WhatsApp. Em 2026 ela passou a ter agentes de IA que atendem, qualificam, agendam e vendem no WhatsApp e no Instagram, e a Aura, que monta a operação comercial a partir de um pedido.", "Clint nació como CRM para quien vende por WhatsApp. En 2026 sumó agentes de IA que atienden, califican, agendan y venden en WhatsApp e Instagram, y Aura, que arma la operación comercial a partir de un pedido."),
- ("Clint website 2026 · Camilo Rios", "Site da Clint 2026 · Camilo Rios", "Sitio web de Clint 2026 · Camilo Rios"),
+ ("Clint website 2026 · Jhon Camilo Rios", "Site da Clint 2026 · Jhon Camilo Rios", "Sitio web de Clint 2026 · Jhon Camilo Rios"),
  ("Connecting WhatsApp is technical.", "Conectar o WhatsApp é técnico.", "Conectar WhatsApp es técnico."),
  ("Consultant", "Consultor", "Consultor"), ("Consultant clicks", "Cliques no consultor", "Clics en el consultor"),
  ("Contrast and 12 px minimum text", "Contraste e texto mínimo de 12 px", "Contraste y texto mínimo de 12 px"),
@@ -2359,7 +2359,7 @@ for en, pt, es in [
  ("@Map of the backoffice and e-commerce areas", "Mapa das áreas do backoffice e do e-commerce", "Mapa de las áreas del backoffice y del e-commerce"),
  ("@Xpert store with the list of experiences and the itinerary built on the side", "Loja do Xpert com a lista de experiências e o roteiro montado ao lado", "Tienda de Xpert con la lista de experiencias y el itinerario armado al lado"),
  ("@How the new useclint.com was designed and built by one designer: goals, proto-personas and journey, information architecture, a page anatomy, a decision log, motion and mobile audits.", "Como o novo useclint.com foi desenhado e construído por um designer só: objetivos, proto-personas e jornada, arquitetura da informação, anatomia de página, registro de decisões, motion e auditorias no celular.", "Cómo un solo diseñador diseñó y construyó el nuevo useclint.com: objetivos, proto-personas y recorrido, arquitectura de la información, anatomía de página, registro de decisiones, motion y auditorías en el móvil."),
- ("@Clint website 2026 · Camilo Rios", "Site da Clint 2026 · Camilo Rios", "Sitio web de Clint 2026 · Camilo Rios"),
+ ("@Clint website 2026 · Jhon Camilo Rios", "Site da Clint 2026 · Jhon Camilo Rios", "Sitio web de Clint 2026 · Jhon Camilo Rios"),
  ("@Top of useclint.com: the prompt bar types requests and a phone shows Clara, the AI agent, talking to a customer on WhatsApp", "Topo do useclint.com: a barra de prompt digita pedidos e um celular mostra a Clara, agente de IA, conversando com um cliente no WhatsApp", "Parte superior de useclint.com: la barra de prompt escribe pedidos y un móvil muestra a Clara, agente de IA, conversando con un cliente en WhatsApp"),
  ("@Emotion curve of the journey: curious at discovery, interested but distrustful at evaluation, unsure at decision, excited at the trial and confident at adoption", "Curva de emoção da jornada: curioso na descoberta, interessado mas desconfiado na avaliação, inseguro na decisão, animado no teste e confiante na adoção", "Curva de emoción del recorrido: curioso en el descubrimiento, interesado pero desconfiado en la evaluación, inseguro en la decisión, entusiasmado en la prueba y confiado en la adopción"),
  ("@Top of the CRM page on useclint.com", "Topo da página do CRM no useclint.com", "Parte superior de la página del CRM en useclint.com"),
@@ -2550,7 +2550,7 @@ for en, pt, es in [
     PT[en] = pt; ES[en] = es
 FRAGMENTOS['pt'].update({'<b>1,954</b>': '<b>1.954</b>'})
 FRAGMENTOS['es'].update({'<b>1,954</b>': '<b>1.954</b>'})
-IGUAIS |= {'WhatsApp Next · Clint · Camilo Rios', 'Content design', 'Lead generation', 'UTMs', 'R$ 8', 'utm_source, utm_medium, utm_campaign', 'utm_content, utm_term', 'identifier, TAG', 'Landing page'}
+IGUAIS |= {'WhatsApp Next · Clint · Jhon Camilo Rios', 'Content design', 'Lead generation', 'UTMs', 'R$ 8', 'utm_source, utm_medium, utm_campaign', 'utm_content, utm_term', 'identifier, TAG', 'Landing page'}
 IGUAIS |= {'Lead', 'Como fazer disparo em massa no WhatsApp pela API oficial sem perder o número', 'Como montar um follow-up automático para lead parado no WhatsApp', 'Janela gratuita do Click to WhatsApp agora pode durar até 7 dias: como usar', 'Nova cobrança do WhatsApp em outubro de 2026: o que muda e quanto custa', 'WhatsApp comum, WhatsApp Business ou API oficial: qual usar para vender'}
 
 # ------------------------------------------------------------------ rodada 23: site da Clint com os números do GA4
@@ -2665,14 +2665,14 @@ for en, pt, es in [
  ("The blog grew while the live was over: three times more clicks in October.", "O blog cresceu depois que a live acabou: três vezes mais cliques em outubro.", "El blog creció después de que terminó el live: tres veces más clics en octubre."),
  ("The blog sent people", "O blog levou gente", "El blog llevó gente"),
  ("to the free trial.", "para o teste grátis.", "a la prueba gratis."),
- ("The blog: in September and October 2026 it sent 1,954 clicks to Clint's free trial, three times more in October than in September, measured in Google Analytics.", "O blog: em setembro e outubro de 2026 mandou 1.954 cliques para o teste grátis da Clint, três vezes mais em outubro do que em setembro, medidos no Google Analytics.", "El blog: en septiembre y octubre de 2026 envió 1.954 clics a la prueba gratis de Clint, tres veces más en octubre que en septiembre, medidos en Google Analytics."),
+ ("The blog: from September to November 2026 it sent 1,954 clicks to Clint's free trial, three times more in October than in September, measured in Google Analytics.", "O blog: de setembro a novembro de 2026 mandou 1.954 cliques para o teste grátis da Clint, três vezes mais em outubro do que em setembro, medidos no Google Analytics.", "El blog: de septiembre a noviembre de 2026 envió 1.954 clics a la prueba gratis de Clint, tres veces más en octubre que en septiembre, medidos en Google Analytics."),
  ("The doubt was bigger", "A dúvida era maior", "La duda era más grande"),
  ("than one hour of live.", "do que uma hora de live.", "que una hora de live."),
  ("The invitation to the 7-day free trial shows up in four moments of the reading, each with its own job and its own tracking.", "O convite para o teste grátis de 7 dias aparece em quatro momentos da leitura, cada um com a sua função e o seu rastreio.", "La invitación a la prueba gratis de 7 días aparece en cuatro momentos de la lectura, cada uno con su función y su seguimiento."),
  ("The live", "A live", "El live"),
  ("The live answered the urgency of October. The blog stayed to answer the questions that came after, and to turn them into free trials.", "A live atendeu a urgência de outubro. O blog ficou para responder as dúvidas que vieram depois e transformá-las em testes grátis.", "El live atendió la urgencia de octubre. El blog se quedó para responder las dudas que vinieron después y convertirlas en pruebas gratis."),
  ("The live: cost per lead landed at R$ 8, well below what the operation used to pay to reach this audience. In 4 days, 1,680 people signed up.", "A live: o custo por lead ficou em R$ 8, bem abaixo do que a operação costumava pagar por esse público. Em 4 dias, 1.680 pessoas se inscreveram.", "El live: el costo por lead quedó en R$ 8, muy por debajo de lo que la operación solía pagar por este público. En 4 días, 1.680 personas se inscribieron."),
- ("The live: leads at R$ 8 and 1,680 sign-ups in 4 days. The blog: 1,954 clicks to the free trial in two months, in Google Analytics.", "A live: leads a R$ 8 e 1.680 inscrições em 4 dias. O blog: 1.954 cliques no teste grátis em dois meses, no Google Analytics.", "El live: leads a R$ 8 y 1.680 inscripciones en 4 días. El blog: 1.954 clics en la prueba gratis en dos meses, en Google Analytics."),
+ ("The live: leads at R$ 8 and 1,680 sign-ups in 4 days. The blog: 1,954 clicks to the free trial since September, in Google Analytics.", "A live: leads a R$ 8 e 1.680 inscrições em 4 dias. O blog: 1.954 cliques no teste grátis desde setembro, no Google Analytics.", "El live: leads a R$ 8 y 1.680 inscripciones en 4 días. El blog: 1.954 clics en la prueba gratis desde septiembre, en Google Analytics."),
  ("The questions didn't end with the live. People kept asking what changes, how much it costs and what to do.", "As dúvidas não acabaram com a live. As pessoas continuaram perguntando o que muda, quanto custa e o que fazer.", "Las dudas no terminaron con el live. La gente siguió preguntando qué cambia, cuánto cuesta y qué hacer."),
  ("Trial button", "Botão do teste", "Botón de prueba"),
  ("Two phases,", "Duas fases,", "Dos fases,"),
@@ -2706,3 +2706,197 @@ for en, pt, es in [
  ("to a blog that converts.", "a um blog que converte.", "a un blog que convierte."),
 ]:
     PT[en] = pt; ES[en] = es
+
+# ------------------------------------------------------------------ home 12/2026: cases na segunda dobra, frase de quem sou, artigos ligados aos cases
+for en, pt, es in [
+ ("I'm", "Sou", "Soy"),
+ (", a Senior Product Designer for growth and AI, now at Clint in Florianópolis, Brazil. I design SaaS products, design systems and pages that convert, guided by&nbsp;data.",
+  ", Senior Product Designer de growth e IA, hoje na Clint, em Florianópolis. Desenho produtos SaaS, design systems e páginas que convertem, guiado por&nbsp;dados.",
+  ", Senior Product Designer de growth e IA, hoy en Clint, en Florianópolis, Brasil. Diseño productos SaaS, design systems y páginas que convierten, guiado por&nbsp;datos."),
+ ("Jhon Camilo Rios, Senior Product Designer: design that turns attention into growth in the real product",
+  "Jhon Camilo Rios, Senior Product Designer: design que transforma atenção em crescimento no produto real",
+  "Jhon Camilo Rios, Senior Product Designer: diseño que convierte atención en crecimiento en el producto real"),
+ ("Jhon Camilo Rios · Senior Product Designer, Growth &amp; AI", "Jhon Camilo Rios · Senior Product Designer, Growth e IA", "Jhon Camilo Rios · Senior Product Designer, Growth e IA"),
+ ("@Jhon Camilo Rios · Senior Product Designer, Growth &amp; AI", "Jhon Camilo Rios · Senior Product Designer, Growth e IA", "Jhon Camilo Rios · Senior Product Designer, Growth e IA"),
+ ("@Jhon Camilo Rios is a Senior Product Designer for growth and AI, now at Clint in Florianópolis, Brazil. Cases with numbers: +22% online sales at Binamik and 3,514 sign-ups from the new useclint.com.",
+  "Jhon Camilo Rios é Senior Product Designer de growth e IA, hoje na Clint, em Florianópolis. Cases com números: +22% nas vendas online da Binamik e 3.514 cadastros vindos do novo useclint.com.",
+  "Jhon Camilo Rios es Senior Product Designer de growth e IA, hoy en Clint, en Florianópolis, Brasil. Casos con números: +22% en ventas online en Binamik y 3.514 registros desde el nuevo useclint.com."),
+ ("@Senior Product Designer for growth and AI. Cases told from the problem to the number: Binamik, the new useclint.com and WhatsApp Next.",
+  "Senior Product Designer de growth e IA. Cases contados do problema ao número: Binamik, o novo useclint.com e WhatsApp Next.",
+  "Senior Product Designer de growth e IA. Casos contados del problema al número: Binamik, el nuevo useclint.com y WhatsApp Next."),
+ ("to the number", "ao número", "al número"),
+ ("Three cases told in full: the problem, what I did and the result I can&nbsp;measure.",
+  "Três cases contados por inteiro: o problema, o que eu fiz e o resultado que dá para&nbsp;medir.",
+  "Tres casos contados completos: el problema, lo que hice y el resultado que se puede&nbsp;medir."),
+ ("In Bonito, one late tour meant losing the next. I designed an itinerary that rearranges itself and the SaaS behind it: +22% online sales and −30% post-sale problems in 3&nbsp;months.",
+  "Em Bonito, um passeio atrasado fazia perder o seguinte. Desenhei um roteiro que se reorganiza sozinho e o SaaS por trás dele: +22% nas vendas online e −30% de problemas no pós-venda em 3&nbsp;meses.",
+  "En Bonito, un paseo atrasado hacía perder el siguiente. Diseñé un itinerario que se reorganiza solo y el SaaS detrás: +22% en ventas online y −30% de problemas en la posventa en 3&nbsp;meses."),
+ ("Clint now sold AI agents to small business owners who distrust AI. I researched, designed and built the new useclint.com: 3,514 sign-ups from 28,467 free-trial clicks in three&nbsp;months.",
+  "A Clint passou a vender agentes de IA para donos de pequenos negócios que desconfiam de IA. Pesquisei, desenhei e construí o novo useclint.com: 3.514 cadastros de 28.467 cliques no teste grátis em três&nbsp;meses.",
+  "Clint empezó a vender agentes de IA a dueños de pequeños negocios que desconfían de la IA. Investigué, diseñé y construí el nuevo useclint.com: 3.514 registros de 28.467 clics en la prueba gratis en tres&nbsp;meses."),
+ ("3,514 sign-ups", "3.514 cadastros", "3.514 registros"),
+ ("Meta's per-message billing left people who sell on WhatsApp with questions. First a live, then a blog that answers one question per article: 1,954 clicks to the free trial since&nbsp;September.",
+  "A cobrança por mensagem da Meta deixou quem vende pelo WhatsApp cheio de dúvidas. Primeiro uma live, depois um blog que responde uma pergunta por artigo: 1.954 cliques no teste grátis desde&nbsp;setembro.",
+  "El cobro por mensaje de Meta dejó con dudas a quienes venden por WhatsApp. Primero un live, después un blog que responde una pregunta por artículo: 1.954 clics a la prueba gratis desde&nbsp;septiembre."),
+ ("More cases", "Mais cases", "Más casos"),
+ ("Clint · Design system", "Clint · Design system", "Clint · Design system"),
+ ("Clint · Performance creative", "Clint · Criativo de performance", "Clint · Creativo de performance"),
+ ("Clint · Launch · Article", "Clint · Lançamento · Artigo", "Clint · Lanzamiento · Artículo"),
+ ("Four landing pages kept rebuilding the same pieces. Now one library of 41 components in Storybook serves design, code and AI&nbsp;tools.",
+  "Quatro landing pages refaziam as mesmas peças. Agora uma biblioteca de 41 componentes no Storybook atende design, código e ferramentas de&nbsp;IA.",
+  "Cuatro landing pages rehacían las mismas piezas. Ahora una biblioteca de 41 componentes en Storybook sirve a diseño, código y herramientas de&nbsp;IA."),
+ ("Cheap leads weren't becoming contracts, so I judged creatives by the signed contract. Frankenstein returns 1.4x the account&nbsp;average.",
+  "Lead barato não virava contrato, então passei a julgar criativo pelo contrato assinado. O Frankenstein rende 1,4x a média da&nbsp;conta.",
+  "Los leads baratos no se volvían contratos, así que empecé a juzgar los creativos por el contrato firmado. Frankenstein rinde 1,4x el promedio de la&nbsp;cuenta."),
+ ("How the AI agents launch carried one scene across photos, 7 short videos, a landing page and the Hotmart FIRE&nbsp;stand.",
+  "Como o lançamento dos agentes de IA levou uma cena só para fotos, 7 vídeos curtos, landing page e o stand na Hotmart&nbsp;FIRE.",
+  "Cómo el lanzamiento de los agentes de IA llevó una sola escena a fotos, 7 videos cortos, una landing page y el stand en Hotmart&nbsp;FIRE."),
+ ("88 of the 179 bookings with an identified creative · Nov&nbsp;2026", "88 dos 179 agendamentos com criativo identificado · nov&nbsp;2026", "88 de los 179 agendamientos con creativo identificado · nov&nbsp;2026"),
+ ("R$&nbsp;144", "R$&nbsp;144", "R$&nbsp;144"),
+ ("Per booking", "Por agendamento", "Por agendamiento"),
+ ("with VD333 in November", "com o VD333 em novembro", "con el VD333 en noviembre"),
+ ("49% of the bookings on 34% of the Meta spend. The cheapest of the big creatives that&nbsp;month",
+  "49% dos agendamentos com 34% da verba da Meta. O mais barato entre os criativos grandes do&nbsp;mês",
+  "49% de los agendamientos con el 34% de la inversión en Meta. El más barato entre los creativos grandes del&nbsp;mes"),
+ ("to the next test", "ao próximo teste", "a la próxima prueba"),
+ ("The thinking", "O raciocínio", "El razonamiento"),
+ ("behind each case", "por trás de cada case", "detrás de cada caso"),
+ ("Behind the Binamik case", "Por trás do case Binamik", "Detrás del caso Binamik"),
+ ("Behind the website case", "Por trás do case do site", "Detrás del caso del sitio"),
+ ("Behind the WhatsApp Next case", "Por trás do case WhatsApp Next", "Detrás del caso WhatsApp Next"),
+ ("The itinerary that rearranges itself is AI acting for the traveler. This is how I design control when that&nbsp;happens.",
+  "O roteiro que se reorganiza sozinho é a IA agindo pelo viajante. É assim que eu desenho o controle quando isso&nbsp;acontece.",
+  "El itinerario que se reorganiza solo es la IA actuando por el viajero. Así diseño el control cuando eso&nbsp;pasa."),
+ ("The page anatomy of the new useclint.com follows this idea: promise, experience and action in the order the buyer&nbsp;decides.",
+  "A anatomia das páginas do novo useclint.com segue esta ideia: promessa, experiência e ação na ordem em que o comprador&nbsp;decide.",
+  "La anatomía de las páginas del nuevo useclint.com sigue esta idea: promesa, experiencia y acción en el orden en que el comprador&nbsp;decide."),
+ ("The blog and the interactive tools follow one rule: answer a real question before asking for&nbsp;anything.",
+  "O blog e as ferramentas interativas seguem uma regra: responder uma dúvida real antes de pedir qualquer&nbsp;coisa.",
+  "El blog y las herramientas interactivas siguen una regla: responder una duda real antes de pedir&nbsp;nada."),
+ ("All articles", "Todos os artigos", "Todos los artículos"),
+ ("Read the AI agents launch article", "Ler o artigo do lançamento dos agentes", "Leer el artículo del lanzamiento de los agentes"),
+]:
+    PT[en] = pt; ES[en] = es
+
+# ------------------------------------------------------------------ WhatsApp Next 12/2026: R$ 8 é do blog, 1.680 é da landing page da live, e os 25,4% do artigo da janela grátis
+for en, pt, es in [
+ ("@How WhatsApp Next turned WhatsApp's billing changes into a live and a blog: 1,680 sign-ups for the live in 4 days, leads at R$ 8 on the blog and one article that turned 25.4% of its readers into leads.",
+  "Como o WhatsApp Next transformou a mudança na cobrança do WhatsApp em uma live e um blog: 1.680 inscrições na live em 4 dias, leads a R$ 8 no blog e um artigo que transformou 25,4% dos leitores em leads.",
+  "Cómo WhatsApp Next convirtió el cambio en el cobro de WhatsApp en un live y un blog: 1.680 inscripciones al live en 4 días, leads a R$ 8 en el blog y un artículo que convirtió al 25,4% de sus lectores en leads."),
+ ("The live: 1,680 sign-ups on its landing page in 4 days. The blog: leads at R$ 8, one article that turned 25.4% of its readers into leads and 1,954 clicks to the free trial since September.",
+  "A live: 1.680 inscrições na landing page em 4 dias. O blog: leads a R$ 8, um artigo que transformou 25,4% dos leitores em leads e 1.954 cliques no teste grátis desde setembro.",
+  "El live: 1.680 inscripciones en su landing page en 4 días. El blog: leads a R$ 8, un artículo que convirtió al 25,4% de sus lectores en leads y 1.954 clics a la prueba gratis desde septiembre."),
+ ("1,680 live sign-ups", "1.680 inscritos na live", "1.680 inscritos al live"),
+ ("R$ 8 per blog lead", "R$ 8 por lead no blog", "R$ 8 por lead en el blog"),
+ ("25.4% of readers became leads", "25,4% dos leitores viraram lead", "25,4% de los lectores se volvieron lead"),
+ ("One question per article, and every article ends in the 7-day free trial. Leads cost R$ 8, and one article turned 25.4% of its readers into leads.",
+  "Uma pergunta por artigo, e todo artigo termina no teste grátis de 7 dias. O lead saiu a R$ 8, e um artigo transformou 25,4% dos leitores em leads.",
+  "Una pregunta por artículo, y cada artículo termina en la prueba gratis de 7 días. El lead salió a R$ 8, y un artículo convirtió al 25,4% de sus lectores en leads."),
+ ("sign-ups on the live landing page in 4 days", "inscrições na landing page da live em 4 dias", "inscripciones en la landing page del live en 4 días"),
+ ("per lead, and 1 in 4 readers of the free window article became a lead", "por lead, e 1 em cada 4 leitores do artigo da janela grátis virou lead", "por lead, y 1 de cada 4 lectores del artículo de la ventana gratis se volvió lead"),
+ ("on the live landing page, in 4 days of campaign", "na landing page da live, em 4 dias de campanha", "en la landing page del live, en 4 días de campaña"),
+ ("1 in 4 visitors to the live page signed up", "1 em cada 4 visitantes da página da live se inscreveu", "1 de cada 4 visitantes de la página del live se inscribió"),
+ ("clicks from the blog to the trial, Sep–Nov 2026", "cliques do blog no teste, set–nov 2026", "clics del blog a la prueba, sep–nov 2026"),
+ ("Phase 2 · Leads", "Fase 2 · Leads", "Fase 2 · Leads"),
+ ("One article turned", "Um artigo transformou", "Un artículo convirtió"),
+ ("1 in 4 readers into a lead.", "1 em cada 4 leitores em lead.", "a 1 de cada 4 lectores en lead."),
+ ("The article on the Click to WhatsApp free window is one of the blog's questions. From September 12 to December 10, 2026, 625 of its 2,462 readers became leads. In the same period, a downloadable rich material converted 7.3%.",
+  "O artigo sobre a janela grátis do Click to WhatsApp é uma das perguntas do blog. De 12 de setembro a 10 de dezembro de 2026, 625 dos 2.462 leitores viraram leads. No mesmo período, um material rico para baixar converteu 7,3%.",
+  "El artículo sobre la ventana gratis de Click to WhatsApp es una de las preguntas del blog. Del 12 de septiembre al 10 de diciembre de 2026, 625 de sus 2.462 lectores se volvieron leads. En el mismo período, un material rico descargable convirtió el 7,3%."),
+ ("Lead conversion", "Conversão em lead", "Conversión en lead"),
+ ("625 leads from 2,462 readers of the free window article", "625 leads de 2.462 leitores do artigo da janela grátis", "625 leads de 2.462 lectores del artículo de la ventana gratis"),
+ ("Against rich material", "Contra o material rico", "Frente al material rico"),
+ ("the conversion of the downloadable AI files for education", "a conversão dos arquivos de IA para educação, para baixar", "la conversión de los archivos de IA para educación, descargables"),
+ ("for leads that came through the blog", "nos leads que vieram pelo blog", "en los leads que llegaron por el blog"),
+ ("Readers who became leads", "Leitores que viraram lead", "Lectores que se volvieron lead"),
+ ("Articles that answer a WhatsApp change convert more than a downloadable material.", "Artigos que respondem uma mudança do WhatsApp convertem mais que um material para baixar.", "Los artículos que responden un cambio de WhatsApp convierten más que un material descargable."),
+ ("Free window article", "Artigo da janela grátis", "Artículo de la ventana gratis"),
+ ("Which WhatsApp article", "Artigo qual WhatsApp usar", "Artículo qué WhatsApp usar"),
+ ("Rich material", "Material rico", "Material rico"),
+ ("Users per page in GA4 and leads per material, September 12 to December 10, 2026. Which WhatsApp article: regular WhatsApp, WhatsApp Business or official API, 69 leads from 437 readers. Rich material: AI files for education, 29 leads from 397 readers.",
+  "Usuários por página no GA4 e leads por material, de 12 de setembro a 10 de dezembro de 2026. Artigo qual WhatsApp usar: WhatsApp comum, WhatsApp Business ou API oficial, 69 leads de 437 leitores. Material rico: arquivos de IA para educação, 29 leads de 397 leitores.",
+  "Usuarios por página en GA4 y leads por material, del 12 de septiembre al 10 de diciembre de 2026. Artículo qué WhatsApp usar: WhatsApp común, WhatsApp Business o API oficial, 69 leads de 437 lectores. Material rico: archivos de IA para educación, 29 leads de 397 lectores."),
+ ("The live: in 4 days, 1,680 people signed up on its landing page, 1 in 4 visitors.", "A live: em 4 dias, 1.680 pessoas se inscreveram na landing page, 1 em cada 4 visitantes.", "El live: en 4 días, 1.680 personas se inscribieron en su landing page, 1 de cada 4 visitantes."),
+ ("The blog: leads at R$ 8, and the article on the free window turned 25.4% of its readers into leads, 3.5 times the downloadable rich material. From September to November 2026 it also sent 1,954 clicks to Clint's free trial, measured in Google Analytics.",
+  "O blog: leads a R$ 8, e o artigo da janela grátis transformou 25,4% dos leitores em leads, 3,5 vezes o material rico para baixar. De setembro a novembro de 2026 ele também mandou 1.954 cliques para o teste grátis da Clint, medidos no Google Analytics.",
+  "El blog: leads a R$ 8, y el artículo de la ventana gratis convirtió al 25,4% de sus lectores en leads, 3,5 veces el material rico descargable. De septiembre a noviembre de 2026 también envió 1.954 clics a la prueba gratis de Clint, medidos en Google Analytics."),
+ ("on the live landing page, in 4 days", "na landing page da live, em 4 dias", "en la landing page del live, en 4 días"),
+ ("leads that came through the blog", "leads que vieram pelo blog", "leads que llegaron por el blog"),
+ ("25.4% became leads", "25,4% viraram lead", "25,4% se volvió lead"),
+ ("readers of the free window article", "leitores do artigo da janela grátis", "lectores del artículo de la ventana gratis"),
+ ("from the blog, Sep–Nov 2026, in GA4", "do blog, set–nov 2026, no GA4", "del blog, sep–nov 2026, en GA4"),
+ ("Meta's per-message billing left people who sell on WhatsApp with questions. First a live with 1,680 sign-ups in 4 days, then a blog that answers one question per article: one article turned 25.4% of its readers into&nbsp;leads.",
+  "A cobrança por mensagem da Meta deixou quem vende pelo WhatsApp cheio de dúvidas. Primeiro uma live com 1.680 inscritos em 4 dias, depois um blog que responde uma pergunta por artigo: um artigo transformou 25,4% dos leitores em&nbsp;leads.",
+  "El cobro por mensaje de Meta dejó con dudas a quienes venden por WhatsApp. Primero un live con 1.680 inscritos en 4 días, después un blog que responde una pregunta por artículo: un artículo convirtió al 25,4% de sus lectores en&nbsp;leads."),
+]:
+    PT[en] = pt; ES[en] = es
+_WN2 = {'<b>25.4%</b>': '<b>25,4%</b>', '<b>15.8%</b>': '<b>15,8%</b>', '<b>7.3%</b>': '<b>7,3%</b>', '<b>3.5×</b>': '<b>3,5×</b>'}
+FRAGMENTOS['pt'].update(_WN2); FRAGMENTOS['es'].update(_WN2)
+PT["Goal: leads and clicks on the 7-day free trial"] = "Meta: leads e cliques no teste grátis de 7 dias"
+ES["Goal: leads and clicks on the 7-day free trial"] = "Meta: leads y clics a la prueba gratis de 7 días"
+
+# ------------------------------------------------------------------ WhatsApp Next recontado (12/2026): a live vira contexto, os números são só do blog
+for en, pt, es in [
+ ("@After a live about WhatsApp's new billing, two signals showed the topic was what brought Clint's buyers in. The blog that came out of it: leads at R$ 8, one article that turned 25.4% of its readers into leads and 1,954 clicks to the free trial.",
+  "Depois de uma live sobre a nova cobrança do WhatsApp, dois sinais mostraram que o tema era o que trazia os compradores da Clint. O blog que nasceu disso: leads a R$ 8, um artigo que transformou 25,4% dos leitores em leads e 1.954 cliques no teste grátis.",
+  "Después de un live sobre el nuevo cobro de WhatsApp, dos señales mostraron que el tema era lo que traía a los compradores de Clint. El blog que nació de eso: leads a R$ 8, un artículo que convirtió al 25,4% de sus lectores en leads y 1.954 clics a la prueba gratis."),
+ ("From the questions about WhatsApp", "Das dúvidas sobre o WhatsApp", "De las dudas sobre WhatsApp"),
+ ("Meta changed how WhatsApp charges for messages, and people who sell on WhatsApp were lost. After a live on the topic, two signals showed the interest was bigger than one event: the questions kept coming, and in Meta Ads the creatives that converted best were the WhatsApp ones. So I designed a blog that answers one question per article and ends in Clint's 7-day free trial.",
+  "A Meta mudou a forma de cobrar as mensagens do WhatsApp, e quem vende pelo WhatsApp ficou perdido. Depois de uma live sobre o tema, dois sinais mostraram que o interesse era maior que um evento: as dúvidas não paravam, e no Meta Ads os criativos que mais convertiam eram os de WhatsApp. Então desenhei um blog que responde uma pergunta por artigo e termina no teste grátis de 7 dias da Clint.",
+  "Meta cambió la forma de cobrar los mensajes de WhatsApp, y quienes venden por WhatsApp quedaron perdidos. Después de un live sobre el tema, dos señales mostraron que el interés era mayor que un evento: las dudas no paraban, y en Meta Ads los creativos que más convertían eran los de WhatsApp. Así que diseñé un blog que responde una pregunta por artículo y termina en la prueba gratis de 7 días de Clint."),
+ ("Product designer, end to end: strategy, identity, blog, content design and motion.", "Product designer de ponta a ponta: estratégia, identidade, blog, content design e motion.", "Product designer de punta a punta: estrategia, identidad, blog, content design y motion."),
+ ("A blog in three languages that answers one WhatsApp question per article and leads to the free trial.", "Um blog em três idiomas que responde uma pergunta sobre WhatsApp por artigo e leva ao teste grátis.", "Un blog en tres idiomas que responde una pregunta sobre WhatsApp por artículo y lleva a la prueba gratis."),
+ ("Leads at R$ 8, one article that turned 25.4% of its readers into leads and 1,954 clicks to the free trial since September.", "Leads a R$ 8, um artigo que transformou 25,4% dos leitores em leads e 1.954 cliques no teste grátis desde setembro.", "Leads a R$ 8, un artículo que convirtió al 25,4% de sus lectores en leads y 1.954 clics a la prueba gratis desde septiembre."),
+ ("See what we noticed", "Ver o que percebemos", "Ver lo que notamos"),
+ ("After the live", "Depois da live", "Después del live"),
+ ("A live on September 22 explained the change. When it ended, the questions kept coming: what changes, how much it costs, which WhatsApp to use.", "Uma live em 22 de setembro explicou a mudança. Quando ela acabou, as dúvidas continuaram: o que muda, quanto custa, qual WhatsApp usar.", "Un live el 22 de septiembre explicó el cambio. Cuando terminó, las dudas siguieron: qué cambia, cuánto cuesta, qué WhatsApp usar."),
+ ("In the ads", "Nos anúncios", "En los anuncios"),
+ ("In Meta Ads, the creatives that converted best were the WhatsApp ones. The topic itself was bringing buyers in.", "No Meta Ads, os criativos que mais convertiam eram os de WhatsApp. O próprio tema trazia os compradores.", "En Meta Ads, los creativos que más convertían eran los de WhatsApp. El propio tema traía a los compradores."),
+ ("The blog", "O blog", "El blog"),
+ ("What we noticed", "O que percebemos", "Lo que notamos"),
+ ("Two signals.", "Dois sinais.", "Dos señales."),
+ ("One decision.", "Uma decisão.", "Una decisión."),
+ ("The live had a date. What came after it showed that WhatsApp was the topic that brought Clint's buyers in, and that this interest had no date.", "A live tinha data. O que veio depois dela mostrou que WhatsApp era o tema que trazia os compradores da Clint, e que esse interesse não tinha data.", "El live tenía fecha. Lo que vino después mostró que WhatsApp era el tema que traía a los compradores de Clint, y que ese interés no tenía fecha."),
+ ("Signal 1 · after the live", "Sinal 1 · depois da live", "Señal 1 · después del live"),
+ ("The questions didn't stop.", "As dúvidas não pararam.", "Las dudas no pararon."),
+ ("When the live ended, people kept asking the same things: what changes in October, how much each message costs, which WhatsApp to use.", "Quando a live acabou, as pessoas continuaram perguntando as mesmas coisas: o que muda em outubro, quanto custa cada mensagem, qual WhatsApp usar.", "Cuando terminó el live, la gente siguió preguntando lo mismo: qué cambia en octubre, cuánto cuesta cada mensaje, qué WhatsApp usar."),
+ ("Signal 2 · Meta Ads", "Sinal 2 · Meta Ads", "Señal 2 · Meta Ads"),
+ ("WhatsApp creatives converted best.", "Os criativos de WhatsApp convertiam mais.", "Los creativos de WhatsApp convertían más."),
+ ("In performance, the ads that converted best were the ones that talked about WhatsApp. The topic was doing the work.", "Em performance, os anúncios que mais convertiam eram os que falavam de WhatsApp. O tema fazia o trabalho.", "En performance, los anuncios que más convertían eran los que hablaban de WhatsApp. El tema hacía el trabajo."),
+ ("The decision · from September 2026", "A decisão · a partir de setembro de 2026", "La decisión · desde septiembre de 2026"),
+ ("A blog", "Um blog", "Un blog"),
+ ("From the question", "Da dúvida", "De la duda"),
+ ("Five steps, each one shown with the real screens.", "Cinco passos, cada um mostrado com as telas reais.", "Cinco pasos, cada uno mostrado con las pantallas reales."),
+ ("The blog · Google Analytics", "O blog · Google Analytics", "El blog · Google Analytics"),
+ ("The blog · Leads", "O blog · Leads", "El blog · Leads"),
+ ("The blog grew after the live was over: three times more clicks in October.", "O blog cresceu depois que a live acabou: três vezes mais cliques em outubro.", "El blog creció después de que terminó el live: tres veces más clics en octubre."),
+ ("The invitation to the free trial comes after the answer, never before.", "O convite para o teste grátis vem depois da resposta, nunca antes.", "La invitación a la prueba gratis llega después de la respuesta, nunca antes."),
+ ("One topic,", "Um tema,", "Un tema,"),
+ ("one blog that converts.", "um blog que converte.", "un blog que convierte."),
+ ("The live showed where the interest was. The blog turned that interest into leads.", "A live mostrou onde estava o interesse. O blog transformou esse interesse em leads.", "El live mostró dónde estaba el interés. El blog convirtió ese interés en leads."),
+ ("Leads came in at R$ 8, and the article on the free window turned 25.4% of its readers into leads, 3.5 times the downloadable rich material. From September to November 2026 the blog also sent 1,954 clicks to Clint's free trial, measured in Google Analytics.",
+  "Os leads chegaram a R$ 8, e o artigo da janela grátis transformou 25,4% dos leitores em leads, 3,5 vezes o material rico para baixar. De setembro a novembro de 2026 o blog também mandou 1.954 cliques para o teste grátis da Clint, medidos no Google Analytics.",
+  "Los leads llegaron a R$ 8, y el artículo de la ventana gratis convirtió al 25,4% de sus lectores en leads, 3,5 veces el material rico descargable. De septiembre a noviembre de 2026 el blog también envió 1.954 clics a la prueba gratis de Clint, medidos en Google Analytics."),
+ ("The lesson: when a topic keeps bringing people in, give it a place that stays, not an event that ends.", "A lição: quando um tema continua trazendo gente, dê a ele um lugar que fica, não um evento que acaba.", "La lección: cuando un tema sigue trayendo gente, dale un lugar que se queda, no un evento que termina."),
+ ("3.1× in October", "3,1× em outubro", "3,1× en octubre"),
+ ("trial clicks over September, from 475 to 1,475", "cliques no teste sobre setembro, de 475 para 1.475", "clics a la prueba sobre septiembre, de 475 a 1.475"),
+ ("After a live on Meta's new billing, the questions kept coming and the WhatsApp ads converted best. So I designed a blog that answers one question per article: one article turned 25.4% of its readers into&nbsp;leads.",
+  "Depois de uma live sobre a nova cobrança da Meta, as dúvidas não pararam e os anúncios de WhatsApp eram os que mais convertiam. Então desenhei um blog que responde uma pergunta por artigo: um artigo transformou 25,4% dos leitores em&nbsp;leads.",
+  "Después de un live sobre el nuevo cobro de Meta, las dudas no pararon y los anuncios de WhatsApp eran los que más convertían. Así que diseñé un blog que responde una pregunta por artículo: un artículo convirtió al 25,4% de sus lectores en&nbsp;leads."),
+ ("WhatsApp Next: after a live, two signals showed that WhatsApp was the topic that brought Clint’s buyers in. So I designed a blog in three languages that answers one question per article and ends in the free&nbsp;trial.",
+  "WhatsApp Next: depois de uma live, dois sinais mostraram que WhatsApp era o tema que trazia os compradores da Clint. Então desenhei um blog em três idiomas que responde uma pergunta por artigo e termina no teste&nbsp;grátis.",
+  "WhatsApp Next: después de un live, dos señales mostraron que WhatsApp era el tema que traía a los compradores de Clint. Así que diseñé un blog en tres idiomas que responde una pregunta por artículo y termina en la prueba&nbsp;gratis."),
+ ("From September 2026", "A partir de setembro de 2026", "Desde septiembre de 2026"),
+ ("Identity, blog, content design and motion", "Identidade, blog, content design e motion", "Identidad, blog, content design y motion"),
+ ("After the live, the questions kept coming, and in Meta Ads the WhatsApp creatives were the ones that converted&nbsp;best.", "Depois da live, as dúvidas continuaram, e no Meta Ads os criativos de WhatsApp eram os que mais&nbsp;convertiam.", "Después del live, las dudas siguieron, y en Meta Ads los creativos de WhatsApp eran los que más&nbsp;convertían."),
+ ("Identity, blog, content design and motion, end to&nbsp;end.", "Identidade, blog, content design e motion, de ponta a&nbsp;ponta.", "Identidad, blog, content design y motion, de punta a&nbsp;punta."),
+ ("Motion", "Motion", "Motion"),
+ ("Animated SVG that shows the change happening, light and&nbsp;accessible.", "SVG animado que mostra a mudança acontecendo, leve e&nbsp;acessível.", "SVG animado que muestra el cambio sucediendo, liviano y&nbsp;accesible."),
+ ("Path to the trial", "Caminho até o teste", "Camino a la prueba"),
+ ("Every article ends in the 7-day free trial, each link&nbsp;tracked.", "Todo artigo termina no teste grátis de 7 dias, cada link&nbsp;rastreado.", "Cada artículo termina en la prueba gratis de 7 días, cada enlace&nbsp;rastreado."),
+ ("per lead from the blog", "por lead vindo do blog", "por lead desde el blog"),
+ ("of the free window article’s readers became leads", "dos leitores do artigo da janela grátis viraram lead", "de los lectores del artículo de la ventana gratis se volvieron lead"),
+]:
+    PT[en] = pt; ES[en] = es
+PT["Meta changed how WhatsApp charges for messages. After a live on the topic, the questions kept coming and the WhatsApp ads were the ones that converted best. So I designed a blog that answers one question per article and ends in Clint's 7-day free trial."] = "A Meta mudou a forma de cobrar as mensagens do WhatsApp. Depois de uma live sobre o tema, as dúvidas não pararam e os anúncios de WhatsApp eram os que mais convertiam. Então desenhei um blog que responde uma pergunta por artigo e termina no teste grátis de 7 dias da Clint."
+ES["Meta changed how WhatsApp charges for messages. After a live on the topic, the questions kept coming and the WhatsApp ads were the ones that converted best. So I designed a blog that answers one question per article and ends in Clint's 7-day free trial."] = "Meta cambió la forma de cobrar los mensajes de WhatsApp. Después de un live sobre el tema, las dudas no pararon y los anuncios de WhatsApp eran los que más convertían. Así que diseñé un blog que responde una pregunta por artículo y termina en la prueba gratis de 7 días de Clint."

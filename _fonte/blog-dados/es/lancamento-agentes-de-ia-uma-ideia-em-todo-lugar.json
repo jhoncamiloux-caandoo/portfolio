@@ -1,0 +1,139 @@
+{
+ "title": "Una idea en todas partes: cómo lanzamos los agentes de IA de Clint",
+ "description": "Cómo una frase, “Tú piensas, Clint hace”, se volvió sesión de fotos, 7 videos cortos, landing page, folleto y el stand en Hotmart FIRE, y qué mostró el anuncio de prueba.",
+ "updateNote": "",
+ "summary": [
+  "Los agentes de IA son difíciles de explicar. El lanzamiento lo resolvió con una sola escena: la persona pide, la IA hace.",
+  "La misma escena llegó a 6 puntos de contacto: fotos, 7 videos cortos, landing page, folleto, stand y regalos.",
+  "Los colores de la marca entraron en la propia foto, en la ropa y en los objetos, no solo en el layout.",
+  "El anuncio de prueba de los agentes (VD529) trajo 31 agendamientos a R$ 85 cada uno, el menor costo entre los creativos grandes de noviembre de 2026."
+ ],
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Lanzar agentes de IA tiene un problema de partida: el producto hace mucho. En Clint, los agentes venden por WhatsApp, arman embudos, responden dudas y agendan reuniones, dentro de un CRM con automatizaciones y campañas. El lanzamiento tenía que entenderse en segundos, en cualquier lugar donde alguien encontrara la marca, y estar listo en poco tiempo."
+  },
+  {
+   "type": "p",
+   "text": "Hice la dirección visual y el diseño del lanzamiento, del concepto al evento. La decisión que guió todo lo demás fue no explicar el producto pieza por pieza, sino repetir una escena."
+  },
+  {
+   "type": "h2",
+   "text": "Empezar por una frase"
+  },
+  {
+   "type": "p",
+   "text": "Todo partió de la firma “Tú piensas, Clint hace”. La idea detrás es que no configuras el CRM, conversas con él. Si la frase es esa, la imagen también tiene que serlo: una persona pide, la IA responde."
+  },
+  {
+   "type": "quote",
+   "text": "Olvídate de configurar. Empieza a pedir."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "La persona pide, la IA hace: la misma conversación en cada pieza",
+    "Globos de conversación como firma visual",
+    "El sello de la IA en lugar de un robot genérico"
+   ]
+  },
+  {
+   "type": "h2",
+   "text": "Poner la marca dentro de la foto"
+  },
+  {
+   "type": "p",
+   "text": "En la sesión, los colores de Clint entraron en la escena: tejido lila, celular morado, vaso morado y luz natural. Así la marca no depende de un layout sobre la imagen. Ya está en la foto, y cada recorte se reconoce incluso sin logo."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-feed.jpg",
+   "width": 1000,
+   "height": 1250,
+   "alt": "Post de feed del lanzamiento: persona de lila con un celular morado y globos de conversación sobre la foto",
+   "caption": "Personas reales, la paleta de la marca en la ropa y globos de vidrio sobre la foto."
+  },
+  {
+   "type": "h2",
+   "text": "Una estructura para todos los videos"
+  },
+  {
+   "type": "p",
+   "text": "Los 7 videos cortos siguen los mismos cinco tiempos: la persona, el pedido escrito en la barra de la IA, el sello pensando, la respuesta real del CRM y la firma. Solo cambia el pedido: un ranking de vendedores, un embudo para un curso online, un comparativo de dos meses, un gráfico con los motivos de pérdida. Con la estructura fija, la campaña se reconocía antes de leer nada, en el feed (4:5) y en las stories (9:16)."
+  },
+  {
+   "type": "video",
+   "items": [
+    {
+     "src": "/cases/clint/videos/cria-um-funil.mp4",
+     "poster": "/cases/clint/videos/cria-um-funil.jpg",
+     "label": "Video: crear un embudo de ventas para un curso online"
+    }
+   ],
+   "caption": "Uno de los 7 videos. El pedido: “Crea un embudo de ventas para un curso online”."
+  },
+  {
+   "type": "h2",
+   "text": "La landing page sigue la conversación"
+  },
+  {
+   "type": "p",
+   "text": "La landing page abre con la misma modelo y los mismos globos, y promete el agente vendiendo por WhatsApp en 5 minutos. Tres pasos (contar, definir, publicar), un agente para cada función (SDR, vendedor, soporte, recepcionista y agendador) y un botón que abre una conversación en WhatsApp. Se construyó con el design system de Clint, el mismo de las otras páginas."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-lp.jpg",
+   "width": 1440,
+   "height": 900,
+   "alt": "Landing page de los agentes de IA de Clint, con la promesa de vender por WhatsApp en 5 minutos",
+   "caption": "La landing page usa la misma persona y los mismos globos de los anuncios."
+  },
+  {
+   "type": "h2",
+   "text": "Fuera de la pantalla, en Hotmart FIRE"
+  },
+  {
+   "type": "p",
+   "text": "En el evento la campaña se volvió objeto: un folleto de 44 × 26 cm en tres pliegues con barniz localizado, cordones, kits y las chaquetas del equipo con “Foco en la misión · We are Clint”. El folleto explica la IA con los mismos globos de los anuncios, y la charla en el Escenario Business llevó la chaqueta al escenario."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-folder-mockup.jpg",
+   "width": 1800,
+   "height": 1200,
+   "alt": "Folleto de tres pliegues del lanzamiento, con globos de conversación y la firma de la campaña",
+   "caption": "El folleto del stand habla el mismo idioma que los anuncios."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/lanc-palestra-palco.jpg",
+   "width": 1600,
+   "height": 1068,
+   "alt": "Charla de Clint sobre agentes de IA en el Escenario Business de Hotmart FIRE",
+   "caption": "La charla en el Escenario Business, con la chaqueta de la campaña."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que mostró la prueba pagada"
+  },
+  {
+   "type": "p",
+   "text": "El anuncio de prueba de los agentes de IA (VD529) trajo 31 agendamientos a R$ 85 cada uno. Fue el menor costo por agendamiento entre los creativos grandes de noviembre de 2026. Es una prueba, no la campaña entera, así que leo este número como señal de que la escena funciona en medios pagados, no como el resultado final del lanzamiento."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que llevaría al próximo lanzamiento"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Escribir la frase antes de diseñar cualquier pieza. La frase decide la imagen.",
+    "Poner la marca dentro de la escena, no solo encima.",
+    "Fijar la estructura de los videos y variar solo el pedido.",
+    "Construir todo sobre el design system, para que la landing page salga en el mismo plazo que las piezas.",
+    "Medir el lanzamiento por agendamiento y costo desde el primer anuncio."
+   ]
+  }
+ ],
+ "slug": "lancamento-agentes-de-ia-uma-ideia-em-todo-lugar"
+}

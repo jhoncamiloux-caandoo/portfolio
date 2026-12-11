@@ -1,0 +1,131 @@
+{
+ "title": "Herramientas que responden antes de pedir: lo que mostraron 90 días de datos",
+ "description": "Calculadoras y diagnósticos hechos con IA para responder dudas reales y alimentar la base con datos de quien los usa. Cerca de 2.900 usuarios orgánicos en 90 días, y lo que aún falta medir.",
+ "updateNote": "",
+ "summary": [
+  "Las herramientas nacieron para consulta: responder una duda real y alimentar la base con datos de quien las usa, no para convertir en el momento.",
+  "En 90 días (del 12/sep al 10/dic/2026) tuvieron cerca de 2.900 usuarios orgánicos, sin medios pagados, sumando los dominios en GA4.",
+  "La calculadora de costo de la API Oficial fue la más usada: 614 personas, 1.940 visualizaciones y cerca de 3 páginas por persona.",
+  "La conversión aún no se mide: la etiqueta de GA4 registra solo la primera pantalla. El próximo paso es medir inicio, resultado y lead en cada herramienta."
+ ],
+ "blocks": [
+  {
+   "type": "p",
+   "text": "La mayoría de los formularios pide algo antes de entregar nada. En Clint quise invertir ese orden: calculadoras y diagnósticos que responden una pregunta que el cliente ya le hace al equipo comercial, con los números del propio visitante, y solo después piden un contacto."
+  },
+  {
+   "type": "p",
+   "text": "El objetivo no era convertir en el momento. Era servir de consulta para quien está decidiendo y alimentar la base con datos de quien las usa: el segmento, el tamaño del equipo, dónde se traba el proceso."
+  },
+  {
+   "type": "quote",
+   "text": "Ser útil antes de pedir nada."
+  },
+  {
+   "type": "h2",
+   "text": "Una pregunta por herramienta"
+  },
+  {
+   "type": "p",
+   "text": "Cada herramienta nace de una duda que aparece en las conversaciones de venta. Si la respuesta ayuda a alguien a decidir, vale la pena construirla. Algunas de las que están en línea:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Calculadora de costo de la API Oficial de WhatsApp: ¿cuánto voy a pagar con el cobro por mensaje?",
+    "Guía de plantillas Utility: ¿qué mensaje puedo enviar y en qué categoría entra?",
+    "Calculadora IA vs SDR: ¿cuánto cuesta un agente de IA comparado con contratar a alguien?",
+    "Score de eficiencia para clínicas: ¿dónde se traba mi clínica al convertir pacientes?",
+    "Calculadora de matrículas perdidas: ¿cuántas matrículas deja escapar WhatsApp cada mes?"
+   ]
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/ferramenta-calculadora.jpg",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Calculadora de matrículas perdidas, con preguntas en rangos y el resultado destacado",
+   "caption": "Una pregunta por pantalla, rangos en lugar de números exactos y el resultado antes de cualquier registro."
+  },
+  {
+   "type": "h2",
+   "text": "Preguntar poco, mostrar el número que importa"
+  },
+  {
+   "type": "p",
+   "text": "Las reglas de interfaz fueron las mismas en todas. Una pregunta por pantalla, con el progreso siempre visible. Rangos como “hasta 50” en lugar de números exactos, con un campo exacto para quien lo sabe. “De cada 10” en lugar de porcentaje. Y ningún registro hasta el resultado."
+  },
+  {
+   "type": "p",
+   "text": "El resultado viene primero y se llama estimación, no previsión. El escenario por defecto es el conservador y el método está publicado en la página. Después, el plan completo llega por WhatsApp, enviado por el agente de IA de Clint, y las respuestas entran al CRM como campos del lead."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/ferramenta-clinicas.jpg",
+   "width": 1440,
+   "height": 900,
+   "alt": "Score de eficiencia para clínicas, con el quiz y el informe",
+   "caption": "El score de clínicas: quiz, score y un informe gratis."
+  },
+  {
+   "type": "h2",
+   "text": "Construir rápido, sobre el sistema"
+  },
+  {
+   "type": "p",
+   "text": "Construí las herramientas con desarrollo asistido por IA en Lovable, Claude Code y Codex, sobre los mismos tokens y componentes de las landing pages de Clint, y conecté todo al CRM con webhooks. Cada una tiene un modo de prueba, para que ningún lead se envíe por error. De la idea a la página en línea tomaba días."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que mostraron 90 días de datos"
+  },
+  {
+   "type": "p",
+   "text": "Saqué los números del 12 de septiembre al 10 de diciembre de 2026 en GA4 y en las etiquetas de ActiveCampaign. Sumando los dominios, las herramientas tuvieron cerca de 2.900 usuarios y 4.540 visualizaciones, todos orgánicos, sin medios pagados. La suma es por dominio, así que quien usó dos herramientas cuenta dos veces."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Calculadora de costo de la API Oficial: 614 usuarios, 1.940 visualizaciones y 23 segundos de interacción media. La más usada, con cerca de 3 páginas por persona.",
+    "Guía de plantillas Utility: 329 usuarios y 31 segundos, el mayor tiempo de lectura.",
+    "Score de clínicas, con tres direcciones sumadas: 736 usuarios.",
+    "Score para infoproductores: 428 usuarios. Calculadora IA vs SDR: 418 usuarios.",
+    "En el sitio principal, cada quiz iniciado llevó en promedio a 4,6 pasos, y 15 de los 20 rayos X completados salieron calificados (75%)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "La calculadora de la API Oficial trata el mismo tema que los artículos que más convierten en el blog de Clint: costos y reglas de WhatsApp. No es casualidad que sea la más usada."
+  },
+  {
+   "type": "h2",
+   "text": "Lo que aún no puedo afirmar"
+  },
+  {
+   "type": "p",
+   "text": "No puedo decir cuántos leads generaron las herramientas. En GA4 la etiqueta se dispara en la primera pantalla y no sigue lo que la persona hace después, por eso varias aparecen con 0 segundos. Eso significa “no medido”, no “nadie la usó”: un quiz respondido no dura cero segundos. Y los leads de las herramientas más nuevas van directo al CRM de Clint, que no entra en este análisis."
+  },
+  {
+   "type": "p",
+   "text": "Por eso este texto es un artículo y no un case con resultado de conversión. El alcance está medido, el uso en parte, la conversión todavía no."
+  },
+  {
+   "type": "h2",
+   "text": "El próximo paso"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Disparar tres eventos en todas las herramientas (ferramenta_inicio, ferramenta_resultado y ferramenta_lead), con el nombre de la herramienta como parámetro, para ver el embudo de cada una.",
+    "Cruzar con el CRM cuántos leads llegaron por herramienta.",
+    "Unir las tres direcciones del score de clínicas en una sola.",
+    "Poner la calculadora de la API Oficial dentro del artículo de costos de WhatsApp, el tema que más convierte."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "La lección vale para cualquier herramienta de growth: decidir qué se va a medir antes de publicar. Ser útil primero funcionó para atraer gente. Medir desde el primer día es lo que convierte eso en un resultado que se puede mostrar."
+  }
+ ],
+ "slug": "ferramentas-que-respondem-antes-de-pedir"
+}

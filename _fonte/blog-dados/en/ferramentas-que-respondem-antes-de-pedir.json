@@ -1,0 +1,131 @@
+{
+ "title": "Tools that answer before they ask: what 90 days of data showed",
+ "description": "Calculators and diagnostics built with AI to answer real questions and feed the base with data about who uses them. About 2,900 organic users in 90 days, and what is still not measured.",
+ "updateNote": "",
+ "summary": [
+  "The tools were made for reference: answer a real question and feed the base with data about who uses them, not to convert on the spot.",
+  "In 90 days (Sep 12 to Dec 10, 2026) they had about 2,900 organic users, with no paid media, adding up the domains in GA4.",
+  "The Official API cost calculator was the most used: 614 people, 1,940 views and about 3 pages per person.",
+  "Conversion is not measured yet: the GA4 tag records only the first screen. The next step is to measure start, result and lead in every tool."
+ ],
+ "blocks": [
+  {
+   "type": "p",
+   "text": "Most forms ask for something before giving anything back. At Clint I wanted to flip that order: calculators and diagnostics that answer a question customers already ask sales, with the visitor's own numbers, and only then ask for a contact."
+  },
+  {
+   "type": "p",
+   "text": "The goal was not to convert on the spot. It was to be a reference for people deciding, and to feed the base with data about who uses the tools: the segment, the team size, where the process gets stuck."
+  },
+  {
+   "type": "quote",
+   "text": "Be useful before asking for anything."
+  },
+  {
+   "type": "h2",
+   "text": "One question per tool"
+  },
+  {
+   "type": "p",
+   "text": "Each tool starts from a question that comes up in sales conversations. If the answer helps someone decide, it is worth building. Some of the ones that are live:"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "WhatsApp Official API cost calculator: how much will I pay with per-message billing?",
+    "Utility templates guide: which message can I send, and which category does it fall into?",
+    "AI vs SDR calculator: how much does an AI agent cost compared with hiring someone?",
+    "Efficiency score for clinics: where does my clinic get stuck when converting patients?",
+    "Lost enrolments calculator: how many enrolments does WhatsApp let slip each month?"
+   ]
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/ferramenta-calculadora.jpg",
+   "width": 1600,
+   "height": 1000,
+   "alt": "Lost enrolments calculator, with questions in ranges and the result highlighted",
+   "caption": "One question per screen, ranges instead of exact numbers and the result before any sign-up."
+  },
+  {
+   "type": "h2",
+   "text": "Ask little, show the number that matters"
+  },
+  {
+   "type": "p",
+   "text": "The interface rules were the same in every tool. One question per screen, with progress always visible. Ranges like “up to 50” instead of exact numbers, with an exact field for those who know. “Out of 10” instead of percentages. And no sign-up until the result."
+  },
+  {
+   "type": "p",
+   "text": "The result comes first and is called an estimate, not a forecast. The default scenario is the conservative one and the method is published on the page. Then the full plan arrives on WhatsApp, sent by Clint's AI agent, and the answers go into the CRM as lead fields."
+  },
+  {
+   "type": "figure",
+   "src": "/cases/clint/ferramenta-clinicas.jpg",
+   "width": 1440,
+   "height": 900,
+   "alt": "Efficiency score for clinics, with the quiz and the report",
+   "caption": "The clinics score: quiz, score and a free report."
+  },
+  {
+   "type": "h2",
+   "text": "Build fast, on the system"
+  },
+  {
+   "type": "p",
+   "text": "I built the tools with AI-assisted development in Lovable, Claude Code and Codex, on the same tokens and components as Clint's landing pages, and connected them to the CRM through webhooks. Each one has a test mode, so no lead is sent by mistake. From idea to live page took days."
+  },
+  {
+   "type": "h2",
+   "text": "What 90 days of data showed"
+  },
+  {
+   "type": "p",
+   "text": "I pulled the numbers from September 12 to December 10, 2026 in GA4 and in the ActiveCampaign tags. Adding up the domains, the tools had about 2,900 users and 4,540 views, all organic, with no paid media. The sum is per domain, so someone who used two tools counts twice."
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Official API cost calculator: 614 users, 1,940 views and 23 seconds of average engagement. The most used, with about 3 pages per person.",
+    "Utility templates guide: 329 users and 31 seconds, the longest reading time.",
+    "Clinics score, three addresses added up: 736 users.",
+    "Score for course creators: 428 users. AI vs SDR calculator: 418 users.",
+    "On the main site, each quiz started led to 4.6 steps on average, and 15 of the 20 completed X-rays came out qualified (75%)."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The Official API calculator covers the same topic as the best-converting articles on Clint's blog: WhatsApp costs and rules. It is no coincidence that it is the most used."
+  },
+  {
+   "type": "h2",
+   "text": "What I cannot claim yet"
+  },
+  {
+   "type": "p",
+   "text": "I can't say how many leads the tools generated. In GA4 the tag fires on the first screen and doesn't follow what people do next, which is why several show 0 seconds. That means “not measured”, not “nobody used it”: a completed quiz doesn't take zero seconds. And leads from the newer tools go straight into Clint's CRM, which is not part of this report."
+  },
+  {
+   "type": "p",
+   "text": "That is why this is an article and not a case with a conversion result. Reach is measured, usage partly, conversion not yet."
+  },
+  {
+   "type": "h2",
+   "text": "The next step"
+  },
+  {
+   "type": "ul",
+   "items": [
+    "Fire three events in every tool (ferramenta_inicio, ferramenta_resultado and ferramenta_lead), with the tool name as a parameter, to see the funnel of each one.",
+    "Check in the CRM how many leads came from each tool.",
+    "Merge the three addresses of the clinics score into one.",
+    "Put the Official API calculator inside the WhatsApp costs article, the topic that converts best."
+   ]
+  },
+  {
+   "type": "p",
+   "text": "The lesson applies to any growth tool: decide what will be measured before publishing. Being useful first worked to bring people in. Measuring from day one is what turns that into a result you can show."
+  }
+ ],
+ "slug": "ferramentas-que-respondem-antes-de-pedir"
+}

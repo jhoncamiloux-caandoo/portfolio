@@ -16,6 +16,7 @@ O que faz:
 Depois de montar, dá para editar o index.html direto; rode o script de novo só se mexer em _fonte/pagina.html.
 """
 import colorsys
+import json
 import re
 import sys
 from pathlib import Path
@@ -309,9 +310,7 @@ PAGINAS = {
     'site': ('case-site.html', {'en': 'case-website.html', 'pt': 'case-site.html', 'es': 'case-sitio-web.html'}),
     'xpert': ('case-xpert.html', {'en': 'case-xpert.html', 'pt': 'case-xpert-pt.html', 'es': 'case-xpert-es.html'}),
     'scale': ('case-scale.html', {'en': 'case-scale.html', 'pt': 'case-scale-pt.html', 'es': 'case-scale-es.html'}),
-    'lancamento': ('case-lancamento.html', {'en': 'case-launch.html', 'pt': 'case-lancamento.html', 'es': 'case-lanzamiento.html'}),
     'criativos': ('case-criativos.html', {'en': 'case-creatives.html', 'pt': 'case-criativos.html', 'es': 'case-creativos.html'}),
-    'ferramentas': ('case-ferramentas.html', {'en': 'case-tools.html', 'pt': 'case-ferramentas.html', 'es': 'case-herramientas.html'}),
 }
 
 
@@ -348,7 +347,7 @@ def preparar(fonte, capas):
     fonte = re.sub(r'<!--heroi-->(.*?)<!--/heroi-->', camada_clara, fonte, flags=re.S)
     fonte = re.sub(r'<!--cid:(\w+)-->(.*?)<!--/cid-->', com_escopo, fonte, flags=re.S)
     sobra = [x for x in re.findall(r'\{\{[^}]*\}\}|<!--/?(?:cid|heroi)', fonte)
-             if x not in ('{{idiomas}}', '{{alternates}}') and not x.startswith(('{{link:', '{{blog:'))]
+             if x not in ('{{idiomas}}', '{{alternates}}', '{{og-imagem}}', '{{jsonld}}') and not x.startswith(('{{link:', '{{blog:', '{{artigo:'))]
     if sobra:
         raise SystemExit(f'marcadores sobrando: {sobra[:5]}')
     return fonte
@@ -379,15 +378,63 @@ def sem_html(html):
         return f'{m.group(1)}{"./" if nome == "index" else nome}{resto}"'
     return re.sub(r'((?:href)=")([\w-]+)\.html(#[^"]*)?"', troca, html)
 
+# ------------------------------------------------------------------ 3b. marcadores resolvidos depois da tradução
+# {{artigo:slug}}: título do artigo do blog no idioma da página. {{og-imagem}} e {{jsonld}}: só na home.
+CONTATOS = {
+    'linkedin': 'https://www.linkedin.com/in/jhon-camilo-rios/',
+    'behance': 'https://www.behance.net/CamiloRiosQuintero',
+    'medium': 'https://medium.com/@jhoncamiloux',
+}
+DESCRICAO_PESSOA = {
+    'en': 'Senior Product Designer for growth and AI, now at Clint in Florianópolis, Brazil. 10+ years in digital design: SaaS product design, design systems, conversion and AI-assisted prototyping.',
+    'pt': 'Senior Product Designer de growth e IA, hoje na Clint, em Florianópolis. Mais de 10 anos em design digital: product design para SaaS, design systems, conversão e prototipação com IA.',
+    'es': 'Senior Product Designer de growth e IA, hoy en Clint, en Florianópolis, Brasil. Más de 10 años en diseño digital: product design para SaaS, design systems, conversión y prototipado con IA.',
+}
+
+
+def titulo_artigo(slug, idioma):
+    dados = RAIZ / '_fonte' / 'blog-dados'
+    if idioma == 'pt':
+        return next(a['title'] for a in json.loads((dados / 'pt.json').read_text(encoding='utf-8')) if a['slug'] == slug)
+    return json.loads((dados / idioma / f'{slug}.json').read_text(encoding='utf-8'))['title']
+
+
+def extras(html, idioma, pagina):
+    from blog import SITE
+    import html as h
+    html = re.sub(r'\{\{artigo:([\w-]+)\}\}', lambda m: h.escape(titulo_artigo(m.group(1), idioma), quote=False), html)
+    if pagina != 'home':
+        return html
+    imagem = f'{SITE}assets/img/og-home.jpg'
+    og = (f'<meta property="og:image" content="{imagem}"><meta property="og:image:width" content="1200">'
+          f'<meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">'
+          f'<meta property="og:site_name" content="Jhon Camilo Rios">')
+    url = SITE + PAGINAS['home'][1][idioma].replace('index.html', '').replace('.html', '')
+    pessoa = {
+        '@context': 'https://schema.org', '@type': 'ProfilePage', 'url': url, 'inLanguage': IDIOMAS[idioma]['lang'],
+        'mainEntity': {
+            '@type': 'Person', 'name': 'Jhon Camilo Rios', 'alternateName': 'Camilo Rios',
+            'jobTitle': 'Senior Product Designer', 'description': DESCRICAO_PESSOA[idioma],
+            'worksFor': {'@type': 'Organization', 'name': 'Clint', 'url': 'https://useclint.com'},
+            'homeLocation': {'@type': 'Place', 'name': 'Florianópolis, Brazil'},
+            'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidad Tecnológica de Pereira'},
+            'image': f'{SITE}assets/img/camilo.png', 'url': url, 'email': 'mailto:jhoncamiloux@gmail.com',
+            'knowsAbout': ['Product design', 'Growth design', 'Conversion rate optimization', 'UX research', 'Design systems', 'AI products', 'AI-assisted prototyping', 'Creative strategy'],
+            'sameAs': list(CONTATOS.values()),
+        },
+    }
+    ld = '<script type="application/ld+json">' + json.dumps(pessoa, ensure_ascii=False) + '</script>'
+    return html.replace('{{og-imagem}}', og).replace('{{jsonld}}', ld)
+
 
 def montar_pagina():
-    casa = (RAIZ / '_fonte' / 'pagina.html').read_text(encoding='utf-8')
+    casa = (RAIZ / '_fonte' / 'pagina.html').read_text(encoding='utf-8') + (RAIZ / '_fonte' / 'capas.html').read_text(encoding='utf-8')
     # Capas da página de cases: as mesmas telas desenhadas dos itens do acordeão da home.
     capas = {k: v for k, v in re.findall(r'<!--mock:(\w+)-->(.*?)<!--/mock-->', casa, re.S)}
     for pagina, (arquivo_fonte, arquivos) in PAGINAS.items():
         fonte = preparar((RAIZ / '_fonte' / arquivo_fonte).read_text(encoding='utf-8'), capas)
         for idioma in IDIOMAS:
-            html = sem_html(com_versao(versao(fonte, idioma, pagina)))
+            html = sem_html(com_versao(extras(versao(fonte, idioma, pagina), idioma, pagina)))
             (RAIZ / arquivos[idioma]).write_text(html, encoding='utf-8')
             print(f"{arquivos[idioma]}: {len(html) // 1024} KB")
 
@@ -439,7 +486,7 @@ def versao(fonte, idioma, pagina):
     def texto(m):
         bruto = m.group(1)
         miolo = bruto.strip()
-        if not miolo or not re.search(r'[A-Za-z]', miolo):
+        if not miolo or not re.search(r'[A-Za-z]', miolo) or miolo.startswith('{{'):
             return m.group(0)
         if miolo in dic:
             return '>' + bruto.replace(miolo, dic[miolo]) + '<'
@@ -458,24 +505,68 @@ def versao(fonte, idioma, pagina):
     return html
 
 
-# O case do estúdio de vídeo virou artigo do blog (12/2026). Os endereços antigos levam ao artigo.
-ESTUDIO_BLOG = 'estudio-de-video-com-ia-numa-conversa'
-ESTUDIO_ANTIGO = {'en': ('case-studio.html', 'blog/'), 'pt': ('case-estudio.html', 'blog/pt/'), 'es': ('case-estudio-es.html', 'blog/es/')}
+# Cases que viraram artigos do blog (12/2026). Os endereços antigos levam ao artigo, sem entrar no sitemap.
+VIRARAM_ARTIGO = {
+    'estudio-de-video-com-ia-numa-conversa': ('AI video studio', {'en': 'case-studio.html', 'pt': 'case-estudio.html', 'es': 'case-estudio-es.html'}),
+    'lancamento-agentes-de-ia-uma-ideia-em-todo-lugar': ('AI agents launch', {'en': 'case-launch.html', 'pt': 'case-lancamento.html', 'es': 'case-lanzamiento.html'}),
+    'ferramentas-que-respondem-antes-de-pedir': ('Interactive tools', {'en': 'case-tools.html', 'pt': 'case-ferramentas.html', 'es': 'case-herramientas.html'}),
+}
+PASTA_BLOG = {'en': 'blog/', 'pt': 'blog/pt/', 'es': 'blog/es/'}
 
 
-def redirecionar_estudio():
-    for idioma, (arquivo, pasta) in ESTUDIO_ANTIGO.items():
-        alvo = pasta + ESTUDIO_BLOG
-        (RAIZ / arquivo).write_text(
-            f'<!doctype html><html lang="{IDIOMAS[idioma]["lang"]}"><head><meta charset="utf-8">'
-            f'<title>AI video studio · Camilo Rios</title><meta name="robots" content="noindex">'
-            f'<link rel="canonical" href="{alvo}"><meta http-equiv="refresh" content="0; url={alvo}"></head>'
-            f'<body><p><a href="{alvo}">{alvo}</a></p></body></html>\n', encoding='utf-8')
+def redirecionar_artigos():
+    for slug, (nome, arquivos) in VIRARAM_ARTIGO.items():
+        for idioma, arquivo in arquivos.items():
+            alvo = PASTA_BLOG[idioma] + slug
+            (RAIZ / arquivo).write_text(
+                f'<!doctype html><html lang="{IDIOMAS[idioma]["lang"]}"><head><meta charset="utf-8">'
+                f'<title>{nome} · Jhon Camilo Rios</title><meta name="robots" content="noindex">'
+                f'<link rel="canonical" href="{alvo}"><meta http-equiv="refresh" content="0; url={alvo}"></head>'
+                f'<body><p><a href="{alvo}">{alvo}</a></p></body></html>\n', encoding='utf-8')
+
+
+# ------------------------------------------------------------------ llms.txt (resumo para IAs, gerado a cada build)
+def llms():
+    from blog import SITE
+    dados = RAIZ / '_fonte' / 'blog-dados'
+    pt = sorted(json.loads((dados / 'pt.json').read_text(encoding='utf-8')), key=lambda a: a['date'], reverse=True)
+    url = lambda pagina: SITE + PAGINAS[pagina][1]['en'].replace('.html', '')
+    artigos = []
+    for a in pt:
+        en = dados / 'en' / f"{a['slug']}.json"
+        titulo = json.loads(en.read_text(encoding='utf-8'))['title'] if en.exists() else a['title']
+        artigos.append(f"- [{titulo}]({SITE}blog/{a['slug']}): {a['date'][:7]}")
+    texto = f"""# Jhon Camilo Rios
+
+> Senior Product Designer for growth and AI, now Growth Designer at Clint (a sales CRM with AI agents) in Florianópolis, Brazil. 10+ years in digital design: SaaS product design, UX research, design systems, conversion (CRO), AI-assisted prototyping and creative strategy. The portfolio is in English, Portuguese ({SITE}pt) and Spanish ({SITE}es).
+
+Every number below comes from the case pages, with its period and source.
+
+## Case studies
+- [Binamik Xpert and Orb]({url('binamik')}): an AI itinerary for a tourism e-commerce in Bonito, Brazil, that rearranges itself and warns before a booking mistake, plus the SaaS behind it. +22% online sales and -30% post-sale problems in the 3 months after launch; -46% task time on the availability map, tested with 8 agents.
+- [The new useclint.com]({url('site')}): selling AI agents to small business owners who distrust AI. 18 pages researched, designed and built by one designer. In three months: 28,467 clicks on the free trial and 3,514 sign-ups started (Google Analytics).
+- [WhatsApp Next]({url('whatsapp')}): Meta's per-message billing on WhatsApp left people who sell on WhatsApp with questions. After a live on the topic, two signals showed the interest was bigger than one event: the questions kept coming, and in Meta Ads the WhatsApp creatives converted best. So the project became a blog that answers one question per article and ends in the 7-day free trial. Leads at R$ 8; the article on the Click to WhatsApp free window turned 625 of its 2,462 readers into leads (25.4%) from September 12 to December 10, 2026, against 7.3% for a downloadable rich material; 1,954 clicks to the free trial from September to November 2026 (475 in September, 1,475 in October), measured in Google Analytics.
+- [Design Systems for Growth]({url('scale')}): tokens in 4 layers and 41 components in Storybook, with usage notes that AI tools read. One library for four landing pages.
+- [Creative strategy meets performance]({url('criativos')}): Meta Ads creatives judged by the signed contract. R$ 687k in contracts linked to the Frankenstein creative (July 2025 to November 2026), 1.4x the account average. In November 2026 the VD333 creative brought 88 of the 179 bookings with an identified creative (49%), at R$ 144 each, on 34% of the spend.
+- [All case studies]({url('work')})
+
+## Articles (English; Portuguese at {SITE}blog/pt/, Spanish at {SITE}blog/es/)
+{chr(10).join(artigos)}
+
+## Contact
+- Email: jhoncamiloux@gmail.com
+- LinkedIn: {CONTATOS['linkedin']}
+- Behance: {CONTATOS['behance']}
+- Medium: {CONTATOS['medium']}
+"""
+    (RAIZ / 'llms.txt').write_text(texto, encoding='utf-8')
+    print(f'llms.txt: {len(artigos)} artigos')
 
 
 if __name__ == '__main__':
-    redirecionar_estudio()
+    redirecionar_artigos()
     montar_css()
     montar_pagina()
     import blog
     blog.montar()
+    llms()
