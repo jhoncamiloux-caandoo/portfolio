@@ -810,3 +810,34 @@ main#conteudo { scroll-margin-top: 5rem; }
 .cr-leituras-lista { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 0; padding: 0; list-style: none; }
 .cr-leituras-lista b { font-size: 1.15rem; }
 @media (max-width: 860px) { .cr-mais-lista, .cr-leituras-lista { grid-template-columns: 1fr; } .cr-mais-lista a, .cr-leituras-lista a { min-height: 0; } }
+/* Resultados: o botão ganha a própria linha no card, sem cobrir a legenda */
+@media (min-width: 1024px) {
+  .ins-encontros { grid-template-rows: auto 1fr auto auto auto auto; }
+  .inscricoes-plus .ins-encontros .ins-tile { grid-template-areas: "topo" "." "corpo" "corpo" "corpo" "nome"; }
+  .ins-encontros .cr-ver-case { margin-top: 0; margin-bottom: .75rem; }
+}
+
+/* Barra fixa de contato: um status, um cargo, uma ação */
+.ins-barra.black-floating-invite { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "texto botao"; gap: 2rem; padding: .625rem .625rem .625rem 1.75rem; }
+.cr-barra-texto { grid-area: texto; display: grid; gap: .375rem; min-width: 0; }
+.cr-barra-status { display: flex; align-items: center; gap: .5rem; margin: 0; font: 500 .6875rem/1 var(--font-body); letter-spacing: .1em; text-transform: uppercase; color: #030307a6; white-space: nowrap; }
+.cr-barra-status .ins-novidade-ponto { background: #1f9d6a; box-shadow: 0 0 0 3px #1f9d6a2e; }
+.cr-barra-sep { opacity: .5; }
+.cr-barra-cargo { display: flex; align-items: baseline; gap: .75rem; margin: 0; white-space: nowrap; line-height: 1.1; }
+.cr-barra-cargo b { font: 500 1.25rem/1.1 var(--font-display, inherit); letter-spacing: -.025em; color: #030307; }
+.cr-barra-foco { font-size: .8125rem; color: #0303078c; }
+.inscricoes-plus .ins-barra .cr-barra-botao { grid-area: botao; height: 3rem; padding-inline: 1.25rem 1.5rem; gap: .5rem; box-shadow: 0 .5rem 1.25rem -.5rem #03030780; }
+.cr-barra-botao .cr-barra-icone { color: var(--color-lime, #aafe60); }
+.cr-barra-curto { display: none; }
+@media (max-width: 899px) {
+  .ins-barra.black-floating-invite { grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "texto botao"; gap: .75rem; padding: .5rem .5rem .5rem 1rem; border-radius: 999px; }
+  .cr-barra-texto { gap: .25rem; }
+  .cr-barra-status { font-size: .625rem; letter-spacing: .08em; }
+  .cr-barra-cargo b { font-size: 1rem !important; }
+  .cr-barra-foco { display: none; }
+  .inscricoes-plus .ins-barra .cr-barra-botao { height: 2.75rem; padding-inline: 1rem 1.125rem; }
+}
+@media (max-width: 479px) {
+  .cr-barra-longo { display: none; }
+  .cr-barra-curto { display: inline; }
+}

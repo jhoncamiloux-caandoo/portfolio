@@ -1321,3 +1321,16 @@ main#conteudo > * { min-width: 0; }
 @media (min-width: 901px) { .cs-dados .cx-numeros { grid-template-columns: repeat(3, 1fr); } }
 @media (min-width: 901px) { .wn-fases-grade--3 { grid-template-columns: repeat(3, 1fr); } }
 .wn-fase--blog h3 { color: #f4fbf6; }
+
+/* Resultado primeiro: na tabela do topo e, no celular, logo abaixo do título */
+.cx-evidencia > div:last-child { order: -1; border-top: 0; }
+.cx-evidencia > div:first-child { border-top: 1px solid var(--cx-linha); }
+.cx-heroi .cx-provas li:first-child { color: var(--cx-tinta); background: rgb(170 254 96 / .5); box-shadow: inset 0 0 0 1px rgb(110 190 40 / .35); }
+@media (max-width: 760px) {
+  .cx-heroi-texto > * { order: 3; }
+  .cx-heroi-texto > .cx-voltar { order: 0; }
+  .cx-heroi-texto > .cx-eyebrow { order: 1; }
+  .cx-heroi-texto > h1 { order: 1; }
+  .cx-heroi-texto > .cx-provas { order: 2; margin-top: -.2rem; }
+  .cx-heroi .cx-provas li { color: var(--cx-tinta); font-size: .8rem; }
+}
