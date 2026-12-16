@@ -45,7 +45,7 @@ T = {
     'en': {
         'blog': 'Blog', 'home': 'Home', 'cases': 'Cases', 'contato': 'Get in touch',
         'titulo_blog': 'Blog · Product, growth and AI · Jhon Camilo Rios',
-        'desc_blog': 'Articles by Jhon Camilo Rios, Senior Product Designer, on product design, growth, CRO, design systems and AI, written from real product work.',
+        'desc_blog': 'Articles by Jhon Camilo Rios, Senior Product Designer for growth, on product design, growth, CRO, design systems and AI, written from real product work.',
         'eyebrow': 'Blog · Product, growth and AI',
         'h1a': 'Notes from someone', 'h1b': 'who ships product.',
         'lead': 'Product design, growth, CRO and AI, written from real work: what I tested, what moved the numbers and what I would do again.',
@@ -53,7 +53,7 @@ T = {
         'todos': 'All', 'destaque': 'Latest article', 'ler': 'Read article', 'min': 'min read',
         'todos_artigos': 'All articles', 'resumo': 'In short', 'indice': 'On this page',
         'atualizado': 'Updated', 'fontes': 'Sources', 'mais': 'Keep reading', 'tambem_medium': 'Also published on Medium',
-        'autor_cargo': 'Senior Product Designer · Growth & AI',
+        'autor_cargo': 'Senior Product Designer, Growth',
         'autor_bio': 'Over 10 years connecting UX/UI, conversion strategy, technology and AI. Today at Clint, a sales CRM with AI agents, designing products, landing pages and tools that turn attention into revenue.',
         'ver_cases': 'See my case studies', 'agendar': 'Book a call',
         'cta_titulo': 'Want to apply this to your product?', 'cta_texto': 'Let\'s talk about where design can move your numbers.',
@@ -63,7 +63,7 @@ T = {
     'pt': {
         'blog': 'Blog', 'home': 'Início', 'cases': 'Cases', 'contato': 'Fale comigo',
         'titulo_blog': 'Blog · Produto, growth e IA · Jhon Camilo Rios',
-        'desc_blog': 'Artigos de Jhon Camilo Rios, Senior Product Designer, sobre product design, growth, CRO, design systems e IA, escritos a partir de trabalho real de produto.',
+        'desc_blog': 'Artigos de Jhon Camilo Rios, Senior Product Designer de Growth, sobre product design, growth, CRO, design systems e IA, escritos a partir de trabalho real de produto.',
         'eyebrow': 'Blog · Produto, growth e IA',
         'h1a': 'Anotações de quem', 'h1b': 'coloca produto no ar.',
         'lead': 'Product design, growth, CRO e IA, escritos a partir do trabalho de verdade: o que testei, o que mexeu nos números e o que eu faria de novo.',
@@ -71,7 +71,7 @@ T = {
         'todos': 'Todos', 'destaque': 'Artigo mais recente', 'ler': 'Ler artigo', 'min': 'min de leitura',
         'todos_artigos': 'Todos os artigos', 'resumo': 'Em resumo', 'indice': 'Nesta página',
         'atualizado': 'Atualizado em', 'fontes': 'Fontes', 'mais': 'Continue lendo', 'tambem_medium': 'Também publicado no Medium',
-        'autor_cargo': 'Senior Product Designer · Growth e IA',
+        'autor_cargo': 'Senior Product Designer de Growth',
         'autor_bio': 'Mais de 10 anos conectando UX/UI, estratégia de conversão, tecnologia e IA. Hoje na Clint, um CRM de vendas com agentes de IA, desenhando produto, landing pages e ferramentas que transformam atenção em receita.',
         'ver_cases': 'Ver meus cases', 'agendar': 'Agendar conversa',
         'cta_titulo': 'Quer aplicar isso no seu produto?', 'cta_texto': 'Vamos conversar sobre onde o design pode mexer nos seus números.',
@@ -81,7 +81,7 @@ T = {
     'es': {
         'blog': 'Blog', 'home': 'Inicio', 'cases': 'Cases', 'contato': 'Hablemos',
         'titulo_blog': 'Blog · Producto, growth e IA · Jhon Camilo Rios',
-        'desc_blog': 'Artículos de Jhon Camilo Rios, Senior Product Designer, sobre product design, growth, CRO, design systems e IA, escritos desde el trabajo real de producto.',
+        'desc_blog': 'Artículos de Jhon Camilo Rios, Senior Product Designer de Growth, sobre product design, growth, CRO, design systems e IA, escritos desde el trabajo real de producto.',
         'eyebrow': 'Blog · Producto, growth e IA',
         'h1a': 'Notas de alguien', 'h1b': 'que lanza producto.',
         'lead': 'Product design, growth, CRO e IA, escritos desde el trabajo real: lo que probé, lo que movió los números y lo que volvería a hacer.',
@@ -89,7 +89,7 @@ T = {
         'todos': 'Todos', 'destaque': 'Artículo más reciente', 'ler': 'Leer artículo', 'min': 'min de lectura',
         'todos_artigos': 'Todos los artículos', 'resumo': 'En resumen', 'indice': 'En esta página',
         'atualizado': 'Actualizado el', 'fontes': 'Fuentes', 'mais': 'Sigue leyendo', 'tambem_medium': 'También publicado en Medium',
-        'autor_cargo': 'Senior Product Designer · Growth e IA',
+        'autor_cargo': 'Senior Product Designer de Growth',
         'autor_bio': 'Más de 10 años conectando UX/UI, estrategia de conversión, tecnología e IA. Hoy en Clint, un CRM de ventas con agentes de IA, diseñando producto, landing pages y herramientas que convierten atención en ingresos.',
         'ver_cases': 'Ver mis cases', 'agendar': 'Agendar llamada',
         'cta_titulo': '¿Quieres aplicar esto en tu producto?', 'cta_texto': 'Hablemos de dónde el diseño puede mover tus números.',
@@ -106,7 +106,7 @@ AGENDA = 'https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ
 SAME_AS = ['https://www.linkedin.com/in/jhon-camilo-rios/', 'https://www.behance.net/CamiloRiosQuintero', 'https://medium.com/@jhoncamiloux']
 import sys as _sys
 _sys.path.insert(0, str(Path(__file__).resolve().parent))
-from montar import LOGO_PATHS  # o logo oficial, o mesmo da home e dos cases
+from montar import LINKEDIN, LOGO_PATHS  # o logo oficial, o mesmo da home e dos cases
 LOGO = f'<svg viewBox="0 0 451 450" fill="#6670FF" aria-hidden="true">{LOGO_PATHS}</svg>'
 BANDEIRAS = {
     'en': '<rect width="24" height="24" fill="#fff"/><g fill="#B22234"><rect width="24" height="1.85"/><rect y="3.7" width="24" height="1.85"/><rect y="7.4" width="24" height="1.85"/><rect y="11.1" width="24" height="1.85"/><rect y="14.8" width="24" height="1.85"/><rect y="18.5" width="24" height="1.85"/><rect y="22.2" width="24" height="1.8"/></g><rect width="11" height="12.95" fill="#3C3B6E"/>',
@@ -244,8 +244,9 @@ def topo(L, idiomas_links):
 
 
 def rodape(L, idiomas_links):
+    t_cargo = T[L]['autor_cargo']
     seletor = ''.join(f'<a href="{href}" hreflang="{HTML_LANG[k]}" data-idioma="{k}" aria-label="{NOME_IDIOMA[k]}"><svg viewBox="0 0 24 24" aria-hidden="true">{BANDEIRAS[k]}</svg></a>' for k, href in idiomas_links.items())
-    return f'''<footer class="bl-rodape"><span>Jhon Camilo Rios</span><nav class="bl-idiomas" aria-label="Language">{seletor}</nav><span>Senior Product Designer · {date.today().year}</span></footer>
+    return f'''<footer class="bl-rodape"><span class="rodape-nome"><span>Jhon Camilo Rios</span><a class="rodape-linkedin" href="{SAME_AS[0]}" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">{LINKEDIN}</svg></a></span><nav class="bl-idiomas" aria-label="Language">{seletor}</nav><span>{t_cargo} · {date.today().year}</span></footer>
 <script src="{raiz(L)}js/blog.js?v={versao('js/blog.js')}" defer></script>
 </body>
 </html>
@@ -256,7 +257,7 @@ def jsonld(obj):
     return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace('</', '<\\/') + '</script>'
 
 
-PESSOA = {'@type': 'Person', 'name': 'Jhon Camilo Rios', 'jobTitle': 'Senior Product Designer', 'url': SITE, 'sameAs': SAME_AS}
+PESSOA = {'@type': 'Person', 'name': 'Jhon Camilo Rios', 'jobTitle': 'Senior Product Designer, Growth', 'url': SITE, 'sameAs': SAME_AS}
 
 
 def cartao(L, p, destaque=False):

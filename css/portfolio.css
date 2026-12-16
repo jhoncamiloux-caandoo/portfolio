@@ -841,3 +841,13 @@ main#conteudo { scroll-margin-top: 5rem; }
   .cr-barra-longo { display: none; }
   .cr-barra-curto { display: inline; }
 }
+
+/* Cargo "Senior Product Designer de Growth": cabe em uma linha no Sobre mim e não encosta no botão da barra fixa */
+.inscricoes-plus .black-paulo-plus .black-paulo-plus-title { text-wrap: balance; }
+@media (min-width: 1024px) {
+  .inscricoes-plus .black-paulo-plus .black-paulo-plus-title { font-size: calc(var(--black-paulo-plus-title) * .84) !important; }
+  .inscricoes-plus .black-paulo-plus p.black-paulo-plus-text { max-width: 60ch !important; text-wrap: pretty !important; }
+}
+@media (max-width: 479px) {
+  .cr-barra-cargo b { font-size: clamp(.75rem, 3.5vw, 1rem) !important; letter-spacing: -.03em; }
+}

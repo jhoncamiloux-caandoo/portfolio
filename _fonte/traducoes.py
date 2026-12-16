@@ -564,8 +564,8 @@ PT.update({
     'Research': 'Pesquisa', 'Strategy': 'criativa', 'Metrics': 'Métricas', 'Data': 'Dados',
     # página de cases
     'Case studies · Jhon Camilo Rios': 'Cases · Jhon Camilo Rios',
-    '@Case studies by Jhon Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.':
-        'Cases de Jhon Camilo Rios, Senior Product Designer: design systems, criativos de performance, ferramentas de growth com IA e product design para SaaS.',
+    '@Case studies by Jhon Camilo Rios, Senior Product Designer for growth: design systems, performance creative, AI-powered growth tools and SaaS product design.':
+        'Cases de Jhon Camilo Rios, Senior Product Designer de Growth: design systems, criativos de performance, ferramentas de growth com IA e product design para SaaS.',
     '@Case studies · Jhon Camilo Rios': 'Cases · Jhon Camilo Rios', '@Jhon Camilo Rios, home': 'Jhon Camilo Rios, início', '@Filter case studies': 'Filtrar cases',
     '@Case studies': 'Cases', '@Explore the portfolio': 'Explore o portfólio',
     'Home': 'Início', 'Case studies': 'Cases', 'Back to home': 'Voltar para o início', 'in full detail': 'em detalhes',
@@ -718,8 +718,8 @@ ES.update({
     'Data Visualization &amp; Dashboard Design': 'Visualización de Datos y Diseño de Dashboards', 'AI &amp; Productivity': 'IA y Productividad',
     'Research': 'Investigación', 'Strategy': 'creativa', 'Metrics': 'Métricas', 'Data': 'Datos',
     'Case studies · Jhon Camilo Rios': 'Casos · Jhon Camilo Rios',
-    '@Case studies by Jhon Camilo Rios, Senior Product Designer: design systems, performance creative, AI-powered growth tools and SaaS product design.':
-        'Casos de Jhon Camilo Rios, Senior Product Designer: design systems, creativos de performance, herramientas de growth con IA y product design para SaaS.',
+    '@Case studies by Jhon Camilo Rios, Senior Product Designer for growth: design systems, performance creative, AI-powered growth tools and SaaS product design.':
+        'Casos de Jhon Camilo Rios, Senior Product Designer de Growth: design systems, creativos de performance, herramientas de growth con IA y product design para SaaS.',
     '@Case studies · Jhon Camilo Rios': 'Casos · Jhon Camilo Rios', '@Jhon Camilo Rios, home': 'Jhon Camilo Rios, inicio', '@Filter case studies': 'Filtrar casos',
     '@Case studies': 'Casos', '@Explore the portfolio': 'Explora el portafolio',
     'Home': 'Inicio', 'Case studies': 'Casos', 'Back to home': 'Volver al inicio', 'in full detail': 'en detalle',
@@ -2985,5 +2985,21 @@ for en, pt, es in [
     ('Four landing pages unified into one library. A new page went from about two weeks, rebuilding every piece, to about four days built from the library (an estimate, not a formal measurement).', 'Quatro landing pages unificadas em uma biblioteca. Uma página nova passou de cerca de duas semanas, refazendo todas as peças, para cerca de quatro dias montada com a biblioteca (estimativa, sem medição formal).', 'Cuatro landing pages unificadas en una biblioteca. Una página nueva pasó de unas dos semanas, rehaciendo todas las piezas, a unos cuatro días armada con la biblioteca (estimación, sin medición formal).'),
     ('~2 weeks → ~4 days per page (estimate)', '~2 semanas → ~4 dias por página (estimativa)', '~2 semanas → ~4 días por página (estimación)'),
     ('New pages now start from the system. Before, each one took about two weeks because every piece was rebuilt, with no Storybook and no follow-up; now it takes about four days. This is an estimate, not a formal measurement. The AI agents launch page was built on the same tokens and components.', 'Páginas novas agora começam pelo sistema. Antes, cada uma levava cerca de duas semanas, porque todas as peças eram refeitas, sem Storybook e sem acompanhamento; agora leva cerca de quatro dias. É uma estimativa, não uma medição formal. A página do lançamento dos agentes de IA foi feita com os mesmos tokens e componentes.', 'Las páginas nuevas ahora empiezan por el sistema. Antes, cada una tardaba unas dos semanas, porque todas las piezas se rehacían, sin Storybook y sin seguimiento; ahora tarda unos cuatro días. Es una estimación, no una medición formal. La página del lanzamiento de los agentes de IA se hizo con los mismos tokens y componentes.'),
+]:
+    PT[en] = pt; ES[en] = es
+
+# ------------------------------------------------------------------ cargo único (Senior Product Designer de Growth) e história no Sobre mim, 16/12/2026
+for en, pt, es in [
+ ('Senior Product Designer, Growth', 'Senior Product Designer de Growth', 'Senior Product Designer de Growth'),
+ ('Senior Product Designer, Growth · 2026', 'Senior Product Designer de Growth · 2026', 'Senior Product Designer de Growth · 2026'),
+ ('Jhon Camilo Rios · Senior Product Designer, Growth', 'Jhon Camilo Rios · Senior Product Designer de Growth', 'Jhon Camilo Rios · Senior Product Designer de Growth'),
+ ('@Jhon Camilo Rios · Senior Product Designer, Growth', 'Jhon Camilo Rios · Senior Product Designer de Growth', 'Jhon Camilo Rios · Senior Product Designer de Growth'),
+ ('@Jhon Camilo Rios is a Senior Product Designer for growth, now at Clint in Florianópolis, Brazil. Cases with numbers: +22% online sales at Binamik and 3,514 sign-ups from the new useclint.com.', 'Jhon Camilo Rios é Senior Product Designer de Growth, hoje na Clint, em Florianópolis. Cases com números: +22% nas vendas online da Binamik e 3.514 cadastros vindos do novo useclint.com.', 'Jhon Camilo Rios es Senior Product Designer de Growth, hoy en Clint, en Florianópolis, Brasil. Casos con números: +22% en ventas online en Binamik y 3.514 registros desde el nuevo useclint.com.'),
+ ('@Senior Product Designer for growth. Cases told from the problem to the number: Binamik, the new useclint.com and WhatsApp Next.', 'Senior Product Designer de Growth. Cases contados do problema ao número: Binamik, o novo useclint.com e WhatsApp Next.', 'Senior Product Designer de Growth. Casos contados del problema al número: Binamik, el nuevo useclint.com y WhatsApp Next.'),
+ ('Jhon Camilo Rios, Senior Product Designer, Growth: design that turns attention into growth in the real product', 'Jhon Camilo Rios, Senior Product Designer de Growth: design que transforma atenção em crescimento no produto real', 'Jhon Camilo Rios, Senior Product Designer de Growth: diseño que convierte atención en crecimiento en el producto real'),
+ (', a Senior Product Designer for growth, now at Clint in Florianópolis, Brazil. I bring product, conversion and AI together to turn a business problem into a result you can&nbsp;measure.', ', Senior Product Designer de Growth, hoje na Clint, em Florianópolis. Junto produto, conversão e IA para transformar um problema do negócio em um resultado que dá para&nbsp;medir.', ', Senior Product Designer de Growth, hoy en Clint, en Florianópolis, Brasil. Uno producto, conversión e IA para convertir un problema del negocio en un resultado que se puede&nbsp;medir.'),
+ ('At Clint since 2024', 'Na Clint desde 2024', 'En Clint desde 2024'),
+ ('My work goes beyond the interface: I understand the business problem, find the opportunity and turn it into an experience that makes sense for the people using it and brings a result you can measure.', 'Meu trabalho vai além da interface: entendo o problema do negócio, encontro a oportunidade e a transformo em uma experiência que faz sentido para quem usa e traz um resultado que dá para medir.', 'Mi trabajo va más allá de la interfaz: entiendo el problema del negocio, encuentro la oportunidad y la convierto en una experiencia que tiene sentido para quien la usa y trae un resultado que se puede medir.'),
+ ("I started in 2015 designing websites, worked in tourism at Bonitour from 2017 to 2023, and moved into SaaS products at Binamik. Since 2024 I've been at Clint, a sales CRM with AI agents, designing for growth: ads, landing pages, lead generation tools and a design system, following the result all the way to the signed contract.", 'Comecei em 2015 criando sites, trabalhei com turismo na Bonitour de 2017 a 2023 e entrei em produto SaaS na Binamik. Desde 2024 estou na Clint, um CRM de vendas com agentes de IA, onde faço design para growth: anúncios, landing pages, ferramentas que geram leads e um design system, acompanhando o resultado até o contrato assinado.', 'Empecé en 2015 creando sitios web, trabajé en turismo en Bonitour de 2017 a 2023 y entré en producto SaaS en Binamik. Desde 2024 estoy en Clint, un CRM de ventas con agentes de IA, donde hago diseño para growth: anuncios, landing pages, herramientas que generan leads y un design system, siguiendo el resultado hasta el contrato firmado.'),
 ]:
     PT[en] = pt; ES[en] = es

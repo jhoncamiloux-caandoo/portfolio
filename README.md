@@ -1,4 +1,4 @@
-# Portfólio · Camilo Rios (Growth Designer)
+# Portfólio · Camilo Rios (Senior Product Designer de Growth)
 
 Portfólio em inglês montado sobre o clone `../lp-human-black`: mesmo CSS, mesmas animações e interações, com a sua copy, a sua paleta (roxo #622FFD, lavanda, lima #AAFE60) e a sua tipografia (Bricolage Grotesque nos títulos, DM Sans no resto). HTML, CSS e JS puros, sem build.
 

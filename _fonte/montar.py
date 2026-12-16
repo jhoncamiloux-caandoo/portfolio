@@ -386,9 +386,9 @@ CONTATOS = {
     'medium': 'https://medium.com/@jhoncamiloux',
 }
 DESCRICAO_PESSOA = {
-    'en': 'Senior Product Designer for growth and AI, now at Clint in Florianópolis, Brazil. 10+ years in digital design: SaaS product design, design systems, conversion and AI-assisted prototyping.',
-    'pt': 'Senior Product Designer de growth e IA, hoje na Clint, em Florianópolis. Mais de 10 anos em design digital: product design para SaaS, design systems, conversão e prototipação com IA.',
-    'es': 'Senior Product Designer de growth e IA, hoy en Clint, en Florianópolis, Brasil. Más de 10 años en diseño digital: product design para SaaS, design systems, conversión y prototipado con IA.',
+    'en': 'Senior Product Designer for growth, now at Clint in Florianópolis, Brazil. 10+ years in digital design: SaaS product design, design systems, conversion and AI-assisted prototyping.',
+    'pt': 'Senior Product Designer de Growth, hoje na Clint, em Florianópolis. Mais de 10 anos em design digital: product design para SaaS, design systems, conversão e prototipação com IA.',
+    'es': 'Senior Product Designer de Growth, hoy en Clint, en Florianópolis, Brasil. Más de 10 años en diseño digital: product design para SaaS, design systems, conversión y prototipado con IA.',
 }
 
 
@@ -414,7 +414,7 @@ def extras(html, idioma, pagina):
         '@context': 'https://schema.org', '@type': 'ProfilePage', 'url': url, 'inLanguage': IDIOMAS[idioma]['lang'],
         'mainEntity': {
             '@type': 'Person', 'name': 'Jhon Camilo Rios', 'alternateName': 'Camilo Rios',
-            'jobTitle': 'Senior Product Designer', 'description': DESCRICAO_PESSOA[idioma],
+            'jobTitle': 'Senior Product Designer, Growth', 'description': DESCRICAO_PESSOA[idioma],
             'worksFor': {'@type': 'Organization', 'name': 'Clint', 'url': 'https://useclint.com'},
             'homeLocation': {'@type': 'Place', 'name': 'Florianópolis, Brazil'},
             'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidad Tecnológica de Pereira'},
@@ -538,7 +538,7 @@ def llms():
         artigos.append(f"- [{titulo}]({SITE}blog/{a['slug']}): {a['date'][:7]}")
     texto = f"""# Jhon Camilo Rios
 
-> Senior Product Designer for growth and AI, now Growth Designer at Clint (a sales CRM with AI agents) in Florianópolis, Brazil. 10+ years in digital design: SaaS product design, UX research, design systems, conversion (CRO), AI-assisted prototyping and creative strategy. The portfolio is in English, Portuguese ({SITE}pt) and Spanish ({SITE}es).
+> Senior Product Designer for growth, now at Clint (a sales CRM with AI agents) in Florianópolis, Brazil. 10+ years in digital design: SaaS product design, UX research, design systems, conversion (CRO), AI-assisted prototyping and creative strategy. The portfolio is in English, Portuguese ({SITE}pt) and Spanish ({SITE}es).
 
 Every number below comes from the case pages, with its period and source.
 

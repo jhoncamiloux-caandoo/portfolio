@@ -246,3 +246,10 @@ p { margin: 0; }
 
 /* Auditoria 12/2026: o brilho do topo do blog não pode criar rolagem lateral */
 html, body { overflow-x: clip; }
+
+/* LinkedIn no rodapé, ao lado do nome */
+.rodape-nome { display: inline-flex; align-items: center; gap: .35rem; }
+.rodape-linkedin { display: grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%; color: inherit; transition: color .2s, background-color .2s; }
+.rodape-linkedin svg { width: 1.15rem; height: 1.15rem; }
+.rodape-linkedin:hover { color: #622ffd; background: rgb(98 47 253 / .1); }
+.rodape-linkedin:focus-visible { outline: 2px solid #622ffd; outline-offset: 2px; }

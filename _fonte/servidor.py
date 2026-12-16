@@ -14,7 +14,9 @@ class Pagina(http.server.SimpleHTTPRequestHandler):
             return caminho + '.html'
         return caminho
 
-socketserver.TCPServer.allow_reuse_address = True
-with socketserver.TCPServer(('127.0.0.1', 4179), Pagina) as s:
+# Uma linha de execução por pedido: o navegador pede CSS e fontes ao mesmo tempo.
+socketserver.ThreadingTCPServer.allow_reuse_address = True
+socketserver.ThreadingTCPServer.daemon_threads = True
+with socketserver.ThreadingTCPServer(('127.0.0.1', 4179), Pagina) as s:
     print('http://localhost:4179')
     s.serve_forever()
