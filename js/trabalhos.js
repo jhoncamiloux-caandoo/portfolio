@@ -40,3 +40,13 @@ if (grupo) {
   addEventListener('hashchange', doEndereco);
   doEndereco();
 }
+
+// Capa em vídeo: só carrega e toca quando aparece na tela; com movimento reduzido fica a imagem parada.
+const capasEmVideo = [...document.querySelectorAll('[data-capa-video]')];
+if (capasEmVideo.length && 'IntersectionObserver' in window) {
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)');
+  const io = new IntersectionObserver((es) => es.forEach(({ target: v, isIntersecting }) => {
+    if (isIntersecting && !calmo.matches) v.play().catch(() => {}); else v.pause();
+  }), { threshold: 0.25 });
+  capasEmVideo.forEach((v) => io.observe(v));
+}

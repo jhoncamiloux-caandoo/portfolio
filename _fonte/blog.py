@@ -482,7 +482,7 @@ def pagina_post(L, p, posts):
     medium = f'<p class="bl-medium"><a href="{e(p["mediumUrl"])}" target="_blank" rel="noopener">{t["tambem_medium"]} {SETA_DIAG}</a></p>' if p.get('mediumUrl') and L == 'pt' else ''
     r = raiz(L)
     autor = f'''<aside class="bl-autor bl-revela">
-  <img src="{r}assets/img/camilo.png" width="400" height="400" alt="Jhon Camilo Rios" loading="lazy" decoding="async">
+  <img src="{r}assets/img/camilo.jpg" width="646" height="628" alt="Jhon Camilo Rios" loading="lazy" decoding="async">
   <div><p class="bl-autor-nome">Jhon Camilo Rios</p><p class="bl-autor-cargo">{t['autor_cargo']}</p><p>{t['autor_bio']}</p>
   <p class="bl-autor-links"><a href="{r}{CASES[L]}">{t['ver_cases']} {SETA}</a><a href="{SAME_AS[0]}" target="_blank" rel="noopener">LinkedIn {SETA_DIAG}</a></p></div>
 </aside>'''
@@ -496,7 +496,7 @@ def pagina_post(L, p, posts):
     <nav class="bl-trilha" aria-label="Breadcrumb"><a href="./">{t['blog']}</a><span aria-hidden="true">/</span><span>{cat}</span></nav>
     <h1 class="bl-cinetico bl-cinetico--palavras">{palavras_titulo}</h1>
     <p class="bl-lead">{e(p['description'])}</p>
-    <p class="bl-artigo-meta"><img src="{r}assets/img/camilo.png" width="400" height="400" alt="" loading="lazy"><span><b>Jhon Camilo Rios</b><span><time datetime="{p['date']}">{data_fmt(L, p['date'])}</time> · {p['readMinutes']} {t['min']}{linha_atual}</span></span></p>
+    <p class="bl-artigo-meta"><img src="{r}assets/img/camilo.jpg" width="646" height="628" alt="" loading="lazy"><span><b>Jhon Camilo Rios</b><span><time datetime="{p['date']}">{data_fmt(L, p['date'])}</time> · {p['readMinutes']} {t['min']}{linha_atual}</span></span></p>
   </header>
   {f'<figure class="bl-capa"><img src="{asset(L, capa)}" srcset="{asset(L, re.sub(r"[.]webp$", "-800.webp", capa))} 800w, {asset(L, capa)} 1600w" sizes="(min-width: 1100px) 1080px, 100vw" width="1600" height="900" alt="" fetchpriority="high" decoding="async"></figure>' if capa else ''}
   <div class="bl-artigo-grade">

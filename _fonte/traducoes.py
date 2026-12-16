@@ -1980,7 +1980,7 @@ for en, pt, es in [
  ("@Frankenstein ad frame", "Quadro do anúncio Frankenstein", "Cuadro del anuncio Frankenstein"),
  ("@Talking Objects ad frame", "Quadro do anúncio dos Objetos Falantes", "Cuadro del anuncio de Objetos que Hablan"),
  ("@Some of the videos in each family", "Alguns vídeos de cada família", "Algunos videos de cada familia"),
- ("@Frankenstein, VD253", "Frankenstein, VD253", "Frankenstein, VD253"), ("@Frankenstein variation", "Variação do Frankenstein", "Variación de Frankenstein"),
+ ("@Frankenstein, VD253", "Frankenstein, VD253", "Frankenstein, VD253"), ("@Frankenstein variation for Black Friday", "Variação do Frankenstein para a Black Friday", "Variación de Frankenstein para Black Friday"),
  ("@Talking Objects, VD333", "Objetos Falantes, VD333", "Objetos que Hablan, VD333"),
  ("@Talking characters, VD577", "Bonecos falantes, VD577", "Muñecos que hablan, VD577"), ("@Talking characters, VD578", "Bonecos falantes, VD578", "Muñecos que hablan, VD578"), ("@Talking characters, VD576", "Bonecos falantes, VD576", "Muñecos que hablan, VD576"),
 ]:

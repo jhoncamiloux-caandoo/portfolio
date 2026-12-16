@@ -45,6 +45,8 @@ if (videos.length) {
   }, { threshold: 0.35 });
   videos.forEach((v) => {
     visto.observe(v);
+    // loop mudo (criativos): o arquivo não tem som; o toque só pausa e continua.
+    if (v.dataset.clVideo === 'mudo') { v.addEventListener('click', () => (v.paused ? v.play().catch(() => {}) : v.pause())); return; }
     v.parentElement.addEventListener('click', () => {
       const ligar = v.muted;
       videos.forEach((o) => { o.muted = true; o.parentElement.classList.remove('cl-video--som'); });

@@ -418,7 +418,7 @@ def extras(html, idioma, pagina):
             'worksFor': {'@type': 'Organization', 'name': 'Clint', 'url': 'https://useclint.com'},
             'homeLocation': {'@type': 'Place', 'name': 'Florianópolis, Brazil'},
             'alumniOf': {'@type': 'CollegeOrUniversity', 'name': 'Universidad Tecnológica de Pereira'},
-            'image': f'{SITE}assets/img/camilo.png', 'url': url, 'email': 'mailto:jhoncamiloux@gmail.com',
+            'image': f'{SITE}assets/img/camilo.jpg', 'url': url, 'email': 'mailto:jhoncamiloux@gmail.com',
             'knowsAbout': ['Product design', 'Growth design', 'Conversion rate optimization', 'UX research', 'Design systems', 'AI products', 'AI-assisted prototyping', 'Creative strategy'],
             'sameAs': list(CONTATOS.values()),
         },
